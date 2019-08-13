@@ -2,8 +2,11 @@ Welcome to the chemopreservation wiki!
 
 # About
 This wiki is intended as a compendium of everything related to ultrastructural chemopreservation, that is, chemical preservation of either whole human beings or human brains at room temperature with enough quality to discern every ultrastructural detail of neurons that may play a role in encoding long-term memory and personality. In other words, techniques that can accomplish the goals of cryonics without the need for low temperatures and, therefore, without the need for uninterrupted maintainance.
-# The state of the art
-At this point there's no peer-reviewed protocol for room-temperature, solid-state ultrastructural chemopreservation of the human brain. Aldehyde bath brain preservation is offered by at least one cryonics organization (Oregon Cryonics). Some Cryonics organizations offer Aldehyde-stabilized Cryopreservation (ASC).
+# Chemopreservation Vs Cryonics
+# State of the art
+At this point there's no peer-reviewed protocol for room-temperature, solid-state ultrastructural chemopreservation of the human brain.
+
+Aldehyde bath brain preservation is offered by at least one cryonics organization (Oregon Cryonics). Some Cryonics organizations offer Aldehyde-stabilized Cryopreservation (ASC).
 
 ASC consists of three steps: first, fixation through glutaraldehyde perfusion; second, perfusion with a high concentration of cryoprotectants at room temperature, third, cooling down to cryogenic temperatures (circa -135 ºC) and subsequent vitrification (solidification without ice crystals).
 
@@ -13,7 +16,7 @@ Under ideal laboratory conditions, where both perfusion steps reach every region
 * The ideal lab conditions start with alive and healthy specimens, where perfusion quality is optimal. In contrast, cryonics patients must be declared legally dead before the procedure can start, and in many real-world cases, for a variety of reasons, PMIs (post-mortem intervals) end up being quite long. This means that some regions of the brain are poorly fixed and poorly cryoprotected, which negates the advantages of ASC.
 * The extremely low tolerance of current ASC protocols to impaired perfusion means that neither ASC nor any chemopreservation protocol with similarly stringent requirements can work as a drop-in replacement of traditional cryonics, only as an option for those lucky cases where PMIs are short enough.
  
-# Chemopreservation Vs Cryonics
+
 # Relevant topics
 ## Late perfusion
 ## Immersion fixation
@@ -29,5 +32,8 @@ High pressures (500-1000 bar) have some interesting effects that may be relevant
 
 If the pressure is too high (well above 500 bar), some proteins become denatured, which kills the tissue, but the risk of information loss is not clear.
 ## Embedding
-### Polymer embedding 
+### Polymer embedding
 ### Sugar mixture embedding
+### Paraffin embedding
+## Microscopy
+### Expansion microscopy
