@@ -36,7 +36,7 @@ High pressures (500-1000 bar) have some interesting effects that may be relevant
 * They lower the melting point of water, so that tissues can be stored at lower temperatures without freezing, which gives more time for fixation.
 * This lower melting point is the basis of pressure-shift freezing, which is a very fast freezing technique. Small-crystal freezing or vitrification can be the first step of a chemopreservation protocol involving, for instance, freeze-substitution. Freeze-drying would be another option, but it can be very slow without large ice crystals.
 
-If the pressure is too high (well above 500 bar), some proteins become denatured, which kills the tissue, but the risk of information loss is not clear.
+According to [a study on rat hearts](https://www.ncbi.nlm.nih.gov/pubmed/29395085), the best results are obtained at pressures no higher than 41 MPa (410 bar), which lowers the melting point to -4ºC. At 60 MPa (-6ºC) there was extensive edema, and at 78 MPa (-8ºC) there was significant morphological disruption.
 ## Embedding
 ### Polymer embedding
 ### Sugar mixture embedding
