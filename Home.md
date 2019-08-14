@@ -7,6 +7,7 @@ If a chemopreservation technique was developed that could serve as a drop-in rep
 * long-term maintainance
 * special storage facilities
 * the continued existence of organizations responsible for those tasks
+
 Of course, developing such a chemopreservation procedure is [easier said than done](https://www.biostasis.com/in-praise-of-cold/).
 # State of the art
 At this point there's no peer-reviewed protocol for room-temperature, solid-state ultrastructural chemopreservation of the human brain.
