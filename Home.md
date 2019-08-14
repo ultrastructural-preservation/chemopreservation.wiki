@@ -1,8 +1,13 @@
 Welcome to the chemopreservation wiki!
 
 # About
-This wiki is intended as a compendium of everything related to ultrastructural chemopreservation, that is, chemical preservation of either whole human beings or human brains at room temperature with enough quality to discern every ultrastructural detail of neurons that may play a role in encoding long-term memory and personality. In other words, techniques that can accomplish the goals of cryonics without the need for low temperatures and, therefore, without the need for uninterrupted maintainance.
+This wiki is intended as a compendium of everything related to ultrastructural chemopreservation, that is, chemical preservation of either whole human beings or human brains at room temperature with enough quality to discern every ultrastructural detail of neurons that may play a role in encoding long-term memory and personality. In other words, techniques that can accomplish the goals of cryonics without the need for low temperatures.
 # Chemopreservation Vs Cryonics
+If a chemopreservation technique was developed that could serve as a drop-in replacement for cryonics (one which is applicable with acceptable quality in every situation where cryonics is an option), brain preservation would probably become a dramatically more affordable, reliable, convenient and popular practice. Room-temperature storage removes the need for:
+* long-term maintainance
+* special storage facilities
+* the continued existence of organizations responsible for those tasks
+Of course, developing such a chemopreservation procedure is [easier said than done](https://www.biostasis.com/in-praise-of-cold/).
 # State of the art
 At this point there's no peer-reviewed protocol for room-temperature, solid-state ultrastructural chemopreservation of the human brain.
 
