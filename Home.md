@@ -4,6 +4,7 @@ Welcome to the chemopreservation wiki!
 This wiki is intended as a compendium of everything related to ultrastructural chemopreservation, that is, chemical preservation of either whole human beings or human brains at room temperature with enough quality to discern every ultrastructural detail of neurons that may play a role in encoding long-term memory and personality. In other words, techniques that can accomplish the goals of cryonics without the need for low temperatures.
 # Chemopreservation Vs Cryonics
 If a chemopreservation technique was developed that could serve as a drop-in replacement for cryonics (one which is applicable with acceptable quality in every situation where cryonics is an option), brain preservation would probably become a dramatically more affordable, reliable, convenient and popular practice. Room-temperature storage removes the need for:
+
 * long-term maintainance
 * special storage facilities
 * the continued existence of organizations responsible for those tasks
@@ -26,9 +27,11 @@ Under ideal laboratory conditions, where both perfusion steps reach every region
 # Relevant topics
 ## Perfusion enhancement
 It's well known in the context of cryonics that, even though neurons can withstand relatively long periods of ischemia, in practice every minute counts because perfusion becomes increasingly difficult:
+
 * Blood clots accumulate
 * Blood vessels collapse and become closed because of external pressure caused by tissue edema
 * The blood-brain barrier breaks and then perfusion can flood and disrupt the brain parenchyma.
+
 Cryonics procedures often perform minimal perfusion or ommit perfusion altogether when the PMI is too long, leading to a straight freeze. This is of course undesirable, but still far less likely to cause information loss than imperfect penetration of the chemical treatment in a chemopreservation protocol that involves storage at room temperature. When perfusion becomes impossible or dangerous, the only alternative seems to be immersion fixation, which may or may not be enough (there are some encouraging results, but they are partially contradicted by other studies, so more data are needed). In any case, it's worth bearing in mind that, even though repairing the finest capillaries is way beyond the technological means available in the near future, the idea of restoring access down to a certain blood vesssel caliber, so that effective tissue thickness is no larger than a few millimeters, is not particularly unrealistic. This restored access wouldn't provide circulation, because access to fine capillaries wouldn't be attempted. Instead, the perfusion fluid (eg a fixative solution) would either diffuse while staying at a given possitive pressure, or be subject to alternating flow, thereby entering and leaving the same blood vessels periodically.
 
 ## Immersion fixation
