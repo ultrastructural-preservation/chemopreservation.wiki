@@ -12,7 +12,7 @@ Of course, developing such a chemopreservation procedure is [easier said than do
 # State of the art
 At this point there's no peer-reviewed protocol for room-temperature, solid-state ultrastructural chemopreservation of the human brain.
 
-Aldehyde bath brain preservation is offered by at least one cryonics organization (Oregon Cryonics). Some Cryonics organizations offer Aldehyde-stabilized Cryopreservation (ASC).
+Aldehyde bath brain preservation is offered by at least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/services.html)). Some Cryonics organizations offer Aldehyde-stabilized Cryopreservation (ASC).
 
 ASC consists of three steps: first, fixation through glutaraldehyde perfusion; second, perfusion with a high concentration of cryoprotectants at room temperature, third, cooling down to cryogenic temperatures (circa -135 ºC) and subsequent vitrification (solidification without ice crystals).
 
@@ -24,7 +24,11 @@ Under ideal laboratory conditions, where both perfusion steps reach every region
  
 
 # Relevant topics
-## Late perfusion
+## Perfusion enhancement
+It's well known in the context of cryonics that, even though neurons can withstand relatively long periods of ischemia, in practice every minute counts because perfusion becomes increasingly difficult:
+* Blood clots accumulate
+* Blood vessels collapse and become closed because of external pressure caused by tissue edema
+* The blood-brain barrier breaks and then perfusion can flood and disrupt the brain parenchyma.
 ## Immersion fixation
 ## Gaseous fixation
 ## Freeze drying
