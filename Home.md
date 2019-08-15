@@ -29,6 +29,8 @@ It's well known in the context of cryonics that, even though neurons can withsta
 * Blood clots accumulate
 * Blood vessels collapse and become closed because of external pressure caused by tissue edema
 * The blood-brain barrier breaks and then perfusion can flood and disrupt the brain parenchyma.
+Cryonics procedures often perform minimal perfusion or ommit perfusion altogether when the PMI is too long, leading to a straight freeze. This is of course undesirable, but still far less likely to cause information loss than imperfect penetration of the chemical treatment in a chemopreservation protocol that involves storage at room temperature. When perfusion becomes impossible or dangerous, the only alternative seems to be immersion fixation, which may or may not be enough (there are some encouraging results, but they are partially contradicted by other studies, so more data are needed). In any case, it's worth bearing in mind that, even though repairing the finest capillaries is way beyond the technological means available in the near future, the idea of restoring access down to a certain blood vesssel caliber, so that effective tissue thickness is no larger than a few millimeters, is not particularly unrealistic. This restored access wouldn't provide circulation, because access to fine capillaries wouldn't be attempted. Instead, the perfusion fluid (eg a fixative solution) would either diffuse while staying at a given possitive pressure, or be subject to alternating flow, thereby entering and leaving the same blood vessels periodically.
+
 ## Immersion fixation
 ## Gaseous fixation
 ## Freeze drying
