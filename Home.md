@@ -59,5 +59,6 @@ According to [a study on rat hearts](https://www.ncbi.nlm.nih.gov/pubmed/2939508
 ### Sugar mixture embedding
 ### Paraffin embedding
 ### PEG (macrogol) embedding
+PEG embedding is an interesting alternative to paraffin embedding. Since PEG is water-soluble, there's no need to use solvents that may damage cell membranes. Also, for the same reason, residual water is presumably captured by the embedding medium instead of being excluded from it and kept close to the tissue, as it happens with paraffin. This might reduce the long-term risk of hydrolysis triggered by residual humidity. It has been [tested on brain tissue](https://www.ncbi.nlm.nih.gov/pubmed/6188002) with possitive results.
 ## Microscopy
 ### Expansion microscopy
