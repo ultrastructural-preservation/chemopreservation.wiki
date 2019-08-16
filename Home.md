@@ -74,16 +74,7 @@ High pressures (500-1000 bar) have some interesting effects that may be relevant
 According to [a study on rat hearts](https://www.ncbi.nlm.nih.gov/pubmed/29395085), the best results are obtained at pressures no higher than 41 MPa (410 bar), which lowers the melting point to -4ºC. At 60 MPa (-6ºC) there was extensive edema, and at 78 MPa (-8ºC) there was significant morphological disruption.
 ## Embedding
 ### Thermosetting polymer embedding
-@article{article,
-author = {Mikula, Shawn and Denk, Winfried},
-year = {2015},
-month = {04},
-pages = {},
-title = {High-resolution whole-brain staining for electron microscopic circuit reconstruction},
-volume = {12},
-journal = {Nature methods},
-doi = {10.1038/nmeth.3361}
-}
+[Mikula, Shawn & Denk, Winfried. (2015). High-resolution whole-brain staining for electron microscopic circuit reconstruction. Nature methods. 12. 10.1038/nmeth.3361.](https://www.researchgate.net/publication/274900108_High-resolution_whole-brain_staining_for_electron_microscopic_circuit_reconstruction) **Abstract**: Currently only electron microscopy provides the resolution necessary to reconstruct neuronal circuits completely and with single-synapse resolution. Because almost all behaviors rely on neural computations widely distributed throughout the brain, a reconstruction of brain-wide circuits-and, ultimately, the entire brain-is highly desirable. However, these reconstructions require the undivided brain to be prepared for electron microscopic observation. Here we describe a preparation, BROPA (brain-wide reduced-osmium staining with pyrogallol-mediated amplification), that results in the preservation and staining of ultrastructural details throughout the brain at a resolution necessary for tracing neuronal processes and identifying synaptic contacts between them. Using serial block-face electron microscopy (SBEM), we tested human annotator ability to follow neural 'wires' reliably and over long distances as well as the ability to detect synaptic contacts. Our results suggest that the BROPA method can produce a preparation suitable for the reconstruction of neural circuits spanning an entire mouse brain.
 ### Sugar mixture embedding
 ### Paraffin embedding
 ### PEG (macrogol) embedding
