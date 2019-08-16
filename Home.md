@@ -58,6 +58,6 @@ According to [a study on rat hearts](https://www.ncbi.nlm.nih.gov/pubmed/2939508
 ### Insoluble polymer embedding
 ### Sugar mixture embedding
 ### Paraffin embedding
-### PEG embedding
+### PEG (macrogol) embedding
 ## Microscopy
 ### Expansion microscopy
