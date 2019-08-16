@@ -55,7 +55,13 @@ While glutaraldehyde can be used alone for perfusion fixation, its penetration r
 * > "Last year we decided to broaden our investigations to delayed chemical fixation and we have not been pleased at what we have observed so far. After 1.5 years of room temperature storage the delayed aldehyde fixed brains are falling apart and continue to decompose. In small animals one might imagine that such perfusion impairment could be overcome by immersing the brains in the fixative instead but human brains are simply too large. By the time that the fixative would have reached the core of the brain, extensive autolysis will have occurred." Source: [In Praise of Cold](https://www.biostasis.com/in-praise-of-cold/)
 
 ## Gaseous fixation
+This treatment would be useful right after freeze-drying or a similar procedure that renders an unfixed, porous tissue. Formaldehyde would be the logical choice because of its volatility, but glutaraldehyde [has also been tested successfully](https://www.hindawi.com/journals/ijbm/2017/8947823/). Glyoxal would presumably work too. After this gaseous fixation step, it might be desirable to add a postfixation step for lipids, which would be also straightforward since osmium tetroxide is also volatile. This postfixation agent can't be used together with the aldehydes in the same step, because they react with each other.
 ## Freeze drying
+Freeze drying would be an interesting option to look at if fixation can't be made fast enough. Freezing is comparatively quick. The downsides are:
+* Since we are assuming fixation isn't an option, we must also assume no cryoprotection, so there will be ice crystals
+* In fact, traditional freeze-drying techniques favor big, rather than small ice crystals, because otherwise the drying process takes too long.
+We must, therefore, take a closer look at the damage inflicted during straight freezing, and to what extent it may lead to information loss.
+
 ## Vacuum drying
 ## Freeze substitution
 ## High pressure treatments
