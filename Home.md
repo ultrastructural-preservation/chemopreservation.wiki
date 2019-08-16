@@ -43,9 +43,14 @@ In any case, it's worth bearing in mind that, even though repairing the finest c
 It could be a similar procedure to [catheter-directed thrombolysis](https://www.radiologyinfo.org/en/info.cfm?pg=thrombo) but one that, besides removing blood clots, also opens up and reinforces not-too-small blood vessels via stents or some other means. It may also be desirable to increase their permeability, so that fixatives reach the brain parenchyma all along the blood vessel rather than only at the distal extremes. A laser could dig microscopic holes all allong, and then maybe [a thin semi-permeable polymer layer](https://en.wikipedia.org/wiki/Thin-film_composite_membrane#Structure_and_materials) can be added to perform a similar function as the blood-brain barrier, that is, to keep mannitol and other larger molecules inside the blood vessel while water is osmotically removed from the parenchyma. Then the fixative would penetrate quite easily due to its small size, or maybe the semi-permeable layer can be removed when edema is sufficiently reverted and mannitol is removed.
 
 ## Immersion fixation
+### Evidence for
 * [2018-02-20-Shatil-et-al](https://www.frontiersin.org/articles/10.3389/fmed.2018.00031/full): two human adult brains were stored in 10% formalin solution at room temperature for 1032 hours, doing CT scans at regular intervals and eventually inspecting them through optical microscopy. Neurons seemed to be fine, with myelin intact (see the section "Histological Validation of WM Integrity"). Sure, the resolution is not enough to evaluate the state of synapses, so we need more detailed studies.
 
 * [2014-04-11-Liu-Schumann](https://actaneurocomms.biomedcentral.com/articles/10.1186/2051-5960-2-42): three right brain hemispheres from human adults were stored in 10% formalin at 4ºC for three years. Then samples were taken and stored in formalin for another 10 years. Some samples were also flash frozen. Preservation seems to be very good, and there are electron microscopy images available.
+### Evidence against
+> Last year we decided to broaden our investigations to delayed chemical fixation and we have not been pleased at what we have observed so far. After 1.5 years of room temperature storage the delayed aldehyde fixed brains are falling apart and continue to decompose. In small animals one might imagine that such perfusion impairment could be overcome by immersing the brains in the fixative instead but human brains are simply too large. By the time that the fixative would have reached the core of the brain, extensive autolysis will have occurred.
+Source: [In Praise of Cold](https://www.biostasis.com/in-praise-of-cold/)
+
 ## Gaseous fixation
 ## Freeze drying
 ## Vacuum drying
