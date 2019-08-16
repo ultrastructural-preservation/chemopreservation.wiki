@@ -60,6 +60,7 @@ This treatment would be useful right after freeze-drying or a similar procedure 
 Freeze drying would be an interesting option to look at if fixation can't be made fast enough. Freezing is comparatively quick. The downsides are:
 * Since we are assuming fixation isn't an option, we must also assume no cryoprotection, so there will be ice crystals
 * In fact, traditional freeze-drying techniques favor big, rather than small ice crystals, because otherwise the drying process takes too long.
+
 We must, therefore, take a closer look at the damage inflicted during straight freezing, and to what extent it may lead to information loss.
 
 ## Vacuum drying
