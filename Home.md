@@ -36,7 +36,7 @@ The mildest forms of impaired perfusion can be treated with medication according
 
 Cryonics procedures often perform minimal perfusion or ommit perfusion altogether when the PMI is too long, going for a straight freeze instead. This is not an option for a chemopreservation protocol that involves storage at room temperature.
 
-When perfusion becomes impossible or dangerous, the only alternative seems to be immersion fixation, which may or may not be enough (there are some encouraging results, but they are partially contradicted by other studies, so more data are needed).
+When perfusion becomes impossible or dangerous, the only alternative seems to be [immersion fixation](https://github.com/ultrastructural-preservation/chemopreservation/wiki#immersion-fixation), which may or may not be enough (there are some encouraging results, but they are partially contradicted by other studies, so more data are needed).
 
 In any case, it's worth bearing in mind that, even though repairing the finest capillaries is way beyond the technological means available in the near future, the idea of restoring access down to a certain blood vesssel caliber, so that effective tissue thickness is no larger than a few millimeters, is not particularly unrealistic. This restored access wouldn't provide circulation, because access to fine capillaries wouldn't be attempted. Instead, the perfusion fluid (eg a fixative solution) would either diffuse while staying at a given possitive pressure, or be subject to alternating flow, thereby entering and leaving the same blood vessels periodically.
 
