@@ -55,7 +55,7 @@ High pressures (500-1000 bar) have some interesting effects that may be relevant
 
 According to [a study on rat hearts](https://www.ncbi.nlm.nih.gov/pubmed/29395085), the best results are obtained at pressures no higher than 41 MPa (410 bar), which lowers the melting point to -4ºC. At 60 MPa (-6ºC) there was extensive edema, and at 78 MPa (-8ºC) there was significant morphological disruption.
 ## Embedding
-### Insoluble polymer embedding
+### Thermosetting polymer embedding
 ### Sugar mixture embedding
 ### Paraffin embedding
 ### PEG (macrogol) embedding
