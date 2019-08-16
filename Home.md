@@ -48,9 +48,7 @@ It could be a similar procedure to [catheter-directed thrombolysis](https://www.
 
 * [2014-04-11-Liu-Schumann](https://actaneurocomms.biomedcentral.com/articles/10.1186/2051-5960-2-42): three right brain hemispheres from human adults were stored in 10% formalin at 4ºC for three years. Then samples were taken and stored in formalin for another 10 years. Some samples were also flash frozen. Preservation seems to be very good, and there are electron microscopy images available.
 ### Evidence against
-> Last year we decided to broaden our investigations to delayed chemical fixation and we have not been pleased at what we have observed so far. After 1.5 years of room temperature storage the delayed aldehyde fixed brains are falling apart and continue to decompose. In small animals one might imagine that such perfusion impairment could be overcome by immersing the brains in the fixative instead but human brains are simply too large. By the time that the fixative would have reached the core of the brain, extensive autolysis will have occurred.
-
-Source: [In Praise of Cold](https://www.biostasis.com/in-praise-of-cold/)
+* > "Last year we decided to broaden our investigations to delayed chemical fixation and we have not been pleased at what we have observed so far. After 1.5 years of room temperature storage the delayed aldehyde fixed brains are falling apart and continue to decompose. In small animals one might imagine that such perfusion impairment could be overcome by immersing the brains in the fixative instead but human brains are simply too large. By the time that the fixative would have reached the core of the brain, extensive autolysis will have occurred." Source: [In Praise of Cold](https://www.biostasis.com/in-praise-of-cold/)
 
 ## Gaseous fixation
 ## Freeze drying
