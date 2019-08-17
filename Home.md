@@ -144,6 +144,6 @@ The "gold standard", as preferred, for instance, by the [BPF](https://www.brainp
 
 * [Aldehyde Stabilized Cryopreserved Pig Brain Evaluation Images](https://www.brainpreservation.org/aldehyde-stabilized-cryopreserved-pig-brain-evaluation-images/)
 
-
+It would be highly desirable to test and validate alternatives to electron microscopy which are cheaper and more convenient, but sufficently precise to at least obtain preliminary results that can be useful in screening a wide variety of preservation protocols. For instance, optical microscopy is [sometimes used](https://www.frontiersin.org/articles/10.3389/fmed.2018.00031/full) to evaluate the preservation of myelin sheaths around axons. 
 
 ### Expansion microscopy
