@@ -16,7 +16,7 @@ Some casual discussion of the advantages, drawbacks and relevant issues:
 * [In Praise of Cold](https://www.biostasis.com/in-praise-of-cold/)
 * [Chemopreservation: The Good, the Bad and the Ugly](https://alcor.org/Library/html/chemopreservation.html)
 
-Many techniques which are useful for cryopreservation are either directly applicable or easily adaptable to chemopreservation. Here's a nice summary of experimental strategies in the context of cryopreservation:
+Many techniques which are useful for cryopreservation are either directly applicable or easily adaptable to chemopreservation. Here's a nice summary of experimental cryopreservation strategies:
 
 * [New Approaches to Cryopreservation of Cells, Tissues, and Organs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6558330/)
 
