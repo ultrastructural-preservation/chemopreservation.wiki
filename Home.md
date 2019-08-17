@@ -98,9 +98,15 @@ For whole organs:
 High pressures (500-1000 bar) have some interesting effects that may be relevant.
 * They increase the penetration rate of formaldehyde (and possibly other fixatives).
 * They lower the melting point of water, so that tissues can be stored at lower temperatures without freezing, which gives more time for fixation.
-* This lower melting point is the basis of pressure-shift freezing, which is a very fast freezing technique. Small-crystal freezing or vitrification can be the first step of a chemopreservation protocol involving, for instance, freeze-substitution. Freeze-drying would be another option, but it can be very slow without large ice crystals.
+* This lower melting point is the basis of **pressure-shift freezing**, which is a very fast freezing technique. Small-crystal freezing or vitrification can be the first step of a chemopreservation protocol involving, for instance, **freeze-substitution**. **Freeze-drying** would be another option, but it can be very slow without large ice crystals.
 
 According to [a study on rat hearts](https://www.ncbi.nlm.nih.gov/pubmed/29395085), the best results are obtained at pressures no higher than 41 MPa (410 bar), which lowers the melting point to -4ºC. At 60 MPa (-6ºC) there was extensive edema, and at 78 MPa (-8ºC) there was significant morphological disruption.
+
+More information:
+
+* [Elevated Pressure Improves the Rate of Formalin Penetration while Preserving Tissue Morphology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2962427/)
+* [Preservation of rat hearts in subfreezing temperature isochoric conditions to - 8 °C and 78 MPa.](https://www.ncbi.nlm.nih.gov/pubmed/29395085)
+
 ## Embedding
 ### Thermosetting polymer embedding
 [Mikula, Shawn & Denk, Winfried. (2015). High-resolution whole-brain staining for electron microscopic circuit reconstruction. Nature methods. 12. 10.1038/nmeth.3361.](https://www.researchgate.net/publication/274900108_High-resolution_whole-brain_staining_for_electron_microscopic_circuit_reconstruction)
