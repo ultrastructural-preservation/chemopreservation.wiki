@@ -138,4 +138,12 @@ Source: [Paraffin Processing of Tissue](https://www.protocolsonline.com/histolog
 ### PEG (macrogol) embedding
 PEG embedding is an interesting alternative to paraffin embedding. Since PEG is water-soluble, there's no need to use solvents that may damage cell membranes. Also, for the same reason, residual water is presumably captured by the embedding medium instead of being excluded from it and kept close to the tissue, as it happens with paraffin. This might reduce the long-term risk of hydrolysis triggered by residual humidity. It has been [tested on brain tissue](https://www.ncbi.nlm.nih.gov/pubmed/6188002) with possitive results.
 ## Microscopy
+Microscopy is an essential feedback tool to judge and compare the quality of each tissue preservation protocol. The ability to observe ultrastructural details becomes even more relevant when viability tests are no longer applicable, as is normally the case with chemopreservation.
+
+The "gold standard", as preferred, for instance, by the [BPF](https://www.brainpreservation.org/) for its [Brain Preservation Prize](https://www.brainpreservation.org/tech-prize/), seems to be **FIB-SEM (Focused Ion Beam Scanning Electron Microscopy)**, where a resin-embedded sample is destructively scanned one layer at a time, each layer removed through a focused beam of (usually gallium) ions. More information:
+
+* [Aldehyde Stabilized Cryopreserved Pig Brain Evaluation Images](https://www.brainpreservation.org/aldehyde-stabilized-cryopreserved-pig-brain-evaluation-images/)
+
+
+
 ### Expansion microscopy
