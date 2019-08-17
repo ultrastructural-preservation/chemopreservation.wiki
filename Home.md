@@ -121,7 +121,7 @@ More information:
 **Note**: Shawn Mikula [passed away in 2018](https://loop.frontiersin.org/people/3625/bio). It's unclear whether other researchers will continue his work on mouse brains. There's [a study](https://www.frontiersin.org/articles/10.3389/fnana.2018.00076/full) that uses a faster, modified version of BROPA (called fBROPA) on zebra fish brains, which are smaller.
 
 ### Sugar mixture embedding
-Many sugars and sugar-alcohols as useful as **lyoprotectants** (substances that protect cell membranes and other structures against dehydration). By "sugar mixture embedding" we simply mean dehydration to a solid state (through air drying, vacuum drying or freeze-drying ) in the presence of lyoprotectant sugars and/or sugar-alchohols.
+Many sugars and sugar-alcohols as useful as **lyoprotectants** (substances that protect cell membranes and other structures against dehydration). By "sugar mixture embedding" we simply mean dehydration to a solid state (through air drying, vacuum drying or freeze-drying ) in the presence of enough lyoprotectant sugars and/or sugar-alchohols to provide both chemical protection and significant structural support against tissue shrinkage. At least the chemical protection part is amply discussed in the available literature.
 
 More information:
 
@@ -156,8 +156,14 @@ The default choice, because of its high resolution combined with good speed and 
 
 Source: [Wikipedia entry for "Expansion Microscopy"](https://en.wikipedia.org/wiki/Expansion_microscopy)
 
+More information:
+
+* [Q&A: Expansion microscopy](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-017-0393-3)
+* [expansionmicroscopy.org](http://expansionmicroscopy.org/)
+
 Expansion microscopy has been combined with [LSFM (Light sheet fluorescence microscopy)](https://en.wikipedia.org/wiki/Light_sheet_fluorescence_microscopy) to obtain amazingly detailed 3D maps of the fruit fly brain.
 
 More information: [Thanks to rapid, 3D imaging, anyone can tour the fly brain](https://news.berkeley.edu/2019/01/17/thanks-to-rapid-3d-imaging-anyone-can-tour-the-fly-brain/)
 
+Since expansion microscopy requires embedding in the expandible polymer (usually [sodium polyacrylate](https://en.wikipedia.org/wiki/Sodium_polyacrylate)), **it doesn't seem compatible** with irreversible embedding techniques like **thermosetting polymer embedding**.
 
