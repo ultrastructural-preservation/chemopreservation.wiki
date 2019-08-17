@@ -44,6 +44,8 @@ It's well known in the context of cryonics that, even though neurons can withsta
 
 The mildest forms of impaired perfusion can be treated with medication according to clinical practice for stroke patients. The relevant concepts are [reocclusion, no-reflow and hemorragic transformation](https://www.mdpi.com/1422-0067/18/12/2669/htm). The effectiveness of those treatments is limited, though, and at some point capillaries and even larger blood vessels are simply too deteriorated to respond to medication.
 
+Still, studies show that in some cases it's possible to fully restore brain circulation [up to four hours post-mortem](https://www.nature.com/articles/s41586-019-1099-1). This is especially relevant in that it suggests that perfusion fixation of good quality can be achieved after legal death, as is the usual practice in cryonics, without the need to seek a new legal framework where terminally ill patients undergo the procedure while still legally alive.
+
 Cryonics procedures often perform minimal perfusion or ommit perfusion altogether when the PMI is too long, going for a straight freeze instead. This is not an option for a chemopreservation protocol that involves storage at room temperature.
 
 When perfusion becomes impossible or dangerous, the only alternative seems to be [immersion fixation](https://github.com/ultrastructural-preservation/chemopreservation/wiki#immersion-fixation), which may or may not be enough (there are some encouraging results, but they are partially contradicted by other studies, so more data are needed).
