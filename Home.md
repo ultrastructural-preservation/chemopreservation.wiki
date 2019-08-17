@@ -103,7 +103,15 @@ According to [a study on rat hearts](https://www.ncbi.nlm.nih.gov/pubmed/2939508
 > Currently only electron microscopy provides the resolution necessary to reconstruct neuronal circuits completely and with single-synapse resolution. Because almost all behaviors rely on neural computations widely distributed throughout the brain, a reconstruction of brain-wide circuits-and, ultimately, the entire brain-is highly desirable. However, these reconstructions require the undivided brain to be prepared for electron microscopic observation. Here we describe a preparation, BROPA (brain-wide reduced-osmium staining with pyrogallol-mediated amplification), that results in the preservation and staining of ultrastructural details throughout the brain at a resolution necessary for tracing neuronal processes and identifying synaptic contacts between them. Using serial block-face electron microscopy (SBEM), we tested human annotator ability to follow neural 'wires' reliably and over long distances as well as the ability to detect synaptic contacts. Our results suggest that the BROPA method can produce a preparation suitable for the reconstruction of neural circuits spanning an entire mouse brain.
 
 **Note**: Shawn Mikula [passed away in 2018](https://loop.frontiersin.org/people/3625/bio). It's unclear whether other researchers will continue his work on mouse brains. There's [a study](https://www.frontiersin.org/articles/10.3389/fnana.2018.00076/full) that uses a faster, modified version of BROPA (called fBROPA) on zebra fish brains, which are smaller.
+
 ### Sugar mixture embedding
+Many sugars and sugar-alcohols as useful as **lyoprotectants** (substances that protect cell membranes and other structures against dehydration). By "sugar mixture embedding" we simply mean dehydration to a solid state (through air drying, vacuum drying or freeze-drying ) in the presence of lyoprotectant sugars and/or sugar-alchohols.
+
+More information:
+
+* [Recent Advances and Future Direction in Lyophilisation and Desiccation of Mesenchymal Stem Cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002305/)
+* [Disaccharides Protect Antigens from Drying-Induced Damage in Routinely Processed Tissue Sections](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4810794/)
+
 ### Paraffin embedding
 ### PEG (macrogol) embedding
 PEG embedding is an interesting alternative to paraffin embedding. Since PEG is water-soluble, there's no need to use solvents that may damage cell membranes. Also, for the same reason, residual water is presumably captured by the embedding medium instead of being excluded from it and kept close to the tissue, as it happens with paraffin. This might reduce the long-term risk of hydrolysis triggered by residual humidity. It has been [tested on brain tissue](https://www.ncbi.nlm.nih.gov/pubmed/6188002) with possitive results.
