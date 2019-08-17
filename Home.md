@@ -137,16 +137,19 @@ Source: [Paraffin Processing of Tissue](https://www.protocolsonline.com/histolog
 
 ### PEG (macrogol) embedding
 PEG embedding is an interesting alternative to paraffin embedding. Since PEG is water-soluble, there's no need to use solvents that may damage cell membranes. Also, for the same reason, residual water is presumably captured by the embedding medium instead of being excluded from it and kept close to the tissue, as it happens with paraffin. This might reduce the long-term risk of hydrolysis triggered by residual humidity. It has been [tested on brain tissue](https://www.ncbi.nlm.nih.gov/pubmed/6188002) with possitive results.
+
 ## Microscopy
 Microscopy is an essential feedback tool to judge and compare the quality of each tissue preservation protocol. The ability to observe ultrastructural details becomes even more relevant when viability tests are no longer applicable, as is normally the case with chemopreservation.
 
+The default choice, because of its high resolution combined with good speed and field width, seems to usually be some form of **electron microscopy**. Still, it would be highly desirable to test and validate alternatives to electron microscopy which are **cheaper and more convenient**, but sufficently precise to at least obtain preliminary results that can be useful in screening a wide variety of preservation protocols. For instance, optical microscopy is [sometimes used](https://www.frontiersin.org/articles/10.3389/fmed.2018.00031/full) to evaluate the preservation of myelin sheaths around axons. 
+
 ### FIB-SEM
 
-The "gold standard", as preferred, for instance, by the [BPF](https://www.brainpreservation.org/) for its [Brain Preservation Prize](https://www.brainpreservation.org/tech-prize/), seems to be **FIB-SEM (Focused Ion Beam Scanning Electron Microscopy)**, where a resin-embedded sample is destructively scanned one layer at a time, each layer removed through a focused beam of (usually gallium) ions. More information:
+**FIB-SEM (Focused Ion Beam Scanning Electron Microscopy)** seems to be the "gold standard". It was used by the [BPF](https://www.brainpreservation.org/) for its [Brain Preservation Prize](https://www.brainpreservation.org/tech-prize/). In this technique a resin-embedded sample is destructively scanned one layer at a time, each layer removed through a focused beam of (usually gallium) ions. More information:
 
 * [Aldehyde Stabilized Cryopreserved Pig Brain Evaluation Images](https://www.brainpreservation.org/aldehyde-stabilized-cryopreserved-pig-brain-evaluation-images/)
 
-It would be highly desirable to test and validate alternatives to electron microscopy which are cheaper and more convenient, but sufficently precise to at least obtain preliminary results that can be useful in screening a wide variety of preservation protocols. For instance, optical microscopy is [sometimes used](https://www.frontiersin.org/articles/10.3389/fmed.2018.00031/full) to evaluate the preservation of myelin sheaths around axons. 
+
 
 ### Expansion microscopy
 > Expansion microscopy (ExM) is a sample preparation tool for biological samples that allows investigators to identify small structures by expanding them using a polymer system.[1] The premise is to introduce a polymer network into cellular or tissue samples, and then physically expand that polymer network using chemical reactions to increase the size of the biological structures. Among other benefits, ExM allows those small structures to be imaged with a wider range of microscopy techniques. It was first proposed in a 2015 article by Fei Chen, Paul W. Tillberg, and Edward Boyden.[2] Current research allows for the expansion of samples up to 16x larger than their initial size.[3] This technique has been found useful in various laboratory settings, such as analyzing biological molecules. ExM allows researchers to use standard equipment in identifying small structures, but requires following of procedures in order ensure clear results.
