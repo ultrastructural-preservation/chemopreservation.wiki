@@ -140,6 +140,8 @@ PEG embedding is an interesting alternative to paraffin embedding. Since PEG is 
 ## Microscopy
 Microscopy is an essential feedback tool to judge and compare the quality of each tissue preservation protocol. The ability to observe ultrastructural details becomes even more relevant when viability tests are no longer applicable, as is normally the case with chemopreservation.
 
+### FIB-SEM
+
 The "gold standard", as preferred, for instance, by the [BPF](https://www.brainpreservation.org/) for its [Brain Preservation Prize](https://www.brainpreservation.org/tech-prize/), seems to be **FIB-SEM (Focused Ion Beam Scanning Electron Microscopy)**, where a resin-embedded sample is destructively scanned one layer at a time, each layer removed through a focused beam of (usually gallium) ions. More information:
 
 * [Aldehyde Stabilized Cryopreserved Pig Brain Evaluation Images](https://www.brainpreservation.org/aldehyde-stabilized-cryopreserved-pig-brain-evaluation-images/)
