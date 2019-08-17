@@ -184,7 +184,7 @@ More information:
 * [Q&A: Expansion microscopy](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-017-0393-3)
 * [expansionmicroscopy.org](http://expansionmicroscopy.org/)
 
-Since expansion microscopy requires embedding in the expandible polymer (usually [sodium polyacrylate](https://en.wikipedia.org/wiki/Sodium_polyacrylate)), **it doesn't seem compatible** with irreversible embedding techniques like **thermosetting polymer embedding**.
+Since expansion microscopy requires embedding in the expandible polymer (usually [sodium polyacrylate](https://en.wikipedia.org/wiki/Sodium_polyacrylate)), **it doesn't seem compatible** with irreversible embedding techniques like [thermosetting polymer embedding](https://github.com/ultrastructural-preservation/chemopreservation/wiki#thermosetting-polymer-embedding).
 
 Expansion microscopy has been combined with [LSFM (Light sheet fluorescence microscopy)](https://en.wikipedia.org/wiki/Light_sheet_fluorescence_microscopy) to obtain amazingly detailed 3D maps of the fruit fly brain.
 
