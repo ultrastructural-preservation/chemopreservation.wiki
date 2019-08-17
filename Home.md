@@ -13,7 +13,7 @@ Of course, developing such a chemopreservation procedure is [easier said than do
 # State of the art
 At this point there doesn't seem to be a peer-reviewed protocol for room-temperature, solid-state ultrastructural chemopreservation of the human brain.
 
-Aldehyde bath brain preservation is offered by at least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/services.html)). Some Cryonics organizations offer Aldehyde-stabilized Cryopreservation (ASC).
+Aldehyde bath brain preservation is apparently offered by at least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/services.html)). Some Cryonics organizations offer Aldehyde-stabilized Cryopreservation (ASC).
 
 ASC consists of three steps: first, fixation through glutaraldehyde perfusion; second, perfusion with a high concentration of cryoprotectants at room temperature, third, cooling down to cryogenic temperatures (circa -135 ºC) and subsequent vitrification (solidification without ice crystals).
 
