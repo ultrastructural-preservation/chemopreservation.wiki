@@ -147,6 +147,10 @@ Depending on the number of slicing, a significant amount of brain tissue is dire
 
 The tool of choice is the [vibratome](https://en.wikipedia.org/wiki/Vibratome). Slicing should probably be done at low temperatures (1-4ºC) to harden the tissue and delay autolysis. Slow cutting in an aldehyde bath would ensure that only fixed portions of tissue are sectioned. Because fixative penetration [slows down with depth](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/28D59C7CCB0AD2136AD69948074907FC/S1551929500058491a.pdf/div-class-title-penetration-rates-of-formaldehyde-div.pdf) (**t=(d/K)^2** _, where t is time, d is depth and K is a constant_), fixation is relatively fast in the first few microns around the cutting edge, even if it's slow for the specimen as a whole.
 
+More information:
+
+* [Prolonged life of human acute hippocampal slices from temporal lobe epilepsy surgery](https://www.nature.com/articles/s41598-018-22554-9)
+
 
 ## Microscopy
 Microscopy is an essential feedback tool to judge and compare the quality of each tissue preservation protocol. The ability to observe ultrastructural details becomes even more relevant when viability tests are no longer applicable, as is normally the case with chemopreservation.
