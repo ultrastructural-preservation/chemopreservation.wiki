@@ -72,14 +72,17 @@ More information:
 * [Vacuum Drying: Basics and Application](https://www.researchgate.net/publication/283088611_Vacuum_Drying_Basics_and_Application)
 
 ## Freeze substitution
-Freeze substitution is mainly a fixation technique for small samples in the context of electron microscopy. It's probably too slow for whole brains, but maybe a variant of it could be adapted.
+Freeze substitution is mainly a fixation technique for small samples in the context of electron microscopy, but there's also some literature about its use in whole organs.
 
-The first step is to freeze/vitrify the tissue with the best quality available. Then the specimen is immersed at low temperatures (usually -80 or -90ºC, to avoid recrystalization) into a bath of acetone with osmium tetroxide (other organic solvents and fixatives are sometimes used). As the acetone slowly solubilizes and replaces the water, the osmium tetroxide ensures fixation of lipids and also proteins, nucleic acids and other relevant biomolecules. Then usually the organic solvent is replaced by an embedding medium such as thermosetting polymer resin.
-More information:
+The first step is to freeze/vitrify the tissue with the best quality available. Then the specimen is immersed at low temperatures (usually -80 or -90ºC, to avoid recrystalization) into a bath of acetone with osmium tetroxide (other organic solvents and fixatives are sometimes used). As the acetone slowly solubilizes and replaces the water, the osmium tetroxide ensures fixation of lipids and also proteins, nucleic acids and other relevant biomolecules. Then usually the organic solvent is replaced by an embedding medium such as thermosetting polymer resin. More information:
+For small samples:
 * [Brief Introduction to Freeze Substitution](https://www.leica-microsystems.com/science-lab/brief-introduction-to-freeze-substitution/)
 * [HIGH PRES­SURE FREEZ­ING, FREEZE-SUB­STI­TU­TION](https://www.helsinki.fi/en/infrastructures/electron-microscopy/high-pressure-freezing-freeze-substitution)
 * [Freeze-substitution protocols for improved visualization of  membranes in high-pressure frozen samples](https://www.researchgate.net/publication/9075271_Freeze-substitution_protocols_for_improved_visualization_of_membranes_in_high-pressure_frozen_samples)
 * [Freeze-Substitution and Freeze-Drying](https://link.springer.com/chapter/10.1007/978-3-642-72815-0_7)
+
+For whole organs:
+* [DEHYDRATION OF MACROSCOPIC SPECIMENS BY FREEZE SUBSTITUTION IN ACETONE](http://journal.plastination.org/archive/jp_vol.02.2/jp_vol.02.2_02-12.pdf)
 
 ## High pressure treatments
 High pressures (500-1000 bar) have some interesting effects that may be relevant.
