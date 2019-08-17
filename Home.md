@@ -113,12 +113,20 @@ More information:
 
 ## Embedding
 ### Thermosetting polymer embedding
+
+This is a very common embedding technique in which a monomer infiltrates the specimen and it's later polymerized by raising the temperature (up to 30-60ºC, depending on the polymer). Usually, water is first replaced with an organic solvent (like acetone) which carries the monomer. This has the advantage of removing all the water (and therefore the long-term risk of biomolecule hydrolysis) but it may wash away cell membrane lipids unless an osmium tetroxide post-fixation step is added.
+
 [Mikula, Shawn & Denk, Winfried. (2015). High-resolution whole-brain staining for electron microscopic circuit reconstruction. Nature methods. 12. 10.1038/nmeth.3361.](https://www.researchgate.net/publication/274900108_High-resolution_whole-brain_staining_for_electron_microscopic_circuit_reconstruction)
 
 **Abstract**:
 > Currently only electron microscopy provides the resolution necessary to reconstruct neuronal circuits completely and with single-synapse resolution. Because almost all behaviors rely on neural computations widely distributed throughout the brain, a reconstruction of brain-wide circuits-and, ultimately, the entire brain-is highly desirable. However, these reconstructions require the undivided brain to be prepared for electron microscopic observation. Here we describe a preparation, BROPA (brain-wide reduced-osmium staining with pyrogallol-mediated amplification), that results in the preservation and staining of ultrastructural details throughout the brain at a resolution necessary for tracing neuronal processes and identifying synaptic contacts between them. Using serial block-face electron microscopy (SBEM), we tested human annotator ability to follow neural 'wires' reliably and over long distances as well as the ability to detect synaptic contacts. Our results suggest that the BROPA method can produce a preparation suitable for the reconstruction of neural circuits spanning an entire mouse brain.
 
 **Note**: Shawn Mikula [passed away in 2018](https://loop.frontiersin.org/people/3625/bio). It's unclear whether other researchers will continue his work on mouse brains. There's [a study](https://www.frontiersin.org/articles/10.3389/fnana.2018.00076/full) that uses a faster, modified version of BROPA (called fBROPA) on zebra fish brains, which are smaller.
+
+On the other hand, there are water-soluble monomers [such as GACH](https://www.researchgate.net/publication/19046885_GACH_A_water-miscible_lipid-retaining_embedding_polymer_for_electron_microscopy) which don't damage membrane lipids. We need more data on possible downsides. Is water excluded from the resulting polymer matrix? Can the remaining water cause hydrolysis damage over time? Can it be gradually removed? How relevant is this for long-term preservation?
+
+More information on GACH:
+* [Datasheet for Gach (Glutaraldehyde - Carbohydrazide)](https://www.emsdiasum.com/microscopy/technical/datasheet/15920.aspx)
 
 ### Sugar mixture embedding
 Many sugars and sugar-alcohols as useful as **lyoprotectants** (substances that protect cell membranes and other structures against dehydration). By "sugar mixture embedding" we simply mean dehydration to a solid state (through air drying, vacuum drying or freeze-drying ) in the presence of enough lyoprotectant sugars and/or sugar-alchohols to provide both chemical protection and significant structural support against tissue shrinkage. At least the chemical protection part is amply discussed in the available literature.
