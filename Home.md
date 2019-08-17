@@ -156,7 +156,7 @@ The default choice, because of its high resolution combined with good speed and 
 
 Source: [Wikipedia entry for "Expansion Microscopy"](https://en.wikipedia.org/wiki/Expansion_microscopy)
 
-Expansion microscopy has been combined with light-sheet microscopy to obtain amazingly detailed 3D maps of the fruit fly brain.
+Expansion microscopy has been combined with [LSFM (Light sheet fluorescence microscopy)](https://en.wikipedia.org/wiki/Light_sheet_fluorescence_microscopy) to obtain amazingly detailed 3D maps of the fruit fly brain.
 
 More information: [Thanks to rapid, 3D imaging, anyone can tour the fly brain](https://news.berkeley.edu/2019/01/17/thanks-to-rapid-3d-imaging-anyone-can-tour-the-fly-brain/)
 
