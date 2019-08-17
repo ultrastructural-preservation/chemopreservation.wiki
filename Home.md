@@ -129,6 +129,12 @@ More information:
 * [Disaccharides Protect Antigens from Drying-Induced Damage in Routinely Processed Tissue Sections](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4810794/)
 
 ### Paraffin embedding
+> In this procedure, tissue is dehydrated through a series of graded ethanol baths to displace the water, and then infiltrated with wax. The infiltrated tissues are then embedded into wax blocks. Once the tissue is embedded, it is stable for many years.
+
+> The most commonly used waxes for infiltration are the commercial paraffin waxes. A paraffin max is usually a mixture of straight chain or n-alkanes with a carbon chain length of between 20 and 40; the wax is a  solid at room temperature but melts at temperatures up to about 65°C or 70°C. Paraffin wax can be purchased with melting points at different temperatures, the most common for histological use being about 56°C–58°C, At its melting point it tends to be slightly viscous, but this decreases as the temperature is increased. The traditional advice with paraffin wax is to use this about  2°C above its melting point. To decrease viscosity and improve infiltration of the tissue,  technologists often increase the temperature to above 60°C or 65°C in practice to decrease viscosity.
+
+Source: [Paraffin Processing of Tissue](https://www.protocolsonline.com/histology/sample-preparation/paraffin-processing-of-tissue/)
+
 ### PEG (macrogol) embedding
 PEG embedding is an interesting alternative to paraffin embedding. Since PEG is water-soluble, there's no need to use solvents that may damage cell membranes. Also, for the same reason, residual water is presumably captured by the embedding medium instead of being excluded from it and kept close to the tissue, as it happens with paraffin. This might reduce the long-term risk of hydrolysis triggered by residual humidity. It has been [tested on brain tissue](https://www.ncbi.nlm.nih.gov/pubmed/6188002) with possitive results.
 ## Microscopy
