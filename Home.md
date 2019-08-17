@@ -11,7 +11,7 @@ If a chemopreservation technique was developed that could serve as a drop-in rep
 
 Of course, developing such a chemopreservation procedure is [easier said than done](https://www.biostasis.com/in-praise-of-cold/).
 # State of the art
-At this point there's no peer-reviewed protocol for room-temperature, solid-state ultrastructural chemopreservation of the human brain.
+At this point there doesn't seem to be a peer-reviewed protocol for room-temperature, solid-state ultrastructural chemopreservation of the human brain.
 
 Aldehyde bath brain preservation is offered by at least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/services.html)). Some Cryonics organizations offer Aldehyde-stabilized Cryopreservation (ASC).
 
