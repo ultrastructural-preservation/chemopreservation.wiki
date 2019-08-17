@@ -150,11 +150,13 @@ PEG embedding is an interesting alternative to paraffin embedding. Since PEG is 
 ## Slicing
 Slicing is an extreme, radical option that should only be considered in two situations:
 * Even after every other trick has been tried, fixation is known to be too slow to prevent a dangerous level of autolysis, and the damage from freezing is considered worse than that from slicing, or freezing is rejected for some other reason
-* The whole brain turns out to be too thick for solid-state chemopreservation (dehydration and embedding) to be practical, so it's either slicing or long-term liquid chemopreservation.
+* The whole brain has been stabilized (fixed or frozen) but it turns out to be too thick for room-temperature, solid-state chemopreservation to be practical (dehydration and/or embedding are self-limiting, or they are so exceedingly slow that they start to resemble long-term storage, with the associated increase in cost, risk and gradual deterioration).
 
 Depending on the number of slicing, a significant amount of brain tissue is directly removed by the blade, and a much greater amount of neurons, while not directly dragged away, will inevitably suffer extreme damage in their dendrites and/or axon, which may accelerate other destructive processes.
 
-The tool of choice is the [vibratome](https://en.wikipedia.org/wiki/Vibratome). Slicing should probably be done at low temperatures (1-4ºC) to harden the tissue and delay autolysis. Slow cutting in an aldehyde bath would ensure that only fixed portions of tissue are sectioned. Because fixative penetration [slows down with depth](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/28D59C7CCB0AD2136AD69948074907FC/S1551929500058491a.pdf/div-class-title-penetration-rates-of-formaldehyde-div.pdf) (**t=(d/K)^2** _, where t is time, d is depth and K is a constant_), fixation is relatively fast in the first few microns around the cutting edge, even if it's slow for the specimen as a whole.
+The tool of choice is the [vibratome](https://en.wikipedia.org/wiki/Vibratome). Slicing should probably be done at low temperatures (1-4ºC) to harden the tissue and delay autolysis.
+
+Presumably (no directly relevant studies found so far), slow cutting in an aldehyde bath would ensure that only fixed portions of tissue are sectioned. Because fixative penetration [slows down with depth](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/28D59C7CCB0AD2136AD69948074907FC/S1551929500058491a.pdf/div-class-title-penetration-rates-of-formaldehyde-div.pdf) (**t=(d/K)^2** _, where t is time, d is depth and K is a constant_), fixation is relatively fast in the first few microns around the cutting edge, even if it's slow for the specimen as a whole.
 
 More information:
 
