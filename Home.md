@@ -68,6 +68,9 @@ We must, therefore, take a closer look at the damage inflicted during straight f
 ## Vacuum drying
 Vacuum drying is a similar technique to freeze-drying, but it's done above the freezing point of water. The main advantages are the absence of ice crystals, and potentially shorter processing times. Since water evaporation cools the specimen, heat must be supplied to avoid freezing. If heat transfer isn't fast enough, the vacuum quality must be lowered (some pressure must be allowed) accordingly. In a vacuum there's no significant convective heat transfer, most is either conductive or radiative. Conductive heat transfer has the disadvantage of being a surface phenomenon. A "dry cake" tends to form in the contact zones, while the interior remains moist for much longer. This dry cake usually has a much lower heat conductivity, which makes matters worse. For that reason, radiative heat transfer is a frequent strategy. This is usually accomplished through microwave heating. Presumably infrarred light would be an improvement over conductive heating, but it can't transfer heat deep into thick specimens nearly as effectively as microwaves.
 
+More information:
+* [Vacuum Drying: Basics and Application](https://www.researchgate.net/publication/283088611_Vacuum_Drying_Basics_and_Application)
+
 ## Freeze substitution
 ## High pressure treatments
 High pressures (500-1000 bar) have some interesting effects that may be relevant.
