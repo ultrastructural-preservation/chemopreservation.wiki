@@ -15,6 +15,8 @@ Some casual discussion of the advantages, drawbacks and relevant issues:
 
 * [In Praise of Cold](https://www.biostasis.com/in-praise-of-cold/)
 * [Chemopreservation: The Good, the Bad and the Ugly](https://alcor.org/Library/html/chemopreservation.html)
+* [Q: Why not chemical fixation instead of cryopreservation? [from the Alcor FAQ]](https://alcor.org/FAQs/faq02.html#cryopreservation)
+* [Alcor Position Statement on Brain Preservation Foundation Prize](https://www.alcor.org/blog/alcor-position-statement-on-brain-preservation-foundation-prize/)
 
 Many techniques which are useful for cryopreservation are either directly applicable or easily adaptable to chemopreservation. Here's a nice summary of experimental cryopreservation strategies:
 
