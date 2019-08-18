@@ -20,7 +20,10 @@ Some concept definitions may help classify and compare different preservation te
 
 * **Ambient temperature UOP (acronym: ATUOP; can be called "ultrastructural chemopreservation" if not controversial)**: a kind of **UOP** where the specimen is stored without any form of active cooling, thereby passively acquiring the ambient temperature of the storage location. Durable, zero-maintenance, passive measures to avoid temperature peaks in hot regions, such as insulation and heat sinks would be acceptable. In practice, extreme heat should (and can easily) be avoided, so the "ambient temperature" won't be too far from the usual [room temperature](https://en.wikipedia.org/wiki/Room_temperature).
 
+* **Liquid ambient temperature UOP (acronym: LATUOP; synonyms: ambient-temperature liquid storage, liquid chemopreservation;  can be called "liquid ultrastructural chemopreservation" if not controversial)**: a kind of **ATUOP** where the specimen is preserved in a liquid bath. Its relevance is mainly historical.
+
 * **Solid ambient temperature UOP (acronym: SATUOP; synonyms: solid chemopreservation; can be called "solid ultrastructural chemopreservation" if not controversial)**: a kind of **ATUOP** where the specimen is preserved in a fully solid state, thereby ensuring negligible diffusion damage during long-term storage.
+
 
 The main emphasis of this wiki will be on **solid chemopreservation**, because it best fits the goal of affordable, zero-maintainance long-term storage while minimizing the risk of gradual information-destroying chemical damage.
 
