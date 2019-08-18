@@ -2,7 +2,21 @@
 
 # About
 This wiki is intended as a compendium of everything related to **ultrastructural chemopreservation**, that is, chemical preservation of either whole human beings or human brains at room temperature with enough quality to discern every ultrastructural detail of neurons that may play a role in encoding long-term memory and personality. In other words, techniques that can accomplish the goals of cryonics without the need for low temperatures.
-# Chemopreservation Vs Cryonics
+
+# Overview and general concepts
+Some concept definitions may help classify and compare different preservation techniques.
+
+Ultrastructural preservation: any procedure that ensures long-term preservation of (at least) the human brain, including the ultrastructural details which encode long-term memory and personality according to widely accepted neuroscientific doctrine.
+
+Ultrastructure-oriented preservation (UOP): any procedure that aims to achieve the goal of ultrastructural preservation, regardless of actual outcome. This concept is really useful when there's disagreement about the effectiveness of a particular procedure.
+
+Uninterruptible cryogenic temperature UOP (AKA cryonics): any kind of UOP where preservation is achieved through [cryogenic](https://en.wikipedia.org/wiki/Cryogenics) (or near-cryogenic) temperatures alone. The main focus is on minimal biochemical disruption, keeping the tissues as close to viability as possible. Since the tissues are not chemically fixed, and some ice crystal formation is sometimes allowed, this procedure assumes uninterrupted storage at cryogenic temperatures. It's worth emphasizing that long before autolysis and putrefaction become a concern, raising the temperature may lead to melting and mixing of damaged tissues, and even before that, to recrystallization. Both are potentially disastrous and must be avoided.
+
+Interruptible cryogenic temperature UOP (in practice, vitrifixation): any kind of UOP where cryogenic temperatures are needed for long-term storage, but short periods at room temperature are considered non-fatal. In practice, some form of "vitrifixation". The idea is that chemical fixation protects the tissues from autolysis and putrefaction, and then high concentrations of cryoprotective agents provide robust vitrification at cryogenic temperatures for long-term storage. On one hand, this procedure doesn't seem very attractive, since it foregoes viability while still needing cryogenic storage, but there are some advantages. Compared to cryonics, we get tolerance to occasional, temporary failure. Since cryoprotectant concentrations are so high, the fluid is essentially unfreezable (it just vitrifies), so there's no risk of recrystallization. Compared to solid room-temperature UOP, the "embedding medium" can still include large amounts of water, so it's very gentle to cell mebranes and other delicate structures, and it can be easily introduced, hardened, melted and removed at safely low temperatures.
+
+Aldehyde-Stabilized Cryopreservation (ASC): a particular vitrifixation protocol developed by [McIntyre and Fahy](https://www.ncbi.nlm.nih.gov/pubmed/26408851). It consists of perfusion fixation with glutaraldehyde, followed by perfusion with 65% w/v ethylene glycol as a cryoprotectant, and then vitrified storage at -135ºC. 
+
+## Chemopreservation Vs Cryonics
 If a chemopreservation technique was developed that could serve as a drop-in replacement for cryonics (one which is applicable with acceptable quality in every situation where cryonics is an option), brain preservation would probably become a dramatically more affordable, reliable, convenient and popular practice. Room-temperature storage removes the need for:
 
 * long-term maintainance
