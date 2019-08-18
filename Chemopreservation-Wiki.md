@@ -1,5 +1,3 @@
-Welcome to the chemopreservation wiki!
-
 # About
 This wiki is intended as a compendium of everything related to **ultrastructural chemopreservation**, that is, chemical preservation of either whole human beings or human brains at room temperature with enough quality to discern every ultrastructural detail of neurons that may play a role in encoding long-term memory and personality. In other words, techniques that can accomplish the goals of cryonics without the need for low temperatures.
 # Chemopreservation Vs Cryonics
