@@ -20,11 +20,14 @@ Some concept definitions may help classify and compare different preservation te
 
 * **Solid ambient temperature UOP (synonyms: SATUOP, solid chemopreservation)**: a kind of UOP where the specimen is stored without any form of active cooling, thereby passively acquiring the ambient temperature of the storage location. Durable, zero-maintainance, passive measures to avoid temperature peaks in hot regions, such as insulation and heat sinks would be acceptable. In practice, extreme heat should (and can easily) be avoided, so the "ambient temperature" won't be too far from the usual [room temperature](https://en.wikipedia.org/wiki/Room_temperature).
 
+The main emphasis of this wiki will be on **solid chemopreservation**, because it best fits the goal of affordable, zero-maintainance long-term storage while minimizing the risk of gradual information-destroying chemical damage.
+
 _**Note:** to the best of our knowledge, there's no need to define **uninterruptible refrigerated UOP** (no such protocol has been proposed), or to refine **interruptible refrigerated UOP** into solid and liquid forms (no solid form has been proposed)._
 
 
-## Chemopreservation Vs Cryonics
-If a chemopreservation technique was developed that could serve as a drop-in replacement for cryonics (one which is applicable with acceptable quality in every situation where cryonics is an option), brain preservation would probably become a dramatically more affordable, reliable, convenient and popular practice. Room-temperature storage removes the need for:
+## Solid chemopreservation compared to cryonics and vitrifixation
+
+If a **SATUOP (solid chemopreservation)** technique was developed that could serve as a drop-in replacement for cryonics (one which is applicable with acceptable quality in every situation where cryonics is an option), brain preservation would probably become a dramatically more affordable, reliable, convenient and popular practice. Room-temperature storage removes the need for:
 
 * long-term maintainance
 * special storage facilities
@@ -43,19 +46,16 @@ Many techniques which are useful for cryopreservation are either directly applic
 
 * [New Approaches to Cryopreservation of Cells, Tissues, and Organs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6558330/)
 
-# State of the art
-At this point there doesn't seem to be a peer-reviewed protocol for room-temperature, solid-state ultrastructural chemopreservation of the human brain.
-
-At least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/services.html)) seems to offer [aldehyde-stabilized cryopreservation (ASC)](https://www.ncbi.nlm.nih.gov/pubmed/26408851). Intersingly, they [also offer](http://oregoncryo.com/services.html) long-term aldehyde bath brain storage at a very affordable price. That said, it's a very new organization, we still need to confirm whether it's fully operational and those services are indeed available to the general public.
-
-ASC consists of three steps: first, fixation through glutaraldehyde perfusion; second, perfusion with a high concentration of cryoprotectants at room temperature, third, cooling down to cryogenic temperatures (circa -135 ºC) and subsequent vitrification (solidification without ice crystals).
-
-Under [ideal laboratory conditions](https://www.sciencedirect.com/science/article/pii/S001122401500245X?via%3Dihub), where both perfusion steps reach every region of the brain, the brain can be stored at room temperature for some time (it's not clear for how long) or even thawed and re-vitrified without substantial damage. This would mean ASC can be described as a form of liquid-phase chemopreservation (just like aldehyde bath preservation) that happens to reversibly become solid-phase chemopreservation at cryogenic temperatures, which isn't ideal but still very robust compared to traditional cryonics. There are a few problems with this view, though:
+**Vitrifixation** has the advantage, among others, of being already validated in the form of **ASC**. Under [ideal laboratory conditions](https://www.sciencedirect.com/science/article/pii/S001122401500245X?via%3Dihub), where both perfusion steps reach every region of the brain, the brain can be stored at room temperature for some time (it's not clear for how long) or even thawed and re-vitrified without substantial damage. In practice, though, some issues remain:
 
 * We don't know for how long the liquid-phase version would preserve the brain ultrastructure, so in practice we still need the maintainance associated with traditional cryonics, although with some tolerance to accidental thawing, which is indeed a big improvement.
-* The ideal lab conditions **start with alive and healthy specimens**, where perfusion quality is optimal. In contrast, cryonics patients must be declared legally dead before the procedure can start, and in many real-world cases, for a variety of reasons, PMIs (post-mortem intervals) end up being quite long. This means that some regions of the brain are poorly fixed and poorly cryoprotected, which negates the advantages of ASC.
-* The extremely low tolerance of current ASC protocols to impaired perfusion means that neither ASC nor any chemopreservation protocol with similarly stringent requirements can work as a drop-in replacement of traditional cryonics, only as an option for those lucky cases where PMIs are short enough.
- 
+* The ideal lab conditions **start with alive and healthy specimens**, where perfusion quality is optimal. In contrast, cryonics patients must be declared legally dead before the procedure can start, and in many real-world cases, for a variety of reasons, PMIs (post-mortem intervals) end up being quite long. This means that some regions of the brain may end up poorly fixed and poorly cryoprotected, which would negate the advantages of ASC.
+* If current ASC protocols are indeed as sensitive to impaired perfusion as feared by their proponents (hence the **BPF** insistence on antemortem application), that means neither **ASC** nor any chemopreservation protocol with similarly stringent requirements can work as a drop-in replacement of traditional cryonics, only as an option for those lucky cases where PMIs are short enough.
+
+# State of the art
+At this point there doesn't seem to be a peer-reviewed protocol for **solid chemopreservation**.
+
+At least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/services.html)) seems to offer a form of **vitrifixation** similar to **ASC**. Interestingly, they [also offer](http://oregoncryo.com/services.html) **liquid storage** at a very affordable price. That said, it's a very new organization, we still need to confirm whether it's fully operational and those services are indeed available to the general public.
 
 # Relevant topics
 
