@@ -142,6 +142,11 @@ More information:
 * [Elevated Pressure Improves the Rate of Formalin Penetration while Preserving Tissue Morphology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2962427/)
 * [Preservation of rat hearts in subfreezing temperature isochoric conditions to - 8 °C and 78 MPa.](https://www.ncbi.nlm.nih.gov/pubmed/29395085)
 
+## Formaldehyde hyperbaric fixation
+Very little corroboration is available about this technique, just one source describing a protocol and a device for fixation of fish specimens for a museum. It's worth exploring because the alleged increase in fixation speed is very drastic, processing in two days what would normally take a month or so via immersion fixation.
+
+* [Formaldehyde hyperbaric fixation](https://www.researchgate.net/publication/44735811_Formaldehyde_hyperbaric_fixation)
+
 ## Embedding
 
 ### Thermosetting polymer embedding
