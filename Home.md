@@ -147,6 +147,11 @@ Very little corroboration is available about this technique, just one source des
 
 * [Formaldehyde hyperbaric fixation](https://www.researchgate.net/publication/44735811_Formaldehyde_hyperbaric_fixation)
 
+## Convection-enhanced delivery
+This technique is used to deliver medicine such as chemotherapy drugs directly into the brain parenchima through a catheter, but presumably it can be adapted for bulk flow of fixatives. Reported infusion rates are from 0.1 up to 10 uL/min, 5 being quite typical.
+
+* [Convection-Enhanced Delivery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5398992/)
+
 ## Embedding
 
 ### Thermosetting polymer embedding
