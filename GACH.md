@@ -1,4 +1,8 @@
+GACH is an inexpensive, water-soluble, lipid-preserving resin for electron microscopy. Why isn't it more popular? In short, technical problems regarding microtome cutting and maybe a few other problems that make it inconvenient for routine use. But for long-term preservation is well worth exploring.
+
 ### [GACH datasheet.](https://www.emsdiasum.com/microscopy/technical/datasheet/15920.aspx)
+
+Here's some quotes regarding its advantages and problems.
 
 ### [Heckman and Barnett, 1973: GACH: A Water-Miscible, Lipid-Retaininig Embedding Polymer for Electron Microscopy](https://www.sciencedirect.com/science/article/abs/pii/S0022532073800139?via%3Dihub)
 
