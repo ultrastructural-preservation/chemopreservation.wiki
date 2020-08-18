@@ -162,6 +162,14 @@ Some criteria to consider are:
 * Is ultrastructure well preserved? (biomolecules might be preserved but tissues scrambled, and OTOH, the may be lost but their shapes retained)
 * How hard is it to assess preservation quality in individual specimens? (can we easily cut slices for EM? are we limited to EM or can we also do IHC and the like? can we somehow get whole block access for tagging, in small samples, or only the surface of the slice? can we do expansion microscopy in those samples? )
 
+### Protective hydrogel
+
+This can't be considered by itself a full long-term embedding, but it protects the ultrastructure against a number of further treatments, and it's worth exploring either as a long-term embedding, either by itself (after room-temperature drying) or after a second round of hydrogel formation and then drying, or after infiltration with an extractable medium like PEG, or maybe PVA.
+
+The best current example is SHIELD:
+
+[Protection of tissue physicochemical properties using polyfunctional crosslinkers; Park et al, 2018](https://www.nature.com/articles/nbt.4281)
+
 ### Resin embedding
 
 This is a very common embedding technique in which a monomer infiltrates the specimen and it's later polymerized by raising the temperature (up to 37-60ºC, depending on the polymer), or at lower temperatures for small tissue blocks if the resin allows it, either through UV (or sometimes blue light) or using an "accelerator".
