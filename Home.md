@@ -199,13 +199,15 @@ This is a very common embedding technique in which a monomer infiltrates the spe
 For or purposes, we can distinguish these groups:
 
 * **Lipid-extracting resins:** they tend to remove all lipids unless complex and expensive postfixation steps (osmium tetroxide, uranyl acetate, etc) are taken. They can be:
-  * **Hydrophobic:** Typically epoxy resins. Very popular for EM. They need full dehydration with alcohol or ethanol
+  * **Hydrophobic:** Typically epoxy resins like **Araldite** and **Epon-812** and their substitutes. Very popular for EM. They need full dehydration with alcohol or ethanol
   * **Water-soluble, lipid-extracting:** Typically acrylic resins, although there are some epoxy too. They tolerate some residual water in the tissue, but lipids are removed anyway, either because some 70% dehydration with organic solvent is required, or because the resin itself dissolves the lipids. The presence of water simply helps avoid protein denaturation, which is useful for IHC. In fact, the hydrophilic surface is better for IHC than the surface of hydrophobic resins, so their relatively high popularity is not about the lipids at all. Some of these resins can be cured at very low temperatures (-60 to -80ºC for the lowicryls), which may lead to low lipid extraction, but this requires UV or blue light, which doesn't scale easily to whole organs, so they are best classified as lipid-extracting for now.
 * **Lipid-preserving resins:** these are water-soluble resins that don't require any organic solvents and don't dissolve the lipids either. The main examples are:
   * **Glutaraldehyde-based**
     * [GACH](https://github.com/ultrastructural-preservation/chemopreservation/wiki/GACH)
     * PMA (polyacrylamide)
-  * **Durcupan** (not so good with lipids, but better microtome cutting properties)
+  * **Water-soluble, lipid-preserving epoxies**
+    * **Durcupan** (not so good with lipids, but better microtome cutting properties)
+    * **Others** (not confirmed to retain lipids): Aquon (water-soluble phase of Epon-812, not available commercially), Quetol-651
   * **Prepolymerized resins** (I don't know how they penetrate the cells, but their use is documented)
     * [PVA (polyvinyl alcohol)](https://github.com/ultrastructural-preservation/chemopreservation/wiki/PVA)
 
@@ -218,11 +220,6 @@ Regarding the hydrophobic resins, typically used for EM:
 
 _**Note**: Shawn Mikula [passed away in 2018](https://loop.frontiersin.org/people/3625/bio). It's unclear whether other researchers will continue his work on mouse brains. There's [a study](https://www.frontiersin.org/articles/10.3389/fnana.2018.00076/full) that uses a faster, modified version of BROPA (called fBROPA) on zebra fish brains, which are smaller._
 
-On the other hand, there are water-soluble monomers [such as GACH](https://www.researchgate.net/publication/19046885_GACH_A_water-miscible_lipid-retaining_embedding_polymer_for_electron_microscopy) which don't damage membrane lipids. We need more data on possible downsides. Is water excluded from the resulting polymer matrix? Can the remaining water cause hydrolysis damage over time? Can it be gradually removed? How relevant is this for long-term preservation?
-
-More information on GACH:
-* [Datasheet for Gach (Glutaraldehyde - Carbohydrazide)](https://www.emsdiasum.com/microscopy/technical/datasheet/15920.aspx)
-* [The GACH page in this wiki](https://github.com/ultrastructural-preservation/chemopreservation/wiki/GACH)
 
 ### Paraffin embedding
 > In this procedure, tissue is dehydrated through a series of graded ethanol baths to displace the water, and then infiltrated with wax. The infiltrated tissues are then embedded into wax blocks. Once the tissue is embedded, it is stable for many years.
