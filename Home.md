@@ -64,8 +64,18 @@ At least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/
 
 # Relevant topics
 
-## Perfusion enhancement
-It's well known in the context of cryonics that, even though neurons can withstand relatively long periods of ischemia, in practice every minute counts because perfusion becomes increasingly difficult:
+## Perfusion fixation
+
+By far, the simplest and fastest fixation method, as long as circulation isn't impaired by blood clots or other phenomena. In practice, it seems to give good results for anatomo-pathological purposes, but given its dependence on the circulatory system it seems sensible to look into backup strategies. Extracting the brain from the skull (ex situ fixation) seems to give better results than leaving it inside (in situ fixation), especially in cases where blood flood is impaired by edema caused by strokes or other causes. This condition is sometimes called RICT (raised intracranial tension) or “pump brain". On the other hand, ex situ fixation increases the risk of mechanical damage to the brain, so more careful handling is required. A mentioned compromise is to open holes in the brain to release pressure. We should further explore the possibility of removing the upper part of the skull and replacing it with a transparent perforated barrier, either rigid or rubbery, so that the brain can expland freely and it's visible and accessible and readily soaked in fixation fluid without having to remove it. Of course, as mentioned in McFadden-2019, fixation of the whole head is less compatible with an open-coffin funeral than simply extracting the brain.
+
+Some sources:
+
+* [Sharma, 2006: Rapid fixation of brains: a viable alternative?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1860363/)
+* [Adickes, 1997: Use of perfusion fixation for improved neuropathologic examination](https://pubmed.ncbi.nlm.nih.gov/9372749/)
+* [McFadden, 2019: Perfusion fixation in brain banking: a systematic review](https://pubmed.ncbi.nlm.nih.gov/31488214/)
+
+
+In the context of cryonics it's well known that, even though neurons can withstand relatively long periods of ischemia, in practice every minute counts because perfusion becomes increasingly difficult:
 
 * Blood clots accumulate
 * Blood vessels collapse and become closed because of several factors, such as inflammation of the endothelium and external pressure caused by tissue edema
@@ -77,7 +87,7 @@ Still, studies show that in some cases it's possible to fully restore brain circ
 
 Cryonics procedures often perform minimal perfusion or ommit perfusion altogether when the [PMI (post-mortem interval)](https://en.wikipedia.org/wiki/Post-mortem_interval) is too long, going for a straight freeze instead. This is not an option for a chemopreservation protocol that involves storage at room temperature.
 
-When perfusion becomes impossible or dangerous, the only alternative seems to be [immersion fixation](https://github.com/ultrastructural-preservation/chemopreservation/wiki#immersion-fixation), which may or may not be enough (there are some encouraging results, but they are partially contradicted by other studies, so more data are needed).
+When perfusion becomes impossible or dangerous, the only commonly used alternative seems to be [immersion fixation](https://github.com/ultrastructural-preservation/chemopreservation/wiki#immersion-fixation), which may or may not be enough (there are some encouraging results, but they are partially contradicted by other studies, so more data are needed).
 
 Repairing the finest capillaries is way beyond current technology, but the idea is to restore access down to a certain blood vessel caliber, so that effective tissue thickness is no larger than a few millimeters. That would be enough to ensure tissues are fixed before autolysis becomes a big concern.
 
@@ -86,19 +96,33 @@ This restored access wouldn't provide circulation, because access to fine capill
 It could be a similar procedure to [catheter-directed thrombolysis](https://www.radiologyinfo.org/en/info.cfm?pg=thrombo) but one that, besides removing blood clots, also opens up and reinforces not-too-small blood vessels via stents or some other means. It may also be desirable to increase their permeability, so that fixatives reach the brain parenchyma all along the blood vessel rather than only at the distal extremes. A laser could dig microscopic holes all allong, and then maybe [a thin semi-permeable polymer layer](https://en.wikipedia.org/wiki/Thin-film_composite_membrane#Structure_and_materials) can be added to perform a similar function as the blood-brain barrier, that is, to keep mannitol and other larger molecules inside the blood vessel while water is osmotically removed from the parenchyma. Then the fixative would penetrate quite easily due to its small size, or maybe the semi-permeable layer can be removed when edema is sufficiently reverted and mannitol is removed.
 
 ## Immersion fixation
+
 Immersion fixation of the human brain seems to be a standard practice, and neuronal ultrastructure seems to be preserved quite well, although probably not as well as with perfusion fixation. We have to figure out whether the fixation quality is enough. This is one of the key questions to answer in order to assess the viability of delayed post-mortem chemopreservation, because once the brain is fixed there's comparatively plenty of time for further treatments.
+
+The fixation temperature should be as low as possible without forming ice crystals, because the ralentization of autolysis more than compensates for that of diffusion. A typical temperature range is 1-4ºC. Total fixation can take up to 5 weeks, typically 2 weeks. When formaldehyde is used, it's usually 10% formalin in PBS, but sometimes 20% is used. Lower concentrations are used in animal experiments.
 
 While glutaraldehyde can be used alone for perfusion fixation, its penetration rate is too low for immersion fixation. The usual choice is formaldehyde. It's also possible to combine the two, or [or maybe use glyoxal](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753035/) instead, which seems to combine a penetration speed comparable to that of formaldehyde with the fixation quality comparable to that of glutaraldehyde, and with a relatively low toxicity.
 
-### Evidence for
+### Evidence for the adequacy of immersion fixation
+
 * [2018-02-20-Shatil-et-al](https://www.frontiersin.org/articles/10.3389/fmed.2018.00031/full): two human adult brains were stored in 10% formalin solution at room temperature for 1032 hours, doing CT scans at regular intervals and eventually inspecting them through optical microscopy. Neurons seemed to be fine, with myelin intact (see the section "Histological Validation of WM Integrity"). Sure, the resolution is not enough to evaluate the state of synapses, so we need more detailed studies.
 
 * [2014-04-11-Liu-Schumann](https://actaneurocomms.biomedcentral.com/articles/10.1186/2051-5960-2-42): three right brain hemispheres from human adults were stored in 10% formalin at 4ºC for three years. Then samples were taken and stored in formalin for another 10 years. Some samples were also flash frozen. Preservation seems to be very good, and there are electron microscopy images available.
-### Evidence against
+
+### Evidence against the adequacy of immersion fixation
+
 * > "Last year we decided to broaden our investigations to delayed chemical fixation and we have not been pleased at what we have observed so far. After 1.5 years of room temperature storage the delayed aldehyde fixed brains are falling apart and continue to decompose. In small animals one might imagine that such perfusion impairment could be overcome by immersing the brains in the fixative instead but human brains are simply too large. By the time that the fixative would have reached the core of the brain, extensive autolysis will have occurred." Source: [In Praise of Cold](https://www.biostasis.com/in-praise-of-cold/)
+
 
 ## Vapor fixation
 This treatment would be useful right after freeze-drying or a similar procedure that renders an unfixed, porous tissue. Formaldehyde would be the logical choice because of its volatility, but glutaraldehyde [has also been tested successfully](https://www.hindawi.com/journals/ijbm/2017/8947823/). Glyoxal would presumably work too. After this gaseous fixation step, it might be desirable to add a postfixation step for lipids, which would be also straightforward since osmium tetroxide is also volatile. This postfixation agent can't be used together with the aldehydes in the same step, because they react with each other. Vapor fixation with aldehydes and osmium tetroxide is [well documented](https://www.ncbi.nlm.nih.gov/pubmed/6373915).
+
+## Formaldehyde hyperbaric fixation
+Very little corroboration is available about this technique, just one source describing a protocol and a device for fixation of fish specimens for a museum. It's worth exploring because the alleged increase in fixation speed is very drastic, processing in two days what would normally take a month or so via immersion fixation.
+
+* [Formaldehyde hyperbaric fixation](https://www.researchgate.net/publication/44735811_Formaldehyde_hyperbaric_fixation)
+
+
 ## Freeze drying
 Freeze drying would be an interesting option to look at if fixation can't be made fast enough. Freezing is comparatively quick. The downsides are:
 * Since we are assuming fixation isn't an option, we must also assume no cryoprotection, so there will be ice crystals
@@ -129,7 +153,9 @@ For whole organs:
 
 * [DEHYDRATION OF MACROSCOPIC SPECIMENS BY FREEZE SUBSTITUTION IN ACETONE](http://journal.plastination.org/archive/jp_vol.02.2/jp_vol.02.2_02-12.pdf)
 
-## High pressure treatments
+
+## High hydrostatic pressure for faster formaldehyde diffusion and lower fixation temperatures
+
 High pressures (500-1000 bar) have some interesting effects that may be relevant.
 * They increase the penetration rate of formaldehyde (and possibly other fixatives).
 * They lower the melting point of water, so that tissues can be stored at lower temperatures without freezing, which gives more time for fixation.
@@ -142,10 +168,6 @@ More information:
 * [Elevated Pressure Improves the Rate of Formalin Penetration while Preserving Tissue Morphology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2962427/)
 * [Preservation of rat hearts in subfreezing temperature isochoric conditions to - 8 °C and 78 MPa.](https://www.ncbi.nlm.nih.gov/pubmed/29395085)
 
-## Formaldehyde hyperbaric fixation
-Very little corroboration is available about this technique, just one source describing a protocol and a device for fixation of fish specimens for a museum. It's worth exploring because the alleged increase in fixation speed is very drastic, processing in two days what would normally take a month or so via immersion fixation.
-
-* [Formaldehyde hyperbaric fixation](https://www.researchgate.net/publication/44735811_Formaldehyde_hyperbaric_fixation)
 
 ## Convection-enhanced delivery
 This technique is used to deliver medicine such as chemotherapy drugs directly into the brain parenchima through a catheter, but presumably it can be adapted for bulk flow of fixatives. Reported infusion rates are from 0.1 up to 10 uL/min, 5 being quite typical.
