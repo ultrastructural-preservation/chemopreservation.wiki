@@ -6,4 +6,4 @@ Sources:
 
 * [FEDER, 1961: POLYVINYL ALCOHOL AS AN EMBEDDING MEDIUM FOR LIPID AND ENZYME HISTOCHEMISTRY](https://journals.sagepub.com/doi/pdf/10.1177/10.3.341)
 * [Malecki, 1987: Immunocytochemistry of contractile and cytoskeletal proteins in smooth muscle: Lowicryl, LR White, and polyvinylalcohol compared](https://link.springer.com/article/10.1007%2FBF01282287)
-* [Localization of Filamin in Smooth Muscle](https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC2114036&blobtype=pdf)
+* [Small, 1986: Localization of Filamin in Smooth Muscle](https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC2114036&blobtype=pdf)
