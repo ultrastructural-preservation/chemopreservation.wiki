@@ -206,7 +206,8 @@ For or purposes, we can distinguish these groups:
     * [GACH](https://github.com/ultrastructural-preservation/chemopreservation/wiki/GACH)
     * PMA (polyacrylamide)
   * **Water-soluble, lipid-preserving epoxies**
-    * **Durcupan** (not so good with lipids, but better microtome cutting properties)
+    * **Durcupan** (not as good as GACH for retaining lipids, but better microtome cutting properties)
+    * **The protective hydrogel SHIELD** (not confirmed for drying, but very likely to work)
     * **Others** (not confirmed to retain lipids): Aquon (water-soluble phase of Epon-812, not available commercially), Quetol-651
   * **Prepolymerized resins** (I don't know how they penetrate the cells, but their use is documented)
     * [PVA (polyvinyl alcohol)](https://github.com/ultrastructural-preservation/chemopreservation/wiki/PVA)
