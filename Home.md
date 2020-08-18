@@ -200,6 +200,7 @@ On the other hand, there are water-soluble monomers [such as GACH](https://www.r
 
 More information on GACH:
 * [Datasheet for Gach (Glutaraldehyde - Carbohydrazide)](https://www.emsdiasum.com/microscopy/technical/datasheet/15920.aspx)
+* [The GACH page in this wiki](https://github.com/ultrastructural-preservation/chemopreservation/wiki/GACH)
 
 ### Paraffin embedding
 > In this procedure, tissue is dehydrated through a series of graded ethanol baths to displace the water, and then infiltrated with wax. The infiltrated tissues are then embedded into wax blocks. Once the tissue is embedded, it is stable for many years.
