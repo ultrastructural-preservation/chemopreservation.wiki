@@ -172,12 +172,12 @@ For or purposes, we can distinguish these groups:
  * Hydrophobic: Typically epoxy resins. Very popular for EM. They need full dehydration with alcohol or ethanol
  * Water-soluble, lipid-extracting: Typically acrylic resins, although there are some epoxy too. They tolerate some residual water in the tissue, but lipids are removed anyway, either because some 70% dehydration with organic solvent is required, or because the resin itself dissolves the lipids. The presence of water simply helps avoid protein denaturation, which is useful for IHC. In fact, the hydrophilic surface is better for IHC than the surface of hydrophobic resins, so it's not about the lipids at all. Some of these resins can be cured at very low temperatures (-60 to -80ºC for the lowicryls), which can lead to low lipid extraction, but this requires UV or blue light, which doesn't scale to whole organs.
 * Lipid-preserving resins: these are water-soluble resins that don't require any organic solvents and don't dissolve the lipids either. The main examples are:
- * Glutaraldehyde-based
-  * GACH
-  * PMA (polyacrylamide)
- * Durcupan (not so good with lipids, but better microtome cutting properties)
- * Prepolymerized resins (I don't know how they penetrate the cells, but their use is documented)
-  * PVA (polyvinyl alcohol)
+  * Glutaraldehyde-based
+    * GACH
+    * PMA (polyacrylamide)
+  * Durcupan (not so good with lipids, but better microtome cutting properties)
+  * Prepolymerized resins (I don't know how they penetrate the cells, but their use is documented)
+    * PVA (polyvinyl alcohol)
 
 Regarding the hydrophobic resins, typically used for EM:
 
