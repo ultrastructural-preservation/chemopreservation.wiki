@@ -154,9 +154,32 @@ This technique is used to deliver medicine such as chemotherapy drugs directly i
 
 ## Embedding
 
-### Thermosetting polymer embedding
+Long-term storage of histological specimens at room temperature is usually done through a protective embedding, so that they are mechanically locked in place, protected from the air and also ready for various microscopy techniques. So it's important that slices can be cut with a microtome, unless the embedding is extractable and can be replaced by a more suitable one in small samples, or samples can be explored in some other way, or we simply decide to give up the ability to directly assess ultrastructure preservation quality.
 
-This is a very common embedding technique in which a monomer infiltrates the specimen and it's later polymerized by raising the temperature (up to 37-60ºC, depending on the polymer). Usually, water is first replaced with an organic solvent (like acetone) which carries the monomer. This has the advantage of removing all the water (and therefore the long-term risk of biomolecule hydrolysis) but it may wash away cell membrane lipids unless an osmium tetroxide post-fixation step is added.
+Some criteria to consider are:
+
+* Are all important biomolecules retained (Vs washed out. The main problem is with lipids)?
+* Is ultrastructure well preserved? (biomolecules might be preserved but tissues scrambled, and OTOH, the may be lost but their shapes retained)
+* How hard is it to assess preservation quality in individual specimens? (can we easily cut slices for EM? are we limited to EM or can we also do IHC and the like? can we somehow get whole block access for tagging, in small samples, or only the surface of the slice? can we do expansion microscopy in those samples? )
+
+### Resin embedding
+
+This is a very common embedding technique in which a monomer infiltrates the specimen and it's later polymerized by raising the temperature (up to 37-60ºC, depending on the polymer), or at lower temperatures for small tissue blocks if the resin allows it, either through UV (or sometimes blue light) or using an "accelerator".
+
+For or purposes, we can distinguish these groups:
+
+* Lipid-extracting resins: they tend to remove all lipids unless complex and expensive postfixation steps (osmium tetroxide, uranyl acetate, etc) are taken. They can be:
+** Hydrophobic: Typically epoxy resins. Very popular for EM. They need full dehydration with alcohol or ethanol
+** Water-soluble, lipid-extracting: Typically acrylic resins, although there are some epoxy too. They tolerate some residual water in the tissue, but lipids are removed anyway, either because some 70% dehydration with organic solvent is required, or because the resin itself dissolves the lipids. The presence of water simply helps avoid protein denaturation, which is useful for IHC. In fact, the hydrophilic surface is better for IHC than the surface of hydrophobic resins, so it's not about the lipids at all. Some of these resins can be cured at very low temperatures (-60 to -80ºC for the lowicryls), which can lead to low lipid extraction, but this requires UV or blue light, which doesn't scale to whole organs.
+* Lipid-preserving resins: these are water-soluble resins that don't require any organic solvents and don't dissolve the lipids either. The main examples are:
+** Glutaraldehyde-based
+*** GACH
+*** PMA (polyacrylamide)
+** Durcupan (not so good with lipids, but better microtome cutting properties)
+** Prepolymerized resins (I don't know how they penetrate the cells, but their use is documented)
+*** PVA (polyvinyl alcohol)
+
+Regarding the hydrophobic resins, typically used for EM:
 
 [Mikula, Shawn & Denk, Winfried. (2015). High-resolution whole-brain staining for electron microscopic circuit reconstruction. Nature methods. 12. 10.1038/nmeth.3361.](https://www.researchgate.net/publication/274900108_High-resolution_whole-brain_staining_for_electron_microscopic_circuit_reconstruction)
 
