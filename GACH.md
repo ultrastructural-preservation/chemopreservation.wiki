@@ -1,3 +1,5 @@
+[GACH datasheet.](https://www.emsdiasum.com/microscopy/technical/datasheet/15920.aspx)
+
 ### [Heckman and Barnett, 1973: GACH: A Water-Miscible, Lipid-Retaininig Embedding Polymer for Electron Microscopy](https://www.sciencedirect.com/science/article/abs/pii/S0022532073800139?via%3Dihub)
 
 **Plasticizers**. Of the plasticizing substances added to G A C H , only dibutylphthalate produced a more pliable polymer. Because of the possibility of enhanced lipid extraction, however, the pure, relatively brittle mixtures of G A C H were used for the experiments reported here.
