@@ -185,7 +185,7 @@ For or purposes, we can distinguish these groups:
     * PMA (polyacrylamide)
   * Durcupan (not so good with lipids, but better microtome cutting properties)
   * Prepolymerized resins (I don't know how they penetrate the cells, but their use is documented)
-    * PVA (polyvinyl alcohol)
+    * [PVA (polyvinyl alcohol)](https://github.com/ultrastructural-preservation/chemopreservation/wiki/PVA)
 
 Regarding the hydrophobic resins, typically used for EM:
 
