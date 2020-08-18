@@ -14,7 +14,7 @@ Pease (197313) reported on the use of glycol-methacrylate copolymerized with glu
 
 ### [Specimen Preparation for Transmission Electron Microscopy (Book by Dykstra 1992)](https://link.springer.com/chapter/10.1007/978-1-4684-0010-6_2)
 **5. Miscellaneous Water-Miscible Media**
-Miscellaneous water-miscible media, such as urea-aldehyde (Pease and Peterson, 1972) and** Heckman's and Barmett's (1973) glutaraldehyde-carbohydrazide (GACH)**, were introduced in the early 1970s to increase lipid retention and to produce sections that were accessible for enzyme histochemistry. **These techniques have been supplanted by the modem acrylic resins** introduced in the 1980s (Lowicryls, LR White resins).
+Miscellaneous water-miscible media, such as urea-aldehyde (Pease and Peterson, 1972) and **Heckman's and Barmett's (1973) glutaraldehyde-carbohydrazide (GACH)**, were introduced in the early 1970s to increase lipid retention and to produce sections that were accessible for enzyme histochemistry. **These techniques have been supplanted by the modem acrylic resins** introduced in the 1980s (Lowicryls, LR White resins).
 
 ### [Stratton, 1982: THE LIPID SOLUBILITY OF FIXATIVE, STAINING AND EMBEDDING MEDIA, AND THE INTRODUCTION OF LX-112 AND POLY/BED-812 AS DEHYDRANTS FOR EPOXY RESIN EMBEDMENT](https://www.sciencedirect.com/science/article/abs/pii/0040816682900039)
 
