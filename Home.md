@@ -204,7 +204,7 @@ For or purposes, we can distinguish these groups:
 * **Lipid-preserving resins:** these are water-soluble resins that don't require any organic solvents and don't dissolve the lipids either. The main examples are:
   * **Glutaraldehyde-based**
     * [GACH](https://github.com/ultrastructural-preservation/chemopreservation/wiki/GACH)
-    * PMA (polyacrylamide)
+    * [PAM (polyacrylamide)](https://github.com/ultrastructural-preservation/chemopreservation/wiki/PAM)
   * **Water-soluble, lipid-preserving epoxies**
     * **Durcupan** (not as good as GACH for retaining lipids, but better microtome cutting properties)
     * **The protective hydrogel SHIELD** (not confirmed for drying, but very likely to work)
