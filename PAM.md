@@ -1,6 +1,6 @@
 ### PAM (Polyacrylamide)
 
-PAM is an aqueous embedding medium similar in some ways to GACH. It's way more popular as a wet hydrogel (like in CLARITY) than in a dried form. One use case is to cryoprotect and improve cutting characteristics in frozen specimens for cryo-EM. For this purpose, no glutharaldehyde is added. But for its use as a room-temperature resin, first it's polymerized, then air dried, then submerged in glutaraldehyde solution for crosslinking. After that, it won't swell in contact with water.
+PAM is an aqueous embedding medium similar in some ways to [GACH](https://github.com/ultrastructural-preservation/chemopreservation/wiki/GACH). It's way more popular as a wet hydrogel (like in CLARITY) than in a dried form. One use case is to cryoprotect and improve cutting characteristics in frozen specimens for cryo-EM. For this purpose, no glutharaldehyde is added. But for its use as a room-temperature resin, first it's polymerized, then air dried, then submerged in glutaraldehyde solution for crosslinking. After that, it won't swell in contact with water.
 
 Sources:
 
