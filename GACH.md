@@ -22,7 +22,7 @@ Efforts to avoid or minimize the leaching out of cellular constituents have resu
 
 Each of these procedures attempts to provide polymerization of the embedment medium in the presence of substantial amounts of water. Because of **practical and technical problems**, these new embedding media have never become very popular (**see Stratton, 1976**, for discussion and references).
 
-### (Stratton, 1976: THE INVESTIGATION OF VINYLCYCLOHEXANE DIOXIDE AS A POLAR DEHYDRANT FOR THE IMPROVED RETENTION OF LIPIDS IN THE SPURR EMBEDMENT)[https://www.sciencedirect.com/science/article/abs/pii/0040816676900422]
+### [Stratton, 1976: THE INVESTIGATION OF VINYLCYCLOHEXANE DIOXIDE AS A POLAR DEHYDRANT FOR THE IMPROVED RETENTION OF LIPIDS IN THE SPURR EMBEDMENT](https://www.sciencedirect.com/science/article/abs/pii/0040816676900422)
 
 Many of the limitations imposed by conventional procedures can now be avoided by using one or more of the new water-miscible embedding media: **GACH medium (Heckman and Barrett, 1973)**, 2-hydroxypropyl methacrylate medium (Leduc and Holt, 1965), hydroxyethyl methacrylate glutaraldehyde urea medium (Pease, 1973), or glutaraldehyde urea medium (Pease and Peterson, 1972b). Although each of these water-containing embedments approaches the extraction problem a little differently than do the others, they all provide polymerization of the media in the presence of substantial amounts of water at room temperature. The lipid and carbohydrate moieties are better preserved since the polymerization takes place in aqueous medium, thus providing structural support for these moieties up to and during the hardening process. Also, often the high temperatures that destroy many enzyme activities are eliminated.
 
