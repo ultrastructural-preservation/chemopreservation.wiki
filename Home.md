@@ -39,7 +39,7 @@ The main emphasis of this wiki will be on **solid chemopreservation (solid ultra
 _**Note:** to the best of our knowledge, there's no need to define **uninterruptible refrigerated ultrastasis** (no such protocol has been proposed), or to refine **interruptible refrigerated ultrastasis** into solid and liquid forms (no solid form has been proposed)._
 
 
-## Advantges and drawbacks of solid chemopreservation compared to cryonics and vitrifixation
+## Advantages and drawbacks of solid chemopreservation compared to cryonics and vitrifixation
 
 If a **solid ultrastasis** technique was developed that could serve as a drop-in replacement for cryonics (one which is applicable with acceptable quality in every situation where cryonics is an option), brain preservation would probably become a dramatically more affordable, reliable, convenient and popular practice. Room-temperature storage removes the need for:
 
@@ -72,6 +72,27 @@ Many techniques which are useful for cryopreservation are either directly applic
 At this point there doesn't seem to be a peer-reviewed protocol for **solid chemopreservation**.
 
 At least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/services.html)) seems to offer a form of **vitrifixation** similar to **ASC**. Interestingly, they [also offer](http://oregoncryo.com/services.html) **liquid storage** at a very affordable price. That said, it's a very new organization, we still need to confirm whether it's fully operational and those services are indeed available to the general public.
+
+## Summary of feasibility, main concerns and most promising techniques
+
+In short, there seems to be reason to believe that a viable protocol for **solid ultrastasis** can be developed in the not-too-distant future, given enough funding for reasearch and validation. Some crucial characteristics we want:
+
+* **No need for zero or unusually short PMIs:** the acceptable PMI (post-mortem interval) should ideally be determined by the damage already present, much like it is for cryonics. In any case, accepting routine anatomopathologic PMIs (a couple of hours at room temperature, plus several hours, maybe a day or two, in the morgue) would greatly lower logistic complexity and therefore cost and accessibility.
+* **No overly expensive, radioactive or otherwise impractical treatments:** we should avoid the use of **osmium tetroxide** (very expensive, extremely toxic and volatile) and **uranyl acetate** (toxic, radioactive). Other, moderately toxic heavy metal stains like **lead citrate** might be acceptable, but their usefulness is limited without OsO4 and UAc, and there's no real need to use them. Inexpensive, low toxicity replacements exist, namely, for instance for LR White acrylic resin embedding, a combination of **tannic acid(TA)** as a mordant and **phosphotungstic acid (PTA)** in the dehydration medium (typically ethanol). Some other low toxicity heavy metal stains to replace UAc are **neodymium acetate** and several **lantanide salts**, but it's unclear whether they help preserve cell membranes or they are only stains in the strict sense. Using a **protective hydrogel** can simply make the loss of lipids acceptable because their shape is retained and the rest of biomolecules are adequately supported, as it's done in clearing protocols for optical microscopy. Using a water-soluble, lipid-retaining medium is also an option, at the cost of obtaining a less robust polymer than would be obtainable with a nearly pure (free of water and other solvents) monomer.
+* **Durability:** we should pay attention to phenomena like recrystalization and maybe non-enzymatic proteolysis. Resistance to suboptimal conditions of temperature and humidity is also important.
+
+### Fixation
+
+We should use some combination of formaldehyde, glutharaldehyde and glyoxal. It's also important to distinguish **primary fixation**, which only aims to stop the autolytic destruction of tissues by binding and denaturing the relevant enzymes, from **secondary fixation**, which aims to protect the tissues for long-term storage or further processing. Both kinds of fixation can be combined in one, but that doesn't have to be the case.
+
+Formaldehyde is usually preferred for large organs in anatomopathology because of its high diffusion rate, but some sources point out that the actual fixation rate is much lower, and it's said to introduce more fixation artifacts than glutharaldehyde.
+
+Glutaraldehyde is usually favored for EM, because it leads to better ultrastructure, but its diffusion rate is much lower, although it does fix tissues faster than formaldehyde once it reaches them. An advantage of glutharaldehyde is that, unlike formaldehyde, it's not very volatile and it's not classified as a known carcinogen.
+
+For IHC, formaldehyde is said to be better than glutharaldehyde because it leads to less protein denaturation, and also because glutharaldehyde-fixed tissues tend to develop spontaneous fluorescence which can interfere with the observation of fluorescent stains.
+
+Glyoxal is reported to combine the advantages of the two other aldehydes (fast to diffuse and to act, good for IHC and ultrastructure, not a known carcinogen, not quite as volatile as formaldehyde). The main problem is the lack of validation, that is, it's not used very frequently.
+
 
 # Relevant research topics
 
