@@ -73,7 +73,7 @@ At this point there doesn't seem to be a peer-reviewed protocol for **solid chem
 
 At least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/services.html)) seems to offer a form of **vitrifixation** similar to **ASC**. Interestingly, they [also offer](http://oregoncryo.com/services.html) **liquid storage** at a very affordable price. That said, it's a very new organization, we still need to confirm whether it's fully operational and those services are indeed available to the general public.
 
-## Summary of feasibility, main concerns and most promising techniques
+## Summary: feasibility, main concerns, most promising techniques
 
 In short, there seems to be reason to believe that a viable protocol for **solid ultrastasis** can be developed in the not-too-distant future, given enough funding for reasearch and validation. Some crucial characteristics we want:
 
@@ -81,11 +81,49 @@ In short, there seems to be reason to believe that a viable protocol for **solid
 * **No overly expensive, radioactive or otherwise impractical treatments:** 
 * **Durability:** we should pay attention to phenomena like recrystalization and maybe non-enzymatic proteolysis. Resistance to suboptimal conditions of temperature and humidity is also important.
 
-### Fixation and protection
+A suitable preservation protocol will usually have the following steps:
+
+* Fixation
+* Hydrogel-based protection
+* Infiltration
+* Solidification (drying or curing)
+* Coating (only for humidity-sensitive embeddings, maybe it's best to rely of packaging)
+* Packaging (may include bags of chemicals against humidity, oxygen and other contaminants)
+
+
+### Fixation
 
 We should start with a fast **primary fixation** which is not too detrimental for IHC purposes, which means we should only use moderate amounts of glutharaldehyde and larger amounts of formaldehyde and/or glyoxal. Then we may want to secure the ultrastructure with the SHIELD treatment, a IHC-friendly, epoxide protective hydrogel.
 
-### 
+### Hydrogel-based protection
+
+This step can be optional, depending on the kind of procedure, but it's very versatile, compatible with most kinds of subsequent treatments, so it's generally recommended. It stabilizes proteins against denaturing, which is good for IHC, and it preserves the shape of membranes and organelles (good for ultrastructure) while attaching to membrane proteins (again, good for IHC). Being an hydrogel, the tissues remain accessible to water and other solvents for further treatment.
+
+### Infiltration
+
+We mainly contemplate these options:
+
+* **A solid, water-soluble, extractable medium like PEG, after hydrogel-based protection.** This would preserve the lipids, IHC properties and 3D accessibility of tissues. So it would maximize immediate preservation and quality assurance. It would also be quite inexpensive and straightforward. The downside is some concerns about robustness and durability, since the embedding medium is hygroscopic and partially water-soluble, so it needs protection against humidity, either through adequate packaging or some coating or both.
+
+* **A tested water-based, insoluble embedding medium.** This may make the "hydrogel-based protection" step unnecessary, but still compatible. It's also friendly to IHC, but only the surface is available, so microscopic analysis of biopsies will require extensive slicing. Some options are GACH, Durcupan, PAM, maybe PVA. This option is simple, inexpensive and quite durable and robust. **It may well be the best option overall.** The downside, compared to PEG embedding, is that we only have surface access for biopsy staining, not 3D acess. Compared to acrylic resin embedding, the downside is that for a large organ like the brain it can take a long time to fully dry, and there's always more water trapped in the polymer because we didn't infiltrate with a pure, solvent-free monomer at any point.
+
+* **A low-viscosity, hydrophilic acrylic resin like [LR White](https://www.emsdiasum.com/microscopy/technical/datasheet/14380_LR_white.aspx) or [Lowicryl K11M](https://www.emsdiasum.com/microscopy/technical/datasheet/14330b.aspx).** This should be done after a good hydrogel-based protection, then aqueous tannic acid, and then partial (ca 70%) dehydration with ethanol, to which phosphotungstic acid (PTA) is added. This option is the most robust and durable. The downsides is a somewhat higher cost, the slow diffusion of TA and PTA (unless we don't mind losing much of the lipids because their shape is preserved), some loss of immunorreactivity and, of course, only surface rather than 3D access for staining.
+
+### Solidification
+
+Aqueous embeddings are usually air dried at room temperature. In order to further minimize protein denaturation, the first stage of drying, where much water is still present, can be done in a dessicator at 4ºC or so. Vaccuum can also accelerate drying without raising the temperature, but it adds some cost and complexity.
+
+Acrylic resins are cured at 40-60 ºC. We should try to keep the temperature as low as possible, especially to preserve immunoreactivity but also ultrastructure. Also, if the temperature gets too high, it can lead to runaway polymerization, which is very exothermic. An option is to start at around 40ºC and gradually increase it as the resin hardens. Vacuum is mentioned in the literature as a way to lower curing temperatures, and in this case it's well worth it. For small samples, it's common to polymerize at very low temperatures (from -15ºC for LR WHITE, down to -80ºC for some Lowicryls) via UV or blue light, but there's no easy way to do that with a large organ. Possible options to explore are upconverting nanoparticles that transfrom NIR (near infrared, more penetrating than visible light) into blue light, or X-ray curing, but we haven't found literature about their use in microscopy, so heat curing should be good enough, and if it isn't, then acrylic resins should be avoided altogether for now, given that other good options are available.
+
+
+### Coating
+
+For long-term storage, we may want to cover the specimen with a protective coat, made of a polymer which wouldn't be acceptable for embedding. For instance, after PEG embedding we can add a lacquer progressively, in thin layers, so that the solvent evaporates before it can alter the embedding. It remains to be seen whether this treatment would be advisable.
+
+### Packaging
+
+Packaging should at least protect the brain mechanically, against light and air (especially oxygen and moisture). Besides being airtight, it's probably a good idea to include a dessicant against moisture and iron filings against oxygen. It should also provide insulation against temporary high temperatures, including several hours a day above 40ºC, and even fire. If many brains are stored together, the most costly forms of protection can be provided collectively rather than individually. For at least the first few months, maybe years, the brain should be subject to periodic visual inspection and other mild forms of maintenance.
+
 
 # Relevant research topics
 
