@@ -298,3 +298,6 @@ Expansion microscopy has been combined with [LSFM (Light sheet fluorescence micr
 
 More information: [Thanks to rapid, 3D imaging, anyone can tour the fly brain](https://news.berkeley.edu/2019/01/17/thanks-to-rapid-3d-imaging-anyone-can-tour-the-fly-brain/)
 
+# Resources
+
+* [Seven approaches for accelerating immersion fixation in brain banking](https://brainslab.wordpress.com/2019/06/26/six-approaches-for-accelerating-immersion-fixation-in-brain-banking/)
