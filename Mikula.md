@@ -1,7 +1,5 @@
 **Shawn Mikula** worked on [whole-brain resin embedding](https://www.brainpreservation.org/mikulaevaluationpage/), one of the technologies competing for the BPF prize eventually won by the ASC technique. Unfortunately [he passed away in 2018](https://loop.frontiersin.org/people/3625/bio). 
 
-A representative quote from Shawn Mikula's work on mouse brain preservation in epoxy resin:
-
 [Mikula, Shawn & Denk, Winfried. (2015). High-resolution whole-brain staining for electron microscopic circuit reconstruction. Nature methods. 12. 10.1038/nmeth.3361](https://www.researchgate.net/publication/274900108_High-resolution_whole-brain_staining_for_electron_microscopic_circuit_reconstruction).
 
 Abstract:
