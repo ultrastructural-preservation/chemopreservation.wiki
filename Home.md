@@ -39,7 +39,7 @@ The main emphasis of this wiki will be on **solid chemopreservation (solid ultra
 _**Note:** to the best of our knowledge, there's no need to define **uninterruptible refrigerated ultrastasis** (no such protocol has been proposed), or to refine **interruptible refrigerated ultrastasis** into solid and liquid forms (no solid form has been proposed)._
 
 
-## Solid chemopreservation compared to cryonics and vitrifixation
+## Advantges and drawbacks of solid chemopreservation compared to cryonics and vitrifixation
 
 If a **solid ultrastasis** technique was developed that could serve as a drop-in replacement for cryonics (one which is applicable with acceptable quality in every situation where cryonics is an option), brain preservation would probably become a dramatically more affordable, reliable, convenient and popular practice. Room-temperature storage removes the need for:
 
@@ -47,9 +47,11 @@ If a **solid ultrastasis** technique was developed that could serve as a drop-in
 * special storage facilities
 * the continued existence of organizations responsible for those tasks
 
-Of course, developing such a chemopreservation procedure is easier said than done.
+In theory, solid ultrastasis would allow cheap and robust storage options like storage in remote warehouses with only security camera vigilance, if any. Temperature stability can be provided through simple, passive means like insulation and thermal inertia. Another option, if the legal framework makes it possible, would be for families to keep the preserved brains of their loved ones, much like some currently keep their ashes. This would make the long-term storage cost essentially zero without having to rely on massive economies of scale. This is an important detail, because cryonics could indeed be made reasonably affordable if it became popular enough, but not so much as things are.
 
-Some casual discussion of the advantages, drawbacks and relevant issues:
+Of course, developing such a chemopreservation procedure is easier said than done, and that's the main problem.
+
+Some discussion of the advantages, drawbacks and relevant issues:
 
 * [In Praise of Cold](https://www.biostasis.com/in-praise-of-cold/)
 * [Chemopreservation: The Good, the Bad and the Ugly](https://alcor.org/Library/html/chemopreservation.html)
