@@ -205,6 +205,8 @@ The best current example is SHIELD:
 
 This is a very common embedding technique in which a monomer infiltrates the specimen and it's later polymerized by raising the temperature (up to 37-60ºC, depending on the polymer), or at lower temperatures for small tissue blocks if the resin allows it, either through UV (or sometimes blue light) or using an "accelerator".
 
+Resin embedding was one of the techniques competing for the BPF prize, eventually won by the ASC technique. The resin embedding team was led by [Shawn Mikula](https://github.com/ultrastructural-preservation/chemopreservation/wiki/Mikula).
+
 For or purposes, we can distinguish these groups:
 
 * **Lipid-extracting resins:** they tend to remove all lipids unless complex and expensive postfixation steps (osmium tetroxide, uranyl acetate, etc) are taken. They can be:
