@@ -252,7 +252,7 @@ More information:
 * [Recent Advances and Future Direction in Lyophilisation and Desiccation of Mesenchymal Stem Cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002305/)
 * [Disaccharides Protect Antigens from Drying-Induced Damage in Routinely Processed Tissue Sections](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4810794/)
 
-### PEG (macrogol) embedding
+### PEG (polyethylene glycol, AKA carbowax, macrogol) embedding
 PEG embedding is an interesting alternative to paraffin embedding. Since PEG is water-soluble, there's no need to use solvents that may damage cell membranes. Also, for the same reason, residual water is presumably captured by the embedding medium instead of being excluded from it and kept close to the tissue, as it happens with paraffin. This might reduce the long-term risk of hydrolysis triggered by residual humidity. It has been [tested on brain tissue](https://www.ncbi.nlm.nih.gov/pubmed/6188002) with possitive results. There's also a report on its use [combined with a water-insoluble polyvinyl acetate resin](https://www.tandfonline.com/doi/abs/10.3109/10520296609116308?journalCode=ibih19).
 
 ## Slicing
