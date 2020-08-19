@@ -212,7 +212,18 @@ For or purposes, we can distinguish these groups:
   * **Prepolymerized resins** (I don't know how they penetrate the cells, but their use is documented)
     * [PVA (polyvinyl alcohol)](https://github.com/ultrastructural-preservation/chemopreservation/wiki/PVA)
 
-Regarding the hydrophobic resins, typically used for EM:
+
+In normal laboratory use, much attention is given to factors like:
+
+* **Hydrophilic or hydrophobic:** for IHC, hydrophilic surfaces work better, which usually means acrylic rather than epoxy resins. For EM it doesn't matter. It may seem that we should prefer an acrylic resin for more versatile microscopy, but given considerations such as lipid extraction and 3D access to tissue samples, it's not so simple.
+* **Viscosity, especially at low temperatures:** the more viscous, the slower to infiltrate. It matters for large specimens, so we do care about it, but again, other factors may become more critical.
+* **Lowest temperatures for infiltration and polymerization:** a low infiltration temperature usually leads to less lipid loss and protein denaturation and better ultrastructure. For best results, polymerization should also be done at low temperature, usually via UV light or blue light.
+
+For our purposes, there's no easy way to send this light deep into the tissues, so we would have to heat up the specimen, with subsequent loss of lipids. It's also worth mentioning that Osmium tetroxide, besides being prohibitively expensive and very toxic, interferes with IHC, so it really should be avoided, which makes the loss of lipids more pronounced. In low-temperature acrylic embedding protocols for IHC, instead of osmium tetroxide, membranes are stabilized with uranyl acetate, which has its own problems, like being heavily regulated as a radioactive material. There are some substitutes for uranyl acetate as a stain, but for membrane stabilization purposes it's not so easy. It's been reported that a TA (tannic acid) solution bath, followed by the addition of PTA (phosphotungstic acid) in the dehydration medium (cold ethanol) can lead to good lipid retention in the LR White acrylic resin. The problem is that both are slow to diffuse in the tissues, being usually limited to specimens of less than 1cm. 
+
+All things considered, low temperature infiltration (far below 0ºC) does't seem the way to go for large specimens like a human brain. Instead, it seems that the first step should embedding in an aqueous hydrogel, and then dry this gel either directly or after adding further aqueous media.
+
+A representative quote from Shawn Mikula's work on mouse brain preservation in epoxy resin:
 
 [Mikula, Shawn & Denk, Winfried. (2015). High-resolution whole-brain staining for electron microscopic circuit reconstruction. Nature methods. 12. 10.1038/nmeth.3361.](https://www.researchgate.net/publication/274900108_High-resolution_whole-brain_staining_for_electron_microscopic_circuit_reconstruction)
 
