@@ -3,6 +3,8 @@
 # About
 This wiki is intended as a compendium of everything related to **ultrastructural chemopreservation**, that is, chemical preservation of either whole human beings or human brains at room temperature with enough quality to discern every ultrastructural detail of neurons that may play a role in encoding long-term memory and personality. In other words, techniques that can accomplish the goals of cryonics without the need for low temperatures.
 
+We also call it **"room temperature ultrastructural biostasis"** or **"room temperature ultrastasis"**, for short. We focus on solid forms, so it would be **"solid ultrastasis"**.
+
 # Overview and basic concepts
 Some concept definitions may help classify and compare different preservation techniques.
 
