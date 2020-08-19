@@ -16,7 +16,7 @@ Some concept definitions may help classify and compare different preservation te
 
 * **Ultrastasis (AKA "ultrastructural biostasis", "ultrapreservation", "ultrastructural preservation" or "brain preservation" )**: a more concrete characterization of one-way biostasis. A procedure that aims to ensure long-term preservation of (at least) the human brain, including the ultrastructural details which encode long-term memory and personality according to widely accepted neuroscientific doctrine.
 
-* **cryogenic ultrastasis:** ultrastasis based on the use of [cryogenic](https://en.wikipedia.org/wiki/Cryogenics) temperatures. We assume that it's always in a solid state. It can be uninterruptible or interruptible.
+* **Cryogenic ultrastasis:** ultrastasis based on the use of [cryogenic](https://en.wikipedia.org/wiki/Cryogenics) temperatures. We assume that it's always in a solid state. It can be uninterruptible or interruptible.
 
 
 * **Uninterruptible cryogenic ultrastasis (AKA cryonics)**: ultrastasis through [cryogenic](https://en.wikipedia.org/wiki/Cryogenics) (or near-cryogenic) temperatures alone. The main focus is on minimal biochemical disruption, keeping the tissues as close to viability as possible. Since the tissues are not chemically fixed, and some ice crystal formation is sometimes allowed, this procedure assumes uninterrupted storage at cryogenic temperatures. It's worth emphasizing that long before autolysis and putrefaction become a concern, raising the temperature may lead to melting and mixing of damaged tissues, and even before that, to recrystallization. Both are potentially disastrous and must be avoided.
