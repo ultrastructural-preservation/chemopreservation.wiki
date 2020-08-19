@@ -14,7 +14,7 @@ Some concept definitions may help classify and compare different preservation te
 
 * **One-way biostasis:** an artificial biostasis proecedure where no method is currently available to bring the subject back to active life, but it's hoped that one will be developed in the future. Often called simply "biostasis" in cryonics circles, to abbreviate.
 
-* **Ultrastasis (AKA "ultrastructural biostasis", "ultrapreservation", "ultrastructural preservation" or "brain preservation" )**: a more concrete characterization of one-way biostasis. A procedure that aims to ensure long-term preservation of (at least) the human brain, including the ultrastructural details which encode long-term memory and personality according to widely accepted neuroscientific doctrine.
+* **Ultrastasis (AKA "ultrastructural biostasis" or "brain preservation" )**: a more concrete characterization of one-way biostasis. A procedure that aims to ensure long-term preservation of (at least) the human brain, including the ultrastructural details which encode long-term memory and personality according to widely accepted neuroscientific doctrine.
 
 * **Cryogenic ultrastasis:** ultrastasis based on the use of [cryogenic](https://en.wikipedia.org/wiki/Cryogenics) temperatures. We assume that it's always in a solid state. It can be uninterruptible or interruptible.
 
