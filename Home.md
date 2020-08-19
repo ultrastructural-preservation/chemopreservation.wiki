@@ -234,15 +234,6 @@ For our purposes, there's no easy way to send this light deep into the tissues, 
 
 All things considered, low temperature infiltration (far below 0ºC) does't seem the way to go for large specimens like a human brain. Instead, it seems that the first step should embedding in an aqueous hydrogel, and then dry this gel either directly or after adding further aqueous media.
 
-A representative quote from Shawn Mikula's work on mouse brain preservation in epoxy resin:
-
-[Mikula, Shawn & Denk, Winfried. (2015). High-resolution whole-brain staining for electron microscopic circuit reconstruction. Nature methods. 12. 10.1038/nmeth.3361.](https://www.researchgate.net/publication/274900108_High-resolution_whole-brain_staining_for_electron_microscopic_circuit_reconstruction)
-
-**Abstract**:
-> Currently only electron microscopy provides the resolution necessary to reconstruct neuronal circuits completely and with single-synapse resolution. Because almost all behaviors rely on neural computations widely distributed throughout the brain, a reconstruction of brain-wide circuits-and, ultimately, the entire brain-is highly desirable. However, these reconstructions require the undivided brain to be prepared for electron microscopic observation. Here we describe a preparation, BROPA (brain-wide reduced-osmium staining with pyrogallol-mediated amplification), that results in the preservation and staining of ultrastructural details throughout the brain at a resolution necessary for tracing neuronal processes and identifying synaptic contacts between them. Using serial block-face electron microscopy (SBEM), we tested human annotator ability to follow neural 'wires' reliably and over long distances as well as the ability to detect synaptic contacts. Our results suggest that the BROPA method can produce a preparation suitable for the reconstruction of neural circuits spanning an entire mouse brain.
-
-_**Note**: Shawn Mikula [passed away in 2018](https://loop.frontiersin.org/people/3625/bio). It's unclear whether other researchers will continue his work on mouse brains. There's [a study](https://www.frontiersin.org/articles/10.3389/fnana.2018.00076/full) that uses a faster, modified version of BROPA (called fBROPA) on zebra fish brains, which are smaller._
-
 
 ### Paraffin embedding
 > In this procedure, tissue is dehydrated through a series of graded ethanol baths to displace the water, and then infiltrated with wax. The infiltrated tissues are then embedded into wax blocks. Once the tissue is embedded, it is stable for many years.
