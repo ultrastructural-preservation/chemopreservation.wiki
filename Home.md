@@ -71,7 +71,7 @@ At this point there doesn't seem to be a peer-reviewed protocol for **solid chem
 
 At least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/services.html)) seems to offer a form of **vitrifixation** similar to **ASC**. Interestingly, they [also offer](http://oregoncryo.com/services.html) **liquid storage** at a very affordable price. That said, it's a very new organization, we still need to confirm whether it's fully operational and those services are indeed available to the general public.
 
-# Relevant topics
+# Relevant research topics
 
 ## Perfusion fixation
 
