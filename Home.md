@@ -30,7 +30,7 @@ Some concept definitions may help classify and compare different preservation te
 * **Solid ultrastasis (AKA "solid ultrastructural chemopreservation")**: a kind of **room temperature ultrastasis** where the specimen is preserved in a fully solid state, thereby ensuring negligible diffusion damage during long-term storage.
 
 
-The main emphasis of this wiki will be on **solid ultrastructural chemopreservation** (solid ultrastasis), because it best fits the goal of affordable, zero-maintainance long-term storage while minimizing the risk of gradual information-destroying chemical damage.
+The main emphasis of this wiki will be on **solid ultrastructural chemopreservation (solid ultrastasis)**, because it best fits the goal of affordable, zero-maintainance long-term storage while minimizing the risk of gradual information-destroying chemical damage.
 
 _**Note:** to the best of our knowledge, there's no need to define **uninterruptible refrigerated ultrastasis** (no such protocol has been proposed), or to refine **interruptible refrigerated ultrastasis** into solid and liquid forms (no solid form has been proposed)._
 
