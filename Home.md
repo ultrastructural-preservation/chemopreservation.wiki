@@ -78,12 +78,20 @@ At least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/
 In short, there seems to be reason to believe that a viable protocol for **solid ultrastasis** can be developed in the not-too-distant future, given enough funding for reasearch and validation. Some crucial characteristics we want:
 
 * **No need for zero or unusually short PMIs:** the acceptable PMI (post-mortem interval) should ideally be determined by the damage already present, much like it is for cryonics. In any case, accepting routine anatomopathologic PMIs (a couple of hours at room temperature, plus several hours, maybe a day or two, in the morgue) would greatly lower logistic complexity and therefore cost and accessibility.
-* **No overly expensive, radioactive or otherwise impractical treatments:** we should avoid the use of **osmium tetroxide** (very expensive, extremely toxic and volatile) and **uranyl acetate** (toxic, radioactive). Other, moderately toxic heavy metal stains like **lead citrate** might be acceptable, but their usefulness is limited without OsO4 and UAc, and there's no real need to use them. Inexpensive, low toxicity replacements exist, namely, for instance for LR White acrylic resin embedding, a combination of **tannic acid(TA)** as a mordant and **phosphotungstic acid (PTA)** in the dehydration medium (typically ethanol). Some other low toxicity heavy metal stains to replace UAc are **neodymium acetate** and several **lantanide salts**, but it's unclear whether they help preserve cell membranes or they are only stains in the strict sense. Using a **protective hydrogel** can simply make the loss of lipids acceptable because their shape is retained and the rest of biomolecules are adequately supported, as it's done in clearing protocols for optical microscopy. Using a water-soluble, lipid-retaining medium is also an option, at the cost of obtaining a less robust polymer than would be obtainable with a nearly pure (free of water and other solvents) monomer.
+* **No overly expensive, radioactive or otherwise impractical treatments:** 
 * **Durability:** we should pay attention to phenomena like recrystalization and maybe non-enzymatic proteolysis. Resistance to suboptimal conditions of temperature and humidity is also important.
 
-### Fixation
+### Fixation and protection
 
-We should use some combination of formaldehyde, glutharaldehyde and glyoxal. It's also important to distinguish **primary fixation**, which only aims to stop the autolytic destruction of tissues by binding and denaturing the relevant enzymes, from **secondary fixation**, which aims to protect the tissues for long-term storage or further processing. Both kinds of fixation can be combined in one, but that doesn't have to be the case.
+We should start with a fast **primary fixation** which is not too detrimental for IHC purposes, which means we should only use moderate amounts of glutharaldehyde and larger amounts of formaldehyde and/or glyoxal. Then we may want to secure the ultrastructure with the SHIELD treatment, a IHC-friendly, epoxide protective hydrogel.
+
+### 
+
+# Relevant research topics
+
+## Fixatives
+
+It's important to distinguish **primary fixation**, which only aims to stop the autolytic destruction of tissues by binding and denaturing the relevant enzymes, from **secondary fixation**, which aims to protect the tissues for long-term storage or further processing. Both kinds of fixation can be combined in one, but that doesn't have to be the case.
 
 Formaldehyde is usually preferred for large organs in anatomopathology because of its high diffusion rate, but some sources point out that the actual fixation rate is much lower, and it's said to introduce more fixation artifacts than glutharaldehyde.
 
@@ -94,7 +102,19 @@ For IHC, formaldehyde is said to be better than glutharaldehyde because it leads
 Glyoxal is reported to combine the advantages of the two other aldehydes (fast to diffuse and to act, good for IHC and ultrastructure, not a known carcinogen, not quite as volatile as formaldehyde). The main problem is the lack of validation, that is, it's not used very frequently.
 
 
-# Relevant research topics
+## Postfixation and heavy metal staining for electron microscopy
+
+One may naively believe that staining for electron microscopy is only relevant as a treatment applied to biopsies and not en bloc to the whole brain. In practice, though, these "stains" play a fundamental role in the protection of lipids against the aggressive dehydration in organic solvent that the resins used in EM typically require. Furthermore, the loss of lipids in certain conditions can lead to the collapse and destruction of delicate cellular structures and maybe even the loss of some proteins that were fixed with aldehydes. On the other hand, these postfixatives and stains tend to be expensive and very toxic (some even radioactive) and they can interfere with optical microscopy by making tissues much darker. The main chemicals in this category are:
+
+* **Osmium tetroxide (Os04):** it's the only chemical that reacts with the double bonds of unsaturated membrane phospholipids and makes them insoluble. It's not compatible with IHC, so in those cases UAc is used as a protective agent instead. It's very volatile, insidiously toxic and prohibitively expensive to use in large amounts.
+* **Uranyl acetate (UAc):** as a stain, it's applied after Os04, often in combination with lead citrate and other heavy metal salts. As a protective agent, it's dissolved in the dehydration medium at very low temperatures, usually for freeze-substitution. It's toxic and radioactive, so many candidate replacements have been developed. They tend to work well as stains, but the protective function is way harder to mimic.
+* **Lead citrate:** a heavy metal stain, almost harmless in comparison to the others.
+
+
+We should avoid the use of **osmium tetroxide** (very expensive, extremely toxic and volatile) and **uranyl acetate** (toxic, radioactive). Other, moderately toxic heavy metal stains like **lead citrate** might be acceptable, but their usefulness is limited without OsO4 and UAc, and there's no real need to use them. Inexpensive, low toxicity replacements exist, namely, for instance for LR White acrylic resin embedding, a combination of **tannic acid(TA)** as a mordant and **phosphotungstic acid (PTA)** in the dehydration medium (typically ethanol). Some other low toxicity heavy metal stains to replace UAc are **neodymium acetate** and several **lantanide salts**, but it's unclear whether they help preserve cell membranes or they are only stains in the strict sense.
+
+Using a **protective hydrogel** can simply make the loss of lipids acceptable because their shape is retained and the rest of biomolecules are adequately supported, as it's done in clearing protocols for optical microscopy. Using a water-soluble, lipid-retaining medium is also an option, at the cost of obtaining a less robust polymer than would be obtainable with a nearly pure (free of water and other solvents) monomer.
+
 
 ## Perfusion fixation
 
