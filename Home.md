@@ -66,7 +66,7 @@ Many techniques which are useful for cryopreservation are either directly applic
 * The ideal lab conditions **start with alive and healthy specimens**, where perfusion quality is optimal. In contrast, cryonics patients must be declared legally dead before the procedure can start, and in many real-world cases, for a variety of reasons, PMIs (post-mortem intervals) end up being quite long. This means that some regions of the brain may end up poorly fixed and poorly cryoprotected, which would negate the advantages of ASC.
 * If current ASC protocols are indeed as sensitive to impaired perfusion as feared by their proponents (hence the **BPF** insistence on antemortem application), that means neither **ASC** nor any chemopreservation protocol with similarly stringent requirements can work as a drop-in replacement of traditional cryonics, only as an option for those lucky cases where PMIs are short enough.
 
-# State of the art
+# Currently available options
 At this point there doesn't seem to be a peer-reviewed protocol for **solid chemopreservation**.
 
 At least one cryonics organization ([Oregon Cryonics](http://www.oregoncryo.com/services.html)) seems to offer a form of **vitrifixation** similar to **ASC**. Interestingly, they [also offer](http://oregoncryo.com/services.html) **liquid storage** at a very affordable price. That said, it's a very new organization, we still need to confirm whether it's fully operational and those services are indeed available to the general public.
