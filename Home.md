@@ -1,7 +1,7 @@
 **Welcome to the chemopreservation wiki!**
 
 # About
-This wiki is intended as a compendium of everything related to **ultrastructural chemopreservation**, that is, chemical preservation of either whole human beings or human brains at room temperature with enough quality to discern every ultrastructural detail of neurons that may play a role in encoding long-term memory and personality. In other words, techniques that can accomplish the goals of cryonics without the need for low temperatures.
+This wiki is intended as a compendium of everything related to **chemopreservation**, that is, chemical preservation of either whole human beings or human brains at room temperature with enough quality to discern every ultrastructural detail of neurons that may play a role in encoding long-term memory and personality. In other words, techniques that can accomplish the goals of cryonics without the need for low temperatures.
 
 We also call it **"room temperature ultrastructural biostasis"** or **"room temperature ultrastasis"**, for short. We focus on solid forms, so it would be **"solid ultrastasis"**.
 
@@ -27,19 +27,19 @@ Some concept definitions may help classify and compare different preservation te
 
 * **Refrigerated ultrastasis (AKA "refrigerated liquid storage")**: a kind of **ultrastasis** where refrigeration temperatures (1-4ºC) are used for long-term storage, but short periods at room temperature are considered non-fatal. In practice, this concept describes refrigerated liquid storage. It's assumed that subzero temperatures are not option (to avoid ice formation), otherwise the treatment would be identical to vitrifixation except for the actual storage temperature.
 
-* **Room temperature ultrastasis (AKA "ultrastructural chemopreservation")**: a kind of **ultrastasis** where the specimen is stored without any form of active cooling, thereby passively acquiring the ambient temperature of the storage location. Durable, zero-maintenance, passive measures to avoid temperature peaks in hot regions, such as insulation and heat sinks would be acceptable. In practice, extreme heat should (and can easily) be avoided, so the "ambient temperature" won't be too far from the usual [room temperature](https://en.wikipedia.org/wiki/Room_temperature).
+* **Room temperature ultrastasis (AKA "chemopreservation")**: a kind of **ultrastasis** where the specimen is stored without any form of active cooling, thereby passively acquiring the ambient temperature of the storage location. Durable, zero-maintenance, passive measures to avoid temperature peaks in hot regions, such as insulation and heat sinks would be acceptable. In practice, extreme heat should (and can easily) be avoided, so the "ambient temperature" won't be too far from the usual [room temperature](https://en.wikipedia.org/wiki/Room_temperature).
 
-* **Liquid ultrastasis (AKA "room temperature liquid storage", "liquid ultrastructural chemopreservation")**: preservation at room temperature in a liquid bath. Its relevance is mainly historical, but it might be worth considering if the liquid is other than water (because of concerns about long-term, non-enzimatic proteolysis) and it's particularly viscous, like for instance glycerol.
+* **Liquid ultrastasis (AKA "room temperature liquid storage", "liquid chemopreservation")**: preservation at room temperature in a liquid bath. Its relevance is mainly historical, but it might be worth considering if the liquid is other than water (because of concerns about long-term, non-enzimatic proteolysis) and it's particularly viscous, like for instance glycerol.
 
-* **Solid ultrastasis (AKA "solid ultrastructural chemopreservation")**: a kind of **room temperature ultrastasis** where the specimen is preserved in a fully solid state, thereby ensuring negligible diffusion damage during long-term storage.
+* **Solid ultrastasis (AKA "solid chemopreservation")**: a kind of **room temperature ultrastasis** where the specimen is preserved in a fully solid state, thereby ensuring negligible diffusion damage during long-term storage.
 
 
-The main emphasis of this wiki will be on **solid ultrastructural chemopreservation (solid ultrastasis)**, because it best fits the goal of affordable, zero-maintainance long-term storage while minimizing the risk of gradual information-destroying chemical damage.
+The main emphasis of this wiki will be on **solid chemopreservation (solid ultrastasis)**, because it best fits the goal of affordable, zero-maintainance long-term storage while minimizing the risk of gradual information-destroying chemical damage.
 
 _**Note:** to the best of our knowledge, there's no need to define **uninterruptible refrigerated ultrastasis** (no such protocol has been proposed), or to refine **interruptible refrigerated ultrastasis** into solid and liquid forms (no solid form has been proposed)._
 
 
-## Solid ultrastructural chemopreservation compared to cryonics and vitrifixation
+## Solid chemopreservation compared to cryonics and vitrifixation
 
 If a **solid ultrastasis** technique was developed that could serve as a drop-in replacement for cryonics (one which is applicable with acceptable quality in every situation where cryonics is an option), brain preservation would probably become a dramatically more affordable, reliable, convenient and popular practice. Room-temperature storage removes the need for:
 
