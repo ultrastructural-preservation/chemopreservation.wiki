@@ -2,7 +2,7 @@
 
 A representative quote from Shawn Mikula's work on mouse brain preservation in epoxy resin:
 
-Mikula, Shawn & Denk, Winfried. (2015). High-resolution whole-brain staining for electron microscopic circuit reconstruction. Nature methods. 12. 10.1038/nmeth.3361.
+[Mikula, Shawn & Denk, Winfried. (2015). High-resolution whole-brain staining for electron microscopic circuit reconstruction. Nature methods. 12. 10.1038/nmeth.3361](https://www.researchgate.net/publication/274900108_High-resolution_whole-brain_staining_for_electron_microscopic_circuit_reconstruction).
 
 Abstract:
 
