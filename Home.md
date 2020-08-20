@@ -144,20 +144,6 @@ For IHC, formaldehyde is said to be better than glutharaldehyde because it leads
 Glyoxal is reported to combine the advantages of the two other aldehydes (fast to diffuse and to act, good for IHC and ultrastructure, not a known carcinogen, not quite as volatile as formaldehyde). The main problem is the lack of validation, that is, it's not used very frequently.
 
 
-## Postfixation and heavy metal staining for electron microscopy
-
-One may naively believe that staining for electron microscopy is only relevant as a treatment applied to biopsies and not en bloc to the whole brain. In practice, though, these "stains" play a fundamental role in the protection of lipids against the aggressive dehydration in organic solvent that the resins used in EM typically require. Furthermore, the loss of lipids in certain conditions can lead to the collapse and destruction of delicate cellular structures and maybe even the loss of some proteins that were fixed with aldehydes. On the other hand, these postfixatives and stains tend to be expensive and very toxic (some even radioactive) and they can interfere with optical microscopy by making tissues much darker. The main chemicals in this category are:
-
-* **Osmium tetroxide (Os04):** it's the only chemical that reacts with the double bonds of unsaturated membrane phospholipids and makes them insoluble. It's not compatible with IHC, so in those cases UAc is used as a protective agent instead. It's very volatile, insidiously toxic and prohibitively expensive to use in large amounts.
-* **Uranyl acetate (UAc):** as a stain, it's applied after Os04, often in combination with lead citrate and other heavy metal salts. As a protective agent, it's dissolved in the dehydration medium at very low temperatures, usually for freeze-substitution. It's toxic and radioactive, so many candidate replacements have been developed. They tend to work well as stains, but the protective function is way harder to mimic.
-* **Lead citrate:** a heavy metal stain, almost harmless in comparison to the others.
-
-
-We should avoid the use of **osmium tetroxide** (very expensive, extremely toxic and volatile) and **uranyl acetate** (toxic, radioactive). Other, moderately toxic heavy metal stains like **lead citrate** might be acceptable, but their usefulness is limited without OsO4 and UAc, and there's no real need to use them. Inexpensive, low toxicity replacements exist, namely, for instance for LR White acrylic resin embedding, a combination of **tannic acid(TA)** as a mordant and **phosphotungstic acid (PTA)** in the dehydration medium (typically ethanol). Some other low toxicity heavy metal stains to replace UAc are **neodymium acetate** and several **lantanide salts**, but it's unclear whether they help preserve cell membranes or they are only stains in the strict sense.
-
-Using a **protective hydrogel** can simply make the loss of lipids acceptable because their shape is retained and the rest of biomolecules are adequately supported, as it's done in clearing protocols for optical microscopy. Using a water-soluble, lipid-retaining medium is also an option, at the cost of obtaining a less robust polymer than would be obtainable with a nearly pure (free of water and other solvents) monomer.
-
-
 ## Perfusion fixation
 
 By far, the simplest and fastest fixation method, as long as circulation isn't impaired by blood clots or other phenomena. In practice, it seems to give good results for anatomo-pathological purposes, but given its dependence on the circulatory system it seems sensible to look into backup strategies. Extracting the brain from the skull (ex situ fixation) seems to give better results than leaving it inside (in situ fixation), especially in cases where blood flood is impaired by edema caused by strokes or other causes. This condition is sometimes called RICT (raised intracranial tension) or “pump brain". On the other hand, ex situ fixation increases the risk of mechanical damage to the brain, so more careful handling is required. A mentioned compromise is to open holes in the brain to release pressure. We should further explore the possibility of removing the upper part of the skull and replacing it with a transparent perforated barrier, either rigid or rubbery, so that the brain can expland freely and it's visible and accessible and readily soaked in fixation fluid without having to remove it. Of course, as mentioned in McFadden-2019, fixation of the whole head is less compatible with an open-coffin funeral than simply extracting the brain.
@@ -215,6 +201,22 @@ This treatment would be useful right after freeze-drying or a similar procedure 
 Very little corroboration is available about this technique, just one source describing a protocol and a device for fixation of fish specimens for a museum. It's worth exploring because the alleged increase in fixation speed is very drastic, processing in two days what would normally take a month or so via immersion fixation.
 
 * [Formaldehyde hyperbaric fixation](https://www.researchgate.net/publication/44735811_Formaldehyde_hyperbaric_fixation)
+
+
+
+## Postfixation and heavy metal staining for electron microscopy
+
+One may naively believe that staining for electron microscopy is only relevant as a treatment applied to biopsies and not en bloc to the whole brain. In practice, though, these "stains" play a fundamental role in the protection of lipids against the aggressive dehydration in organic solvent that the resins used in EM typically require. Furthermore, the loss of lipids in certain conditions can lead to the collapse and destruction of delicate cellular structures and maybe even the loss of some proteins that were fixed with aldehydes. On the other hand, these postfixatives and stains tend to be expensive and very toxic (some even radioactive) and they can interfere with optical microscopy by making tissues much darker. The main chemicals in this category are:
+
+* **Osmium tetroxide (Os04):** it's the only chemical that reacts with the double bonds of unsaturated membrane phospholipids and makes them insoluble. It's not compatible with IHC, so in those cases UAc is used as a protective agent instead. It's very volatile, insidiously toxic and prohibitively expensive to use in large amounts.
+* **Uranyl acetate (UAc):** as a stain, it's applied after Os04, often in combination with lead citrate and other heavy metal salts. As a protective agent, it's dissolved in the dehydration medium at very low temperatures, usually for freeze-substitution. It's toxic and radioactive, so many candidate replacements have been developed. They tend to work well as stains, but the protective function is way harder to mimic.
+* **Lead citrate:** a heavy metal stain, almost harmless in comparison to the others.
+
+
+We should avoid the use of **osmium tetroxide** (very expensive, extremely toxic and volatile) and **uranyl acetate** (toxic, radioactive). Other, moderately toxic heavy metal stains like **lead citrate** might be acceptable, but their usefulness is limited without OsO4 and UAc, and there's no real need to use them. Inexpensive, low toxicity replacements exist, namely, for instance for LR White acrylic resin embedding, a combination of **tannic acid(TA)** as a mordant and **phosphotungstic acid (PTA)** in the dehydration medium (typically ethanol). Some other low toxicity heavy metal stains to replace UAc are **neodymium acetate** and several **lantanide salts**, but it's unclear whether they help preserve cell membranes or they are only stains in the strict sense.
+
+Using a **protective hydrogel** can simply make the loss of lipids acceptable because their shape is retained and the rest of biomolecules are adequately supported, as it's done in clearing protocols for optical microscopy. Using a water-soluble, lipid-retaining medium is also an option, at the cost of obtaining a less robust polymer than would be obtainable with a nearly pure (free of water and other solvents) monomer.
+
 
 
 ## Freeze drying
