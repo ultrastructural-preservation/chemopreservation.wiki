@@ -97,7 +97,7 @@ We should start with a fast **primary fixation** which is not too detrimental fo
 
 ### Hydrogel-based protection
 
-This step can be optional, depending on the kind of procedure, but it's very versatile, compatible with most kinds of subsequent treatments, so it's generally recommended. It stabilizes proteins against denaturing, which is good for IHC, and it preserves the shape of membranes and organelles (good for ultrastructure) while attaching to membrane proteins (again, good for IHC). Being an hydrogel, the tissues remain accessible to water and other solvents for further treatment.
+This step can be optional, depending on the kind of procedure, but it's very versatile, compatible with most kinds of subsequent treatments, so it's generally recommended. It stabilizes proteins against denaturing, which is good for IHC, and it preserves the shape of membranes and organelles (good for ultrastructure) while attaching to membrane proteins (again, good for IHC). Being an hydrogel, the tissues remain accessible to water and other solvents for further treatment. For more information see the [protective hydrogel](https://github.com/ultrastructural-preservation/chemopreservation/wiki#protective-hydrogel) section.
 
 ### Infiltration
 
