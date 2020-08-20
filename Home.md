@@ -362,7 +362,7 @@ Furthermore, IHC is also relevant to EM, through the use of [immunogold staining
 
 For those reasons, **the compatibility of a preservation protocol with IHC should be a big factor to consider, given its impact on preservation quality feedback**.
 
-For optimal IHC compatibility, it's important that proteins suffer as **little denaturation** as possible. Also, the type of embedding medium is important, since **the hydrophilic surfaces of many acrylic resins like LR White and Lowicryl KM11 are better for IHC** than the hydrophobic surfaces of epoxy resins like Epon, very popular for EM. One reason for this is that the latter don't let antibodies reach into them to access the proteins right below the surface, but also they tend to react inespecifically with the antibodies themselves. This problem is addressed via superficial treatments like ["etching"](https://journals.sagepub.com/doi/full/10.1177/002215540104900313), but it's much better to have a IHC-friendly surface in the first place.
+For optimal IHC compatibility, it's important that proteins suffer as **little denaturation** as possible. Also, the type of embedding medium is important, since **the hydrophilic surfaces of many acrylic resins like LR White and Lowicryl K11M are better for IHC** than the hydrophobic surfaces of epoxy resins like Epon, very popular for EM. One reason for this is that the latter don't let antibodies reach into them to access the proteins right below the surface, but also they tend to react inespecifically with the antibodies themselves. This problem is addressed via superficial treatments like ["etching"](https://journals.sagepub.com/doi/full/10.1177/002215540104900313), but it's much better to have a IHC-friendly surface in the first place.
 
 ### FIB-SEM
 
