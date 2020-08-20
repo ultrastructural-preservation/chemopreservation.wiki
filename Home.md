@@ -87,8 +87,8 @@ A suitable preservation protocol will usually have the following steps:
 * Hydrogel-based protection
 * Infiltration
 * Solidification (drying or curing)
-* Coating (only for humidity-sensitive embeddings, maybe it's best to rely of packaging)
-* Packaging (may include bags of chemicals against humidity, oxygen and other contaminants)
+* Coating (mainly for humidity-sensitive embeddings. It's also possible to simply rely on packaging)
+* Packaging (it should be mechanically robust, airtight, opaque and thermally insulating)
 
 
 ### Fixation
@@ -122,7 +122,11 @@ For long-term storage, we may want to cover the specimen with a protective coat,
 
 ### Packaging
 
-Packaging should at least protect the brain mechanically, against light and air (especially oxygen and moisture). Besides being airtight, it's probably a good idea to include a dessicant against moisture and iron filings against oxygen. It should also provide insulation against temporary high temperatures, including several hours a day above 40ºC, and even fire. If many brains are stored together, the most costly forms of protection can be provided collectively rather than individually. For at least the first few months, maybe years, the brain should be subject to periodic visual inspection and other mild forms of maintenance.
+Packaging should at least protect the brain mechanically, against light and air (especially oxygen and moisture). Besides being airtight, it's probably a good idea to include a dessicant against moisture and iron filings against oxygen. It should also provide insulation against temporary high temperatures, including several hours a day above 40ºC, and even fire.
+
+For at least the first few months, maybe years, the brain should be subject to periodic visual inspection and other mild forms of maintenance. Any opaque protection casings should be easy to open and close. The innermost airtight element should be transparent.
+
+If many brains are stored together, costly forms of protection can be provided collectively rather than individually.
 
 
 # Relevant research topics
