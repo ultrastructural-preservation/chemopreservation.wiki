@@ -351,11 +351,18 @@ More information:
 
 
 ## Microscopy
+
 Microscopy is an essential feedback tool to judge and compare the quality of each tissue preservation protocol. The ability to observe ultrastructural details becomes even more relevant when viability tests are no longer applicable, as is normally the case with chemopreservation.
 
 The default choice, because of its high resolution combined with good speed and field width, seems to usually be some form of **electron microscopy**. Still, it would be highly desirable to test and validate alternatives to electron microscopy which are **cheaper and more convenient**, but sufficently precise to at least obtain preliminary results that can be useful in screening a wide variety of preservation protocols. For instance, optical microscopy is [sometimes used](https://www.frontiersin.org/articles/10.3389/fmed.2018.00031/full) to evaluate the preservation of myelin sheaths around axons.
 
-In fact, optical microscopy combined with immunohistochemistry (IHC), that is, the use of antibodies and fluorescent tags for protein recognition, can evaluate preservation quality in ways that EM can't, and it's becoming increasingly popular. For optimal results, it's important that proteins suffer as little denaturation as possible. Also, the type of embedding medium is important, since hydrophobic media like epoxy resins like Epon, very popular for EM, are much worse for IHC than hydrophilic surfaces typical of acrylic resins like LR White. One reason for this is that they don't let antibodies reach into them to access the proteins right below the surface, but also they tend to react inespecifically with the antibodies themselves. This problem is addressed via superficial treatments generally called "etching", but it's much better to have a IHC-friendly surface in the first place.
+In fact, optical microscopy combined with [immunohistochemical (IHC)](https://en.wikipedia.org/wiki/Immunohistochemistry) techniques like [immunofluorescence](https://en.wikipedia.org/wiki/Immunofluorescence), that is, the use of antibodies and fluorescent tags for protein recognition, is very powerful and it's becoming increasingly popular, especially in combination with [tissue clearing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5336404/), which makes it possible to explore big tissue blocks without sectioning.
+
+Furthermore, IHC is also relevant to EM, through the use of [immunogold staining (IGS)](https://en.wikipedia.org/wiki/Immunogold_labelling).
+
+For those reasons, **the compatibility of a preservation protocol with IHC should be a big factor to consider, given its impact on preservation quality feedback**.
+
+For optimal IHC compatibility, it's important that proteins suffer as **little denaturation** as possible. Also, the type of embedding medium is important, since **the hydrophilic surfaces of many acrylic resins like LR White and Lowicryl KM11 are better for IHC** than the hydrophobic surfaces of epoxy resins like Epon, very popular for EM. One reason for this is that the latter don't let antibodies reach into them to access the proteins right below the surface, but also they tend to react inespecifically with the antibodies themselves. This problem is addressed via superficial treatments like ["etching"](https://journals.sagepub.com/doi/full/10.1177/002215540104900313), but it's much better to have a IHC-friendly surface in the first place.
 
 ### FIB-SEM
 
