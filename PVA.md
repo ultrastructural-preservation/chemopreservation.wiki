@@ -9,4 +9,5 @@ PVA is an inexpensive, water-soluble, pre-polymerized mounting (embedding) mediu
 * [Small, 1986: Localization of Filamin in Smooth Muscle](https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC2114036&blobtype=pdf)
 
 ##### Regarding physical properties of PVA
-* [Dissolution behavior and solution properties of polyvinylalcohol as determined by viscometry and light scattering in DMSO, ethyleneglycol and water](https://www.sciencedirect.com/science/article/abs/pii/S0032386199002207)
+* [Tacx, 2000: Dissolution behavior and solution properties of polyvinylalcohol as determined by viscometry and light scattering in DMSO, ethyleneglycol and water](https://www.sciencedirect.com/science/article/abs/pii/S0032386199002207)
+* [Tager, 1971: The effect of temperature on the water solubility of polyvinyl alcohol](https://www.sciencedirect.com/science/article/abs/pii/0032395071900426)
