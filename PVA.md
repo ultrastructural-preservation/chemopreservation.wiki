@@ -7,3 +7,6 @@ PVA is an inexpensive, water-soluble, pre-polymerized mounting (embedding) mediu
 * [FEDER, 1961: POLYVINYL ALCOHOL AS AN EMBEDDING MEDIUM FOR LIPID AND ENZYME HISTOCHEMISTRY](https://journals.sagepub.com/doi/pdf/10.1177/10.3.341)
 * [Malecki, 1987: Immunocytochemistry of contractile and cytoskeletal proteins in smooth muscle: Lowicryl, LR White, and polyvinylalcohol compared](https://link.springer.com/article/10.1007%2FBF01282287)
 * [Small, 1986: Localization of Filamin in Smooth Muscle](https://europepmc.org/backend/ptpmcrender.fcgi?accid=PMC2114036&blobtype=pdf)
+
+##### Regarding physical properties of PVA
+* [Dissolution behavior and solution properties of polyvinylalcohol as determined by viscometry and light scattering in DMSO, ethyleneglycol and water](https://www.sciencedirect.com/science/article/abs/pii/S0032386199002207)
