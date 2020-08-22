@@ -337,7 +337,7 @@ That said, non-polar, hydrophobic resins like **Lowicryl HM20** and **DER 332** 
 * [Gang, 2017: Embedding and Chemical Reactivation of Green Fluorescent Protein in the Whole Mouse Brain for Optical Micro-Imaging](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349086/). The choice of the Lowicryl HM20 resin is guided by:
   * [Nanguneri,2012: Three-Dimensional, Tomographic Super-Resolution Fluorescence Imaging of Serially Sectioned Thick Samples](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3360663/)
 
-
+![Two clearing and embedding protocols for whole mouse brains, one for resin DER 332, one for Lowicryl HM20](https://user-images.githubusercontent.com/54045250/90947118-acb17f00-e433-11ea-83d3-15b24bddc12a.png)
 
 
 
