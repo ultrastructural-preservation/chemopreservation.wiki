@@ -329,6 +329,15 @@ In low-temperature acrylic embedding protocols for IHC, instead of **osmium tetr
 
 All things considered, low temperature infiltration (far below 0ºC) does't seem the way to go for large specimens like a human brain. Instead, it seems that the first step should embedding in an aqueous hydrogel, and then dry this gel either directly or after adding further aqueous media.
 
+That said, non-polar, hydrophobic resins like **Lowicryl HM20** and **DER 332** have been used for embedding and subsequent 3D optical microscopy of delipidated, tissue-cleared whole mouse brains with great results. For instance:
+
+* [Nie, 2020: Fast, 3D Isotropic Imaging of Whole Mouse Brain Using Multiangle‐Resolved Subvoxel SPIM](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7001627/), using:
+  * A specific formulated resin: [Becker, 2014: Reduction of Photo Bleaching and Long Term Archiving of Chemically Cleared GFP-Expressing Mouse Brains](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0114149)
+  * The a-uDisco clearing protocol: [Li, 2018: Optimization of GFP Fluorescence Preservation by a Modified uDISCO Clearing Protocol](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6104128/)
+
+
+
+
 
 ### Paraffin embedding
 > In this procedure, tissue is dehydrated through a series of graded ethanol baths to displace the water, and then infiltrated with wax. The infiltrated tissues are then embedded into wax blocks. Once the tissue is embedded, it is stable for many years.
