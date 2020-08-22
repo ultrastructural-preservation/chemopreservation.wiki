@@ -376,6 +376,9 @@ This is summarized in the following image. Notice that the arrows mark reference
 
 ![Two clearing and embedding protocols for whole mouse brains, one for resin DER 332, one for Lowicryl HM20](https://user-images.githubusercontent.com/54045250/90947118-acb17f00-e433-11ea-83d3-15b24bddc12a.png)
 
+![Two clearing and embedding protocols for whole mouse brains, one for resin DER 332, one for Lowicryl HM20](https://user-images.githubusercontent.com/54045250/90958293-c4b8eb00-e493-11ea-9366-24b1ccb4d337.png)
+
+
 More sources:
 
 * [Daneshpouy, 2003: Histochemical and immunohistochemical protocols for routine biopsies embedded in Lowicryl resin](https://www.tandfonline.com/doi/abs/10.1080/10520290312120007)
