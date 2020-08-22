@@ -107,7 +107,11 @@ Regarding the second question, there are, in turn, two possible reasons to worry
 * Their importance as information-bearing biomolecules
 * Their importance as structural elements and the destructive effect of their loss
 
-As information-bearing biomolecules they don't seem very important. The reason is that they tend to move freely on the membrane surface and even change phase reversibly.
+As information-bearing biomolecules their importance seems limited, which is reflected in the popularity of "tissue-clearing" protocols for 3D superresolution optical microscopy that in most cases (though **not always**) involve delipidation (see [Ariel,2017: A beginner’s guide to tissue clearing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5336404/) ). The reason is that they tend to move freely on the membrane surface and even change phase reversibly.
+
+According to current theories, most stable, long-term information in the brain is ultimately a product of the structure and interaction of proteins. For starters, the shape of the cell (including axon, dentrites, dendritic spines, etc) is guided by the cytoskeleton, mostly by the [cell cortex](https://en.wikipedia.org/wiki/Cell_cortex), which is an internal membrane made of protein. The cell cortex is attached to the cell membrane through [ERM proteins](https://en.wikipedia.org/wiki/ERM_protein_family), and it keeps integral membrane proteins in place through [ankyrins](https://en.wikipedia.org/wiki/Ankyrin) , which attach to those proteins and to the [spectrin](https://en.wikipedia.org/wiki/Spectrin) in the cell cortex. Beyond the level of single cells, there are multiple cell adhesion mechanisms that shape neural circuits and keep connections in place, and they are usually mediated by proteins.
+
+We can't rule out that lipids encode some non-redundant information, just like the concentrations of some free-floating proteins are also important to modulate neuron behavior. Nucleic acids are also said to intervene, but that would be through the synthesis of proteins, probably not in real time, so the behavior of a brain in a time frame of seconds to minutes should be characterizable through the proteins alone without reference to the state of nucleic acids (but this is very speculative).
 
 ### Chosen candidate preservation techniques, so far
 
