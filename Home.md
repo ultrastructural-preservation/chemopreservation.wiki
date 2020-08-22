@@ -113,6 +113,9 @@ According to current theories, most stable, long-term information in the brain i
 
 We can't rule out that lipids encode some non-redundant information, just like the concentrations of some free-floating proteins are also important to modulate neuron behavior. Nucleic acids are also said to intervene, but that would be through the synthesis of proteins, probably not in real time, so the behavior of a brain in a time frame of seconds to minutes should be characterizable through the proteins alone without reference to the state of nucleic acids (but this is very speculative).
 
+For more information:
+* [Fivaz, 2003: Specific Localization and Timing in Neuronal Signal Transduction Mediated by Protein-Lipid Interactions](https://www.cell.com/fulltext/S0896-6273(03)00634-2)
+
 ### Chosen candidate preservation techniques, so far
 
 A suitable preservation protocol will usually have the following steps:
