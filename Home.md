@@ -332,8 +332,11 @@ All things considered, low temperature infiltration (far below 0ºC) does't seem
 That said, non-polar, hydrophobic resins like **Lowicryl HM20** and **DER 332** have been used for embedding and subsequent 3D optical microscopy of delipidated, tissue-cleared whole mouse brains with great results. For instance:
 
 * [Nie, 2020: Fast, 3D Isotropic Imaging of Whole Mouse Brain Using Multiangle‐Resolved Subvoxel SPIM](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7001627/), using:
-  * A specific formulated resin: [Becker, 2014: Reduction of Photo Bleaching and Long Term Archiving of Chemically Cleared GFP-Expressing Mouse Brains](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0114149)
+  * "A specific formulated resin" (DER 332): [Becker, 2014: Reduction of Photo Bleaching and Long Term Archiving of Chemically Cleared GFP-Expressing Mouse Brains](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0114149). In this study the clearing protocol used THF and DBE as described in [Becker, 2012: Chemical Clearing and Dehydration of GFP Expressing Mouse Brains](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0033916)
   * The a-uDisco clearing protocol: [Li, 2018: Optimization of GFP Fluorescence Preservation by a Modified uDISCO Clearing Protocol](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6104128/)
+* [Gang, 2017: Embedding and Chemical Reactivation of Green Fluorescent Protein in the Whole Mouse Brain for Optical Micro-Imaging](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349086/). The choice of the Lowicryl HM20 resin is guided by:
+  * [Nanguneri,2012: Three-Dimensional, Tomographic Super-Resolution Fluorescence Imaging of Serially Sectioned Thick Samples](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3360663/)
+
 
 
 
