@@ -36,8 +36,8 @@ Some concept definitions may help classify and compare different preservation te
 
 The main emphasis of this wiki will be on **solid chemopreservation (solid ultrastasis)**, because it best fits the goal of affordable, zero-maintainance long-term storage while minimizing the risk of gradual information-destroying chemical damage.
 
-_**Note:** to the best of our knowledge, there's no need to define **uninterruptible refrigerated ultrastasis** (no such protocol has been proposed), or to refine **interruptible refrigerated ultrastasis** into solid and liquid forms (no solid form has been proposed)._
-
+_**Notes:**_
+* The term **"ultrastasis"** is introduced for conciseness and clarity in this wiki. It's not documented in the literature or supported by any other source.
 
 ## Advantages and drawbacks of solid chemopreservation compared to cryonics and vitrifixation
 
