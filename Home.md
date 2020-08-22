@@ -342,12 +342,19 @@ Many sugars and sugar-alcohols as useful as **lyoprotectants** (substances that 
 
 For instance, disacarides like **trehalose** and **saccharose** seem very effective as **lyoprotectants** for freeze-drying, as well as **cryoprotectants** for cryogenic storage of tissues. The main problem is the difficulty to get them into cell membranes, assuming lipids are preserved.
 
+An interesting quote from [Zhang, 2017](https://www.nature.com/articles/s41598-017-06542-z):
+
+>Freeze-drying requires use of specific protectants to stabilize biomolecules during both freezing and drying. Examples include non-reducing disaccharides such as sucrose and trehalose. These sugars have good glass-forming properties20, 21, and can replace hydrogen bonds of water with biomolecules upon dehydration22. A glass is a highly viscous state in which cellular structures are embedded while simultaneously molecular mobility and damaging reactions are slowed down23,24,25. Glasses composed of single compounds or mixtures display a characteristic glass transition temperature below which viscosity drastically increases. The glass transition temperature (Tg) of sugars is dependent on the molecular weight of the sugar as well as intermolecular interactions. Generally, the Tg of sugars increases with increasing molecular weight. Among the disaccharides, trehalose has an anomalously high glass transition temperature of nearly 60 °C higher than that of sucrose which has the same molecular weight. Macromolecules, such as albumin and hydroxyethyl starch, can be added to freeze-drying formulations to increase the Tg and storage stability26,27,28. Water acts as a plasticizer and decreases the glass transition temperature of freeze-dried samples. The glass transition temperature and hence storage stability is dependent on the residual moisture content after freeze-drying29.
+>
+>One of the challenges with using sugars for freeze-drying of cells is to load the cells with sugars for intracellular protection8, 30. We have recently shown that cells actually take up trehalose if exposed to freezing. This occurs by membrane imperfections that are caused by freezing-induced membrane phase transitions31, 32. In a variety of studies, we have shown that freezing-induced trehalose uptake coincides with good cryosurvival of cells31, 33, 34.
+
 More information:
 
 * [Bissoyi, 2016: Recent Advances and Future Direction in Lyophilisation and Desiccation of Mesenchymal Stem Cells](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002305/)
 * [Boi, 2016: Disaccharides Protect Antigens from Drying-Induced Damage in Routinely Processed Tissue Sections](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4810794/)
 * [Vasquez-Rivera, 2018: Use of sucrose to diminish pore formation in freeze-dried heart valves](https://www.nature.com/articles/s41598-018-31388-4)
 * [Weng, 2016: Effects of Water on Structure and Dynamics of Trehalose Glasses at Low Water Contents and its Relationship to Preservation Outcomes](https://www.nature.com/articles/srep28795)
+* [Zhang, 2017: Freeze-drying of mammalian cells using trehalose: preservation of DNA integrity](https://www.nature.com/articles/s41598-017-06542-z)
 
 ### PEG (polyethylene glycol, AKA carbowax, macrogol) embedding
 PEG embedding is an interesting alternative to paraffin embedding. Since PEG is water-soluble, there's no need to use solvents that may damage cell membranes. Also, for the same reason, residual water is presumably captured by the embedding medium instead of being excluded from it and kept close to the tissue, as it happens with paraffin. This might reduce the long-term risk of hydrolysis triggered by residual humidity. It has been [tested on brain tissue](https://www.ncbi.nlm.nih.gov/pubmed/6188002) with possitive results. There's also a report on its use [combined with a water-insoluble polyvinyl acetate resin](https://www.tandfonline.com/doi/abs/10.3109/10520296609116308?journalCode=ibih19).
