@@ -111,6 +111,7 @@ As information-bearing biomolecules their importance seems limited, which is ref
 
 According to current theories, most stable, long-term information in the brain is ultimately a product of the structure and interaction of proteins. For starters, the shape of the cell (including axon, dentrites, dendritic spines, etc) is guided by the cytoskeleton, mostly by the [cell cortex](https://en.wikipedia.org/wiki/Cell_cortex), which is an internal membrane made of protein. The cell cortex is attached to the cell membrane through [ERM proteins](https://en.wikipedia.org/wiki/ERM_protein_family), and it keeps integral membrane proteins in place through [ankyrins](https://en.wikipedia.org/wiki/Ankyrin) , which attach to those proteins and to the [spectrin](https://en.wikipedia.org/wiki/Spectrin) in the cell cortex. Beyond the level of single cells, there are multiple cell adhesion mechanisms that shape neural circuits and keep connections in place, and they are usually mediated by proteins.
 
+
 We can't rule out that lipids encode some non-redundant information, for instance in the relative concentrations of various kinds of lipids, even if they are homogeneously distributed. Of course, much more complex information can be encoded when the lipids take on a more spatially ordered structure, as it happens in **lipid rafts**, but these structures also involve proteins and they tend to be more robust and harder to extract with detergents and similar. For instance, see this quote from [Fivaz, 2003](https://www.cell.com/fulltext/S0896-6273(03)00634-2):
 
 >A number of lipids with relatively long and saturated acyl chains [i.e., palmitoylation or PI(4,5)P2] have been shown to confer affinity for liquid-ordered, cholesterol-rich, detergent-resistant membrane domains both in vivo and in vitro (Brown and London, 2000). The size of these membrane domains, or rafts, has been estimated in independent studies to be in the tens to hundreds of nanometers scale (Pralle et al. 2000, Prior et al. 2003, Varma and Mayor 1998). Importantly, the size and composition of rafts can be dynamically altered by the “signaling status” of membrane-associated signaling complexes, suggesting that rafts may serve as regulated submicron platforms that spacially organize signaling pathways at the plasma membrane. Such an activity-dependent partitioning in and out of rafts has recently been observed for H-Ras at the plasma membrane and is likely to be functionally important (Prior et al., 2001).
@@ -120,12 +121,16 @@ We can't rule out that lipids encode some non-redundant information, for instanc
 >Although lipid rafts have now been implicated in numerous signaling pathways in nonneuronal cells (see Simons and Toomre, 2000, for a review), much remains to be done to determine the protein/lipid composition of these domains and, most importantly, to determine to what extent they are functionally involved in the spatial regulation of signaling pathways. Particularly in neurons, the potential roles of rafts and other microdomains in controlling the localization and timing of signaling processes have still to be addressed.
 
 
-Nucleic acids are also said to intervene, but that would be through the synthesis of proteins, probably not in real time, so the behavior of a brain in a time frame of seconds to minutes should be characterizable through the proteins alone without reference to the state of nucleic acids (but this is very speculative).
-
 For more information:
 * [Fivaz, 2003: Specific Localization and Timing in Neuronal Signal Transduction Mediated by Protein-Lipid Interactions](https://www.cell.com/fulltext/S0896-6273(03)00634-2)
 * [Horton, 2003: Neuronal Polarity and Trafficking](https://www.cell.com/neuron/fulltext/S0896-6273(03)00629-9)
 * [Sampo, 2003: Two Distinct Mechanisms Target Membrane Proteins to the Axonal Surface](https://www.cell.com/neuron/fulltext/S0896-6273(03)00058-8)
+
+### What about nucleic acids?
+
+Nucleic acids are also said to intervene in long-term memory. DNA seems to be better preserved by formaldehyde than RNA, and low temperatures (4ºC) improve RNA preservation ([Bussolati, 2011: Formalin Fixation at Low Temperature Better Preserves Nucleic Acid Integrity](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0021043)). The elimination of water (and oxygen) should lead to acceptable long-term preservation, aside from the immediate damage caused during fixation and embedding. It's worth exploring other ways to better preserve nucleic acid, but most alternative fixatives are based on alcohols and are less likely than aldehydes to preserve cellular ultrastructure.
+
+That said, any effect of nucleic acids would have to manifest itself through the synthesis of proteins, which takes some time. In other words, it seems unlikely that nucleic acids can directly intervene in real-time information processing the way proteins do, so the behavior of a human brain in a time frame of seconds to minutes should be characterizable through the proteins alone without reference to the expression state of nucleic acids. They would only play an accessory role in long-term consolidation of memory. the But this is speculative and pending confirmation.
 
 ### Chosen candidate preservation techniques, so far
 
