@@ -81,6 +81,36 @@ In short, there seems to be reason to believe that a viable protocol for **solid
 * **No overly expensive, radioactive or otherwise impractical treatments:** 
 * **Durability:** we should pay attention to phenomena like recrystalization and maybe non-enzymatic proteolysis. Resistance to suboptimal conditions of temperature and humidity is also important.
 
+
+### The membrane lipid conundrum: should we insist on preserving them?
+
+Membrane lipids are a big concern regarding whole-brain embedding. Most resins of common use in electron microscopy will either require previous dehydration with organic solvents that remove those lipids, or act as organic solvents themselves. For small tissue samples there's a variety of tricks to keep lipids in place (osmium tetroxide postfixation, high-pressure freezing followed by freeze-substitution, use of uranyl acetate in the cold dehydration medium, polymerization at subzero temperatures through UV or blue light..) but for a whole human brain most of those tricks become either too expensive, too slow or downright impossible.
+
+There are still a few tricks that seem to scale well, like:
+
+* Progressive lowering of temperatures (PLT), which is to lower the temperature as the organic solvent gradually lowers the freezing point of the water-solvent mixture.
+* Use of **tannic acid (TA)** and **phosphotungstic acid (PTA)** to protect the lipids (at least they aren't expensive or very toxic)
+* Use of less problematic replacements for **uranyl acetate**, like **neodymium acetate** and lantanide mixtures. They work as stains, it's unclear whether they also provide protection. Neodymium acetate can only be used in liquid water, it's not soluble in cold organic solvent.
+* Cryoprotection followed by vitrification-substitution (because high-pressure freezing doesn't work for big samples, and freeze-substitution creates big, disruptive ice crystals). This one is hypothetical, we haven't found it in the literature so far.
+* High-penetration radiation curing at low temperatures. This is also mostly hypothetical, because the literature found so far is not in the context of histology. The main strategies would be:
+  * [X-ray curing](https://www.univ-reims.fr/gallery_files/site/1/1697/1713/12612/13561.pdf)
+  * Upconversion of high-penetration NIR light to UV or blue light via [upconverting nanoparticles](https://en.wikipedia.org/wiki/Upconverting_nanoparticles) dispersed in the resin: [Stepuk, 2012: Use of NIR light and upconversion phosphors in light-curable polymers](https://www.zora.uzh.ch/id/eprint/67726/1/13_Mohn_NIRUpconversion_DentMater_2012_03.pdf)
+
+Given those obstacles, two questions arise:
+* What drawbacks prevent the widespread use in EM of inexpensive resins that do preserve lipids (and yes, they exist)?
+* How important are lipids really? Can't we afford to let them wash away?
+
+Regarding the first question, see the **embedding resins** section. In short, the resins that prevent the loss of lipids generally polymerize in aqueous solution to form an hydrogel, then the hydrogel must be dried, and sometimes (like in the PAM-glutharaldehyde resin), a final treatment with a crosslinker prevents the dried resin from taking up water and expanding again. The main reported problems seem to be mechanical properties (they can be hard to cut in the microtome, and many plasticizers can dissolve lipids, defeating the purpose) or, more concerning, in some cases there's an "intrinsic graininess" that limits EM resolution. The latter isn't reported in all, but there's some mention in the literature that it's frequent in aqueous resins. It's probably a result of polymer crystal formation. If it doesn't actually destroy cellular structures, and the resolution is enough for a connectomic-level quality evaluation with current technologies, it doesn't seem a big concern.
+
+Regarding the second question, there are, in turn, two possible reasons to worry about the loss of lipids:
+
+* Their importance as information-bearing biomolecules
+* Their importance as structural elements and the destructive effect of their loss
+
+As information-bearing biomolecules they don't seem very important. The reason is that they tend to move freely on the membrane surface and even change phase reversibly.
+
+### Chosen candidate preservation techniques, so far
+
 A suitable preservation protocol will usually have the following steps:
 
 * Fixation
