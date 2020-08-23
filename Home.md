@@ -447,13 +447,11 @@ That said, non-polar, hydrophobic resins like **Lowicryl HM20** and **DER 332** 
 * [Gang, 2017: Embedding and Chemical Reactivation of Green Fluorescent Protein in the Whole Mouse Brain for Optical Micro-Imaging](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349086/). The choice of the Lowicryl HM20 resin is guided by:
   * [Nanguneri,2012: Three-Dimensional, Tomographic Super-Resolution Fluorescence Imaging of Serially Sectioned Thick Samples](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3360663/)
 
-**Note**: [Nanguneri, 2012](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3360663/) describes **Lowicryl HM20** as a **hydrophilic resin** but that contradicts [Gang, 2017](https://www.frontiersin.org/articles/10.3389/fnins.2017.00121/full) and [Lowicryl technical datasheets](https://www.emsdiasum.com/microscopy/technical/datasheet/14330b.aspx), and at some point it says "The ribbons obtained were mounted on coverslips which were made hydrophilic by treatment with a mixture of 1∶1 sulphuric acid and hydrogen peroxide." so it's **probably a typographic error**.
-
 This is summarized in the following image. Notice that the arrows mark references between studies, not protocol step sequences.
 
 ![Two clearing and embedding protocols for whole mouse brains, one for resin DER 332, one for Lowicryl HM20](https://user-images.githubusercontent.com/54045250/90958293-c4b8eb00-e493-11ea-9366-24b1ccb4d337.png)
 
-_ **Note**: [Nanguneri, 2012](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3360663/) describes **Lowicryl HM20** as a **hydrophilic resin** but that contradicts [Gang, 2017](https://www.frontiersin.org/articles/10.3389/fnins.2017.00121/full) and [Lowicryl technical datasheets](https://www.emsdiasum.com/microscopy/technical/datasheet/14330b.aspx), and at some point it says "The ribbons obtained were mounted on coverslips which were made hydrophilic by treatment with a mixture of 1∶1 sulphuric acid and hydrogen peroxide." so it's **probably a typographic error**. _
+_**Note**: [Nanguneri, 2012](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3360663/) describes **Lowicryl HM20** as a **hydrophilic resin** but that contradicts [Gang, 2017](https://www.frontiersin.org/articles/10.3389/fnins.2017.00121/full) and [Lowicryl technical datasheets](https://www.emsdiasum.com/microscopy/technical/datasheet/14330b.aspx), and at some point it says "The ribbons obtained were mounted on coverslips which were made hydrophilic by treatment with a mixture of 1∶1 sulphuric acid and hydrogen peroxide." so it's **probably a typographic error**._
 
 More sources:
 
