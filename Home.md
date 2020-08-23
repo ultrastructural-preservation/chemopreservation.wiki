@@ -376,9 +376,10 @@ More information:
 
 
 ## Convection-enhanced delivery
-This technique is used to deliver medicine such as chemotherapy drugs directly into the brain parenchima through a catheter, but presumably it can be adapted for bulk flow of fixatives. Reported infusion rates are from 0.1 up to 10 uL/min, 5 being quite typical.
+This technique is used to deliver medicine such as chemotherapy drugs directly into the brain parenchima through a catheter, but presumably it can be adapted for bulk flow of fixatives. Reported infusion rates are **from 0.1 up to 10 uL/min, 5 being quite typical**. **Taking 10 uL/min**, this would mean 600 uL/h, 14400 uL/d, 100800 uL/week, that is some 100 mL/week, so presumably, if the brain volume is around 1500 mL, we would need some **15 catheters to complete fixation in a week**. It would be some **30 catheters** if we take the more conservative value of **5 uL/min**.
 
-* [Convection-Enhanced Delivery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5398992/)
+* [Mehta, 2017: Convection-Enhanced Delivery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5398992/)
+* [Lewis, 2012: Ultrasound-assisted convection-enhanced delivery to the brain in vivo with a novel transducer cannula assembly](https://thejns.org/view/journals/j-neurosurg/117/6/article-p1128.xml)
 
 ## Embedding
 
