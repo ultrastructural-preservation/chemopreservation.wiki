@@ -472,6 +472,17 @@ For those reasons, **the compatibility of a preservation protocol with IHC shoul
 
 For optimal IHC compatibility, it's important that proteins suffer as **little denaturation** as possible. Also, the type of embedding medium is important, since **the hydrophilic surfaces of many acrylic resins like LR White and Lowicryl K11M are better for IHC** than the hydrophobic surfaces of epoxy resins like Epon, very popular for EM. One reason for this is that the latter don't let antibodies reach into them to access the proteins right below the surface, but also they tend to react inespecifically with the antibodies themselves. This problem is addressed via superficial treatments like ["etching"](https://journals.sagepub.com/doi/full/10.1177/002215540104900313), but it's much better to have a IHC-friendly surface in the first place.
 
+We can generally distinguish the following levels of microscopy-friendliness in preservation protocols:
+
+1. Surface access without immunoreactivity: only compatible with traditional EM.
+2. Surface access with immunoreactivity: like [1] but also with immunofluorescence microscopy and immunogold EM.
+3. Optical 3D observability (cleared and embedded in hard resin): like [2] but also with 3D microscopy (but not 3D staining).
+4. 3D accesibility (dried hydrogel): like [3] but also accessible for 3D IHC staining.
+5. Expansibility (embedding in dried expansion microscopy hydrogel): like [4] but also with expansion microscopy.
+
+An ideal protocol would be somewhere between [2] and [4] (included). Level [1] seems too limiting and level [4] may make the choice of embedding medium too narrow.
+
+
 ### FIB-SEM
 
 **FIB-SEM (Focused Ion Beam Scanning Electron Microscopy)** seems to be the "gold standard". It was used by the [BPF](https://www.brainpreservation.org/) for its [Brain Preservation Prize](https://www.brainpreservation.org/tech-prize/). In this technique a resin-embedded sample is destructively scanned one layer at a time, each layer removed through a focused beam of (usually gallium) ions. More information:
