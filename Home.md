@@ -21,7 +21,7 @@ In that spirit, for instance, **cryonics** is synonymous with "viability-oriente
 **Chemopreservation** is synonymous with **room-temperature ultrastasis**. Its solid form, **solid chemopreservation**, is called **"solid ultrastasis"**. There's no need to qualify it as "room temperature", because the only other proposed form of solid ultrastasis is **cryogenic ultrastasis**. In a similar way, the term **refrigerated liquid storage** is synonymous with **refrigerated ultrastasis** because no solid refrigerated ultrastasis has been proposed.
 
 
-**Schematically:**
+**Taxonomy:**
 
 * **Biostasis**
   * Fully reversible biostasis
