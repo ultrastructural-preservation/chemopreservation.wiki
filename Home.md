@@ -12,17 +12,16 @@ Schematically:
 
 * **Biostasis**
   * Fully reversible biostasis
-  * One-way biostasis
-    * **Ultrastasis** (AKA ultrastructural biostasis, brain preservation)
-      * Cryogenic ultrastasis
-        * Viability-oriented cryogenic ultrastasis (AKA **cryonics**)
-        * Information-oriented cryogenic ultrastasis (in practice, vitrifixation)
-          * **ASC**
-      * Refrigerated ultrastasis (AKA **refrigerated liquid storage**)
-      * Room temperature ultrastasis (AKA **chemopreservation**)
-        * Liquid ultrastasis (AKA "room temperature liquid storage", "liquid chemopreservation")
-        * **Solid ultrastasis** (AKA solid chemopreservation)
-        
+   * **Ultrastasis** (AKA ultrastructural biostasis, brain preservation, one-way biostasis)
+     * Cryogenic ultrastasis
+       * Viability-oriented cryogenic ultrastasis (AKA **cryonics**)
+       * Information-oriented cryogenic ultrastasis (in practice, vitrifixation)
+         * **ASC**
+     * Refrigerated ultrastasis (AKA **refrigerated liquid storage**)
+     * Room temperature ultrastasis (AKA **chemopreservation**)
+       * Liquid ultrastasis (AKA "room temperature liquid storage", "liquid chemopreservation")
+       * **Solid ultrastasis** (AKA solid chemopreservation)
+     
 
 Definitions:
 
