@@ -12,15 +12,15 @@ Schematically:
 
 * **Biostasis**
   * Fully reversible biostasis
-   * **Ultrastasis** (AKA ultrastructural biostasis, brain preservation, one-way biostasis)
-     * Cryogenic ultrastasis
-       * Viability-oriented cryogenic ultrastasis (AKA **cryonics**)
-       * Information-oriented cryogenic ultrastasis (in practice, vitrifixation)
-         * **ASC**
-     * Refrigerated ultrastasis (AKA **refrigerated liquid storage**)
-     * Room temperature ultrastasis (AKA **chemopreservation**)
-       * Liquid ultrastasis (AKA "room temperature liquid storage", "liquid chemopreservation")
-       * **Solid ultrastasis** (AKA solid chemopreservation)
+  * **Ultrastasis** (AKA ultrastructural biostasis, brain preservation, one-way biostasis)
+    * Cryogenic ultrastasis
+      * Viability-oriented cryogenic ultrastasis (AKA **cryonics**)
+      * Information-oriented cryogenic ultrastasis (in practice, vitrifixation)
+        * **ASC**
+    * Refrigerated ultrastasis (AKA **refrigerated liquid storage**)
+    * Room temperature ultrastasis (AKA **chemopreservation**)
+      * Liquid ultrastasis (AKA "room temperature liquid storage", "liquid chemopreservation")
+      * **Solid ultrastasis** (AKA solid chemopreservation)
      
 
 Definitions:
@@ -31,7 +31,7 @@ Definitions:
 
 * **One-way biostasis:** an artificial biostasis proecedure where no method is currently available to bring the subject back to active life, but it's hoped that one will be developed in the future. Often called simply "biostasis" in cryonics circles, to abbreviate.
 
-* **Ultrastasis (AKA "ultrastructural biostasis" or "brain preservation" )**: a more concrete characterization of one-way biostasis. A procedure that aims to ensure long-term preservation of (at least) the human brain, including the ultrastructural details which encode long-term memory and personality according to widely accepted neuroscientific doctrine.
+* **Ultrastasis (AKA ultrastructural biostasis, brain preservation, one-way biostasis )**: A procedure that aims to ensure long-term preservation of (at least) the human brain, including the ultrastructural details which encode long-term memory and personality according to established neuroscience, in the hope that some future technology will be able to repair the damage and revive the patient. Proponents may disagree on what constitutes a successful revival (what kinds and degrees of amnesia, if any, are acceptable? Is direct mind uploading acceptable?, etc ) but revival is always the goal.
 
 * **Cryogenic ultrastasis:** ultrastasis based on the use of [cryogenic](https://en.wikipedia.org/wiki/Cryogenics) temperatures. We assume that it's always in a solid state. It can be uninterruptible or interruptible.
 
