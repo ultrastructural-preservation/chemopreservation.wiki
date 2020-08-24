@@ -6,9 +6,20 @@ This wiki is intended as a compendium of everything related to **chemopreservati
 We also call it **"room temperature ultrastructural biostasis"** or **"room temperature ultrastasis"**, for short. We focus on solid forms, so it would be **"solid ultrastasis"**.
 
 # Overview and basic concepts
-Some concept definitions may help classify and compare different preservation techniques.
 
-Schematically:
+Some concept definitions may help classify and compare different preservation techniques. The criteria for concept taxonomy and names are:
+
+* By default, follow established convention regarding terms and their meanings.
+* Make terms as short and concise as possible while avoiding confusion
+* Start with the distinctions of more practical importance
+* Prefer obvious, descriptive and evocative terms.
+* Try to avoid empty categories and single-child nodes
+* Add any synonyms in widespread use near the concept name (use "AKA")
+
+
+_**Note: The term **"ultrastasis"** is introduced for conciseness and clarity in this wiki. It's not documented in the literature or supported by any other source._
+
+**Schematically:**
 
 * **Biostasis**
   * Fully reversible biostasis
@@ -23,7 +34,7 @@ Schematically:
       * **Solid ultrastasis** (AKA solid chemopreservation)
      
 
-Definitions:
+**Definitions:**
 
 * **Biostasis:** long-lasting interruption of biological processes so that an organism can wait for more favorable conditions. It exists **naturally** in some small animals and its **artificial** development for humans is the goal of cryonics and related procedures. The artificial version can be **fully reversible** or **one-way**.
 
@@ -53,8 +64,6 @@ Definitions:
 
 The main emphasis of this wiki will be on **solid chemopreservation (solid ultrastasis)**, because it best fits the goal of affordable, zero-maintainance long-term storage while minimizing the risk of gradual information-destroying chemical damage.
 
-_**Notes:**_
-* The term **"ultrastasis"** is introduced for conciseness and clarity in this wiki. It's not documented in the literature or supported by any other source.
 
 ## Advantages and drawbacks of solid chemopreservation compared to cryonics and vitrifixation
 
