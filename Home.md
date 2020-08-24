@@ -8,6 +8,24 @@ We also call it **"room temperature ultrastructural biostasis"** or **"room temp
 # Overview and basic concepts
 Some concept definitions may help classify and compare different preservation techniques.
 
+Schematically:
+
+* **Biostasis**
+  * Fully reversible biostasis
+  * One-way biostasis
+    * **Ultrastasis** (AKA ultrastructural biostasis, brain preservation)
+      * Cryogenic ultrastasis
+        * Viability-oriented cryogenic ultrastasis (AKA **cryonics**)
+        * Information-oriented cryogenic ultrastasis (in practice, vitrifixation)
+          * **ASC**
+      * Refrigerated ultrastasis (AKA **refrigerated liquid storage**)
+      * Room temperature ultrastasis (AKA **chemopreservation**)
+        * Liquid ultrastasis (AKA "room temperature liquid storage", "liquid chemopreservation")
+        * **Solid ultrastasis** (AKA solid chemopreservation)
+        
+
+Definitions:
+
 * **Biostasis:** long-lasting interruption of biological processes so that an organism can wait for more favorable conditions. It exists **naturally** in some small animals and its **artificial** development for humans is the goal of cryonics and related procedures. The artificial version can be **fully reversible** or **one-way**.
 
 * **Fully reversible biostasis:** an artificial biostasis procedure with a working method to bring the subject back to active life. Obviously this would be ideal, but it's far from being available at the moment.
