@@ -9,15 +9,17 @@ We also call it **"room temperature ultrastructural biostasis"** or **"room temp
 
 Some concept definitions may help classify and compare different preservation techniques. The criteria for concept taxonomy and names are:
 
-* By default, follow established convention regarding terms and their meanings.
-* Make terms as short and concise as possible while avoiding confusion
-* Start with the distinctions of more practical importance
+* Mention any synonyms in widespread use so people can use the one they prefer without confusion.
+* By default, follow established convention regarding terms and their meanings. Keep de novo terms to a minimum. Add a qualifier to an established term instead. If a de novo term seems advisable, consider adding also the qualified established term as a synonym. 
+* Make terms as short and concise as possible while avoiding confusion.
 * Prefer obvious, descriptive and evocative terms.
-* Try to avoid empty categories and single-child nodes
-* Add any synonyms in widespread use near the concept name (use "AKA")
+* Try to avoid empty classes and classes with a single subclass (unless they are already in widespead use), even if that means having to modify the taxonomy as new techniques emerge.
+* Start the taxonomy with the distinctions of more practical importance.
 
+In that spirit, for instance, **cryonics** is synonymous with "viability-oriented cryogenic ultrastasis", where "ultrastasis" is a de novo term which is short for "ultrastructural biostasis", which in turn is based on the established, more general term "biostasis", plus the qualifier "ultrastructural", because it's a kind of one-way biostasis where ultrastructure preservation is considered the main success metric. But since every seriously proposed kind of "one-way biostasis" does that, we don't define "one-way biostasis" as a superclass of "ultrastructural biostasis". Instead, we add it as a synomym. The "viability-oriented" qualifier sets cryonics apart from **vitrifixation**, as some cryonicists prefer. In turn, some have insisted on the importance of distinguishing **vitrifixation** in general from **ASC (aldehyde-stabilized cryopreservation)**, which is a concrete, well-defined vitrifixation protocol, even though no other protocols have been named. Here we follow convention and the expectation that other protocols better adapted to a biostasis setting will be proposed in due time. 
 
-_**Note: The term **"ultrastasis"** is introduced for conciseness and clarity in this wiki. It's not documented in the literature or supported by any other source._
+**Chemopreservation** is synonymous with **room-temperature ultrastasis**. Its solid form, **solid chemopreservation**, is called **"solid ultrastasis"**. There's no need to qualify it as "room temperature", because the only other proposed form of solid ultrastasis is cryogenic ultrastasis. In a similar way, the term **refrigerated liquid storage** is synonymous with **refrigerated ultrastasis** because no solid refrigerated ultrastasis has been proposed.
+
 
 **Schematically:**
 
@@ -40,7 +42,6 @@ _**Note: The term **"ultrastasis"** is introduced for conciseness and clarity in
 
 * **Fully reversible biostasis:** an artificial biostasis procedure with a working method to bring the subject back to active life. Obviously this would be ideal, but it's far from being available at the moment.
 
-* **One-way biostasis:** an artificial biostasis proecedure where no method is currently available to bring the subject back to active life, but it's hoped that one will be developed in the future. Often called simply "biostasis" in cryonics circles, to abbreviate.
 
 * **Ultrastasis (AKA ultrastructural biostasis, brain preservation, one-way biostasis )**: A procedure that aims to ensure long-term preservation of (at least) the human brain, including the ultrastructural details which encode long-term memory and personality according to established neuroscience, in the hope that some future technology will be able to repair the damage and revive the patient. Proponents may disagree on what constitutes a successful revival (what kinds and degrees of amnesia, if any, are acceptable? Is direct mind uploading acceptable?, etc ) but revival is always the goal.
 
