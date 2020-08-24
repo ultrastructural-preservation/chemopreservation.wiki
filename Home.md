@@ -192,6 +192,10 @@ A suitable preservation protocol will usually have the following steps:
 
 We should start with a fast **primary fixation** which is not too detrimental for IHC purposes, which means we should only use moderate amounts of glutharaldehyde and larger amounts of formaldehyde and/or glyoxal. Then we may want to secure the ultrastructure with the SHIELD treatment, a IHC-friendly, epoxide protective hydrogel.
 
+**Perfusion fixation** is the fastest and simplest method when for intact circulatory systems, and it's worth exploring in conjunction with other techniques even when perfusion is suboptimal. That said, given the fact that simple immersion fixation is notoriously slow, it's crucial to have other options to accelerate fixation without depending on the vasculature. The most promising seem to be **convection-enhanced delivery** and **ultrasound-accelarated fixation**, since they can make the process several times faster (compared to simple immersion fixation) with little or no disruption of tissues (compared to slicing) and under normal environmental conditions (compared to high-pressure techniques). They can be combined.
+
+It remains to be seen whether **noninvasive assessment** of fixation quality (through CT, echography or similar) will be needed, or a reliable "blind" protocol can be developed and validated, with the subsequent reduction in complexity and cost.
+
 ### Hydrogel-based protection
 
 This step can be optional, depending on the kind of procedure, but it's very versatile, compatible with most kinds of subsequent treatments, so it's generally recommended. It stabilizes proteins against denaturing, which is good for IHC, and it preserves the shape of membranes and organelles (good for ultrastructure) while attaching to membrane proteins (again, good for IHC). Being an hydrogel, the tissues remain accessible to water and other solvents for further treatment.
@@ -379,6 +383,19 @@ More information:
 This technique is used to deliver medicine such as chemotherapy drugs directly into the brain parenchima through a catheter, but presumably it can be adapted for bulk flow of fixatives. Reported infusion rates are **from 0.1 up to 10 uL/min, 5 being quite typical**. **Taking 10 uL/min**, this would mean 600 uL/h, 14400 uL/d, 100800 uL/week, that is some 100 mL/week, so presumably, if the brain volume is around 1500 mL, we would need some **15 catheters to complete fixation in a week**. It would be some **30 catheters** if we take the more conservative value of **5 uL/min**.
 
 * [Mehta, 2017: Convection-Enhanced Delivery](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5398992/)
+* [Lewis, 2012: Ultrasound-assisted convection-enhanced delivery to the brain in vivo with a novel transducer cannula assembly](https://thejns.org/view/journals/j-neurosurg/117/6/article-p1128.xml)
+
+## Ultrasound-accelerated fixation
+
+Quoting from [Chu, 2004](https://www.nature.com/articles/3800354):
+
+>Formalin fixation and paraffin embedding are conventional tissue preservation and processing methods used for histologic diagnosis in over 90% of cases. However, formalin fixation has three disadvantages: (1) slow fixation (16–24 h) hinders intraoperative decision making, (2) slow quenching of enzymatic activity causes RNA degradation, and (3) extensive molecule modification affects protein antigenicity. Applying high-frequency, high-intensity ultrasound to the formalin fixative cuts fixation time to 5–15 min. Fixation of various tissues such as lymph node, brain, breast, and prostate suggests that, compared to the conventional method, implementation of ultrasound retains superior and more uniform tissue morphology preservation. Less protein antigenicity is altered so that rapid immunohistochemical reactions occur with higher sensitivity and intensity, reducing the need for antigen retrieval pretreatment. Better RNA preservation results in stronger signals in in situ hybridization and longer RNA fragments extracted from fixed tissues, probably due to rapid inhibition of endogenous RNase activity. Molecules extracted from ultrasound-fixed tissues are of greater integrity and quantity compared to conventionally fixed tissues, and thus better support downstream molecular analyses. Overall, ultrasound-facilitated tissue preservation can provide rapid and improved morphological and molecular preservation to better accommodate both traditional and molecular diagnoses.
+
+Ultrasound-accelerated delivery (of nonfixating chemicals) has been tried in combination with **convection-enhanced delivery** with good results (see [Lewis, 2012](https://thejns.org/view/journals/j-neurosurg/117/6/article-p1128.xml)).
+
+For further commentary see technique #5 in the blog entry [Seven approaches for accelerating immersion fixation in brain banking](https://brainslab.wordpress.com/2019/06/26/six-approaches-for-accelerating-immersion-fixation-in-brain-banking/)
+
+* [Chu, 2004: Ultrasound-accelerated formalin fixation of tissue improves morphology, antigen and mRNA preservation](https://www.nature.com/articles/3800354)
 * [Lewis, 2012: Ultrasound-assisted convection-enhanced delivery to the brain in vivo with a novel transducer cannula assembly](https://thejns.org/view/journals/j-neurosurg/117/6/article-p1128.xml)
 
 ## Embedding
