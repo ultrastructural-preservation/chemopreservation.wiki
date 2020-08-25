@@ -575,9 +575,10 @@ We can generally distinguish the following levels of microscopy-friendliness in 
 
 An ideal protocol would be somewhere between [2] and [4] (included). Level [1] seems too limiting and level [4] may make the choice of embedding medium too narrow.
 
+
 ### In vivo staining
 
-It's worth remembering that some microscopy techniques commonly used for reasearch require either virus infection of GMO model animals expressing fluorescent protein in their neurons. Of course, this isn't likely to apply to biostasis patients, so it's possible that some protocols are validated in model animals, but can't be assessed in human patients as effectively unless an alternative microscopy technique is developed.
+Some microscopy techniques commonly used for reasearch require either virus infection of GMO model animals expressing fluorescent protein in their neurons. Of course, this isn't likely to apply to biostasis patients, so it's possible that some protocols are validated in model animals but can't be assessed in human patients as effectively unless an alternative microscopy technique is developed.
 
 For more information:
 
@@ -596,6 +597,7 @@ Regarding lipid-preserving tissue clearing and their limitations, see for instan
 >These methods immerse the sample in aqueous solutions that have RIs in the 1.44–1.52 range, matching the average RI of most tissues. **The main advantages of this family of methods are technical simplicity and lipid-preservation (making them compatible with lipid stains)**. The disadvantage is that clearing is **prohibitively slow and not as effective for big samples**. As a result, methods in this category are mainly used to clear small samples, such as slabs of tissue, organoids, or insects. Successful applications include imaging neural spheres 100 μm in diameter (ClearT2, (Boutin and Hoffman-Kim, 2015)) and slabs of brains 1–2 mm thick (TDE immersion, (Aoyagi et al., 2015; Costantini et al., 2015)). While there are commercial options in this family of methods (FocusClear, RapiClear), they are extremely expensive. An exciting new method in this family is SeeDB2 (Ke et al., 2016), which has been used for superresolution imaging of neurons 100 μm deep in brain slices (Figure 2).
 
 ### Expansion microscopy
+
 > Expansion microscopy (ExM) is a sample preparation tool for biological samples that allows investigators to identify small structures by expanding them using a polymer system.[1] The premise is to introduce a polymer network into cellular or tissue samples, and then physically expand that polymer network using chemical reactions to increase the size of the biological structures. Among other benefits, ExM allows those small structures to be imaged with a wider range of microscopy techniques. It was first proposed in a 2015 article by Fei Chen, Paul W. Tillberg, and Edward Boyden.[2] Current research allows for the expansion of samples up to 16x larger than their initial size.[3] This technique has been found useful in various laboratory settings, such as analyzing biological molecules. ExM allows researchers to use standard equipment in identifying small structures, but requires following of procedures in order ensure clear results.
 
 Source: [Wikipedia entry for "Expansion Microscopy"](https://en.wikipedia.org/wiki/Expansion_microscopy)
