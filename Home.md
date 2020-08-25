@@ -573,12 +573,20 @@ We can generally distinguish the following levels of microscopy-friendliness in 
 
 An ideal protocol would be somewhere between [2] and [4] (included). Level [1] seems too limiting and level [4] may make the choice of embedding medium too narrow.
 
-
 ### FIB-SEM
 
 **FIB-SEM (Focused Ion Beam Scanning Electron Microscopy)** seems to be the "gold standard". It was used by the [BPF](https://www.brainpreservation.org/) for its [Brain Preservation Prize](https://www.brainpreservation.org/tech-prize/). In this technique a resin-embedded sample is destructively scanned one layer at a time, each layer removed through a focused beam of (usually gallium) ions. More information:
 
 * [Aldehyde Stabilized Cryopreserved Pig Brain Evaluation Images](https://www.brainpreservation.org/aldehyde-stabilized-cryopreserved-pig-brain-evaluation-images/)
+
+### In vivo staining
+
+It's worth remembering that some microscopy techniques commonly used for reasearch require either virus infection of GMO model animals expressing fluorescent protein in their neurons. Of course, this isn't likely to apply to biostasis patients, so it's possible that some protocols are validated in model animals, but can't be assessed in human patients as effectively unless an alternative microscopy technique is developed.
+
+For more information:
+
+* [Hagendorf, 2015: Recombinant Fluorescent Rabies Virus Vectors for Tracing Neurons and Synaptic Connections](https://pubmed.ncbi.nlm.nih.gov/26631133/)
+* [Yang, 2013: Development of a Plastic Embedding Method for Large-Volume and Fluorescent-Protein-Expressing Tissues](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0060877)
 
 
 
@@ -592,7 +600,7 @@ More information:
 * [Q&A: Expansion microscopy](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-017-0393-3)
 * [expansionmicroscopy.org](http://expansionmicroscopy.org/)
 
-Since expansion microscopy requires embedding in the expandible polymer (usually [sodium polyacrylate](https://en.wikipedia.org/wiki/Sodium_polyacrylate)), **it doesn't seem compatible** with most forms of [resin embedding](https://github.com/ultrastructural-preservation/chemopreservation/wiki#resin-embedding). Instead, it seems we would have to use for long-term storage either an extractable medium, or the expandible polymer itself. In the latter case, we would have to either dry the polymer directly, or add an extractable medium for additional structural support and then dry it. This possibility seems worth exploring. For instance, PVA plasticized with glycerol seems a good candidate, since it has been [tested in cat-sized brains](https://journals.sagepub.com/doi/pdf/10.1177/10.3.341) and presumably the glycering can readily infiltrate the cells, even if the PVA can't.
+Since expansion microscopy requires embedding in the expandible polymer (usually [sodium polyacrylate](https://en.wikipedia.org/wiki/Sodium_polyacrylate)), **it doesn't seem compatible** with most forms of [resin embedding](https://github.com/ultrastructural-preservation/chemopreservation/wiki#resin-embedding). Instead, it seems we would have to use for long-term storage either an extractable medium, or the expandible polymer itself. In the latter case, we would have to either dry the polymer directly, or add an extractable medium for additional structural support and then dry it. This possibility seems worth exploring. The obvious extractable media are **PEG** and **sugar mixtures**, but non-cross-linking resins may be an option, depending on their solubilities. For instance, **PVA plasticized with glycerol** seems a good candidate, since it's aqueous (therefore lipid-preserving), with relatively low but nonzero solubility in warm water (somewhat more in DMSO), and it has been [tested in cat-sized brains](https://journals.sagepub.com/doi/pdf/10.1177/10.3.341).
 
 Expansion microscopy has been combined with [LSFM (Light sheet fluorescence microscopy)](https://en.wikipedia.org/wiki/Light_sheet_fluorescence_microscopy) to obtain amazingly detailed 3D maps of the fruit fly brain.
 
