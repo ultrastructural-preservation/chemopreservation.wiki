@@ -462,7 +462,7 @@ For or purposes, we can distinguish these groups:
       * [Hydrophilic Lowicryl resins (Lowicryl K4M, K11M)](https://www.emsdiasum.com/microscopy/technical/datasheet/14330b.aspx).
     * **Water-soluble, nonaqueous epoxies:**
       * [**Durcupan**](https://github.com/ultrastructural-preservation/chemopreservation/wiki/Durcupan) (not as good as GACH for retaining lipids, but better microtome cutting properties)
-      * Quetol-651
+      * [Quetol-651](https://www.emsdiasum.com/microscopy/technical/datasheet/14640.aspx)
       * Aquon (water-soluble phase of Epon-812, not available commercially)  
 * **Aqueous resins:** these are water-soluble resins that **don't require any organic solvents and don't dissolve the lipids either**. They polymerize into an hydrogel that must subsequently be dried. The main examples are:
   * **Cross-linked with glutaraldehyde**
