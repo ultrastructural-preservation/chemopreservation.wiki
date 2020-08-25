@@ -479,7 +479,7 @@ For or purposes, we can distinguish these groups:
       * [**Durcupan**](https://github.com/ultrastructural-preservation/chemopreservation/wiki/Durcupan) (confirmed to have low lipid extraction)
       * [Quetol-651](https://www.emsdiasum.com/microscopy/technical/datasheet/14640.aspx) (low viscosity, useful to lower the viscosity of other resins)
       * Aquon (water-soluble phase of Epon-812, not available commercially)  
-* **Aqueous resins:** these are water-soluble resins that **don't require any organic solvents and don't dissolve the lipids either**. They polymerize into an hydrogel that must subsequently be dried. The main examples are:
+* **Aqueous resins:** these are water-soluble resins that **don't require any organic solvents and don't extract the lipids much either, in part because large amounts of water remain even during polymerization**. They polymerize into an hydrogel that must subsequently be dried. The main examples are:
   * **Cross-linked with glutaraldehyde**
     * [GACH](https://github.com/ultrastructural-preservation/chemopreservation/wiki/GACH)
     * [PAM (polyacrylamide)](https://github.com/ultrastructural-preservation/chemopreservation/wiki/PAM)
