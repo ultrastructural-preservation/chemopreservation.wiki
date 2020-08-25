@@ -452,7 +452,7 @@ Resin embedding was one of the techniques competing for the BPF prize, eventuall
 For or purposes, we can distinguish these groups:
 
 * **Nonaqueous resins:** They polymerize directly from a monomer mixture with very little solvent present. Some of them tolerate some water in the previous dehydration step, or they can be freely mixed with water, but infiltration is completed in a 100% monomer mixture, free of water or other non-polymerizable solvents. In fact, in some cases, before the final infiltration, the oganic solvent is replaced with an "intermediate solvent" such as ethylene oxide which can polymerize and become integrated in the solid resin. They **tend to remove all lipids** unless complex and expensive postfixation steps (osmium tetroxide, uranyl acetate, etc) are taken. They can be (see [Gang, 2017](https://www.frontiersin.org/articles/10.3389/fnins.2017.00121/full)):
-  * **Hydrophobic:** Typically epoxy resins like **Araldite** and **Epon-812** and their substitutes. Very popular for EM. They need full dehydration with an organic solvent like acetone or ethanol. Some examples are:
+  * **Hydrophobic:** Typically epoxy resins like **Araldite** and **Epon-812** (or Epon-812 substitutes like [EMbed 812](https://www.emsdiasum.com/microscopy/technical/datasheet/14120.aspx)). Very popular for EM. They need full dehydration with an organic solvent like acetone or ethanol. Some examples are:
     * [MMA](https://www.emsdiasum.com/microscopy/products/embedding/technovit.aspx)
     * [Hydrophobic Lowicryl resins (Lowicryl HM20 and HM23)](https://www.emsdiasum.com/microscopy/technical/datasheet/14330b.aspx)
   * **Hydrophilic (or water-soluble), nonaqueous:** Typically **acrylic resins**, although there are **some epoxy resins** too.
