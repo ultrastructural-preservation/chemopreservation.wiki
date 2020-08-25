@@ -2,4 +2,4 @@
 
 Sources:
 * [Wikipedia entry for Durcupan](https://en.wikipedia.org/wiki/Durcupan)
-* [Application of Durcupan processing to avian tissues with particular reference to the demonstration of lipid](https://www.sciencedirect.com/science/article/abs/pii/0047720675900072)
+* [Maxwell, 1975: Application of Durcupan processing to avian tissues with particular reference to the demonstration of lipid](https://www.sciencedirect.com/science/article/abs/pii/0047720675900072)
