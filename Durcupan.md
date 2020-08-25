@@ -1,4 +1,4 @@
-**Durcupan** is a water-soluble epoxy resin of common use in EM. It's almost as good as GACH in terms of lipid retention, when used in water without organic solvents. It has been used as a dehydration agent for hydrophobic epoxies like Araldite and Epon-812.
+**Durcupan** is a water-soluble epoxy resin of common use in EM. It's [almost as good as GACH in terms of lipid retention](https://github.com/ultrastructural-preservation/chemopreservation/wiki/GACH#ward-1976-lipid-losses-during-processing-of-cardiac-muscle-for-electron-microscopy-by-barbara-j-ward-and-josephine-a-gloster-cardiothoracic-institute-university-of-london-2-beaumont-street-london-w1n-2dx), when used in water without organic solvents. It has been used as a dehydration agent for hydrophobic epoxies like Araldite and Epon-812.
 
 Some relevant quotes about the limitations of Durcupan, from [Maxwell, 1975](https://www.sciencedirect.com/science/article/abs/pii/0047720675900072):
 
