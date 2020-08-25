@@ -483,6 +483,10 @@ In normal laboratory use, much attention is given to factors like:
 * **Viscosity, especially at low temperatures:** the more viscous, the slower to infiltrate. It matters for large specimens, so we do care about it, but again, other factors may become more critical.
 * **Lowest temperatures for infiltration and polymerization:** a low infiltration temperature usually leads to less lipid loss and protein denaturation and better ultrastructure. For best results, polymerization should also be done at low temperature, usually via UV light or blue light.
 * **Cross-linking Vs non-crosslinking**: cross-linking resins like **Lowicryl K4M, LR White, and Lowicryl HM20** have good cutting performance under the microtome. Non-cross-linking resins like **GMA and MMA** have poor cutting performance (see [Gang, 2017](https://www.frontiersin.org/articles/10.3389/fnins.2017.00121/full)).
+* **Immunoreactivity**: polar, hydrophilic resins seem best for IHC microscopy.
+* **Protein fluorescence preservation**: This is a desirable characteristic especially for nondestructive 3D imaging of large cleared tissue blocks.
+
+Compared to other acrylic resins like **LR WHITE**, **GMA** has been shown to combine **better protein fluorescence preservation** with similarly low viscosity (resulting in high penetration) and good **IHC** characteristics (see [Yang, 2013](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0060877)). 
 
 For our purposes, there's no easy way to send this light deep into the tissues, so we would have to heat up the specimen. That's not as bad as to negate the benefit of low-temperature dehydration and infiltration, but it still leads to important loss of lipids, depending on what other measures are taken to preserve them, and it's often correlated with worse ultrastructure preservation (probably due to the loss of lipids). It's also worth mentioning that **osmium tetroxide**, besides being prohibitively expensive and very toxic, interferes with **IHC**, so it really should be avoided, which makes the loss of lipids more pronounced.
 
