@@ -601,3 +601,5 @@ More information: [Thanks to rapid, 3D imaging, anyone can tour the fly brain](h
 # Resources
 * [Brain Preservation foundation](https://www.brainpreservation.org/)
 * [Seven approaches for accelerating immersion fixation in brain banking](https://brainslab.wordpress.com/2019/06/26/six-approaches-for-accelerating-immersion-fixation-in-brain-banking/)
+* [Aschwin de Wolf, 2013: Chemical Brain Preservation and
+Human Suspended Animation](https://www.alcor.org/Library/html/chemopreservation2.html)
