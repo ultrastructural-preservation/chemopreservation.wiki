@@ -482,7 +482,7 @@ For our purposes, there's no easy way to send this light deep into the tissues, 
 
 In low-temperature acrylic embedding protocols for IHC, instead of **osmium tetroxide**, membranes are stabilized with uranyl acetate, which has its own problems, like being heavily regulated as a radioactive material. There are some substitutes for **uranyl acetate** as a stain, but for membrane stabilization purposes it's not so easy. It's been reported that a **TA (tannic acid)** solution bath, followed by the addition of **PTA (phosphotungstic acid)** in the dehydration medium (cold ethanol) can lead to good lipid retention in the LR White acrylic resin ([Sakai, 2005](https://pubmed.ncbi.nlm.nih.gov/16505580/)). The problem is that both are slow to diffuse in the tissues, being usually limited to specimens of less than 1cm ([Chen, 2018](https://bmcmedimaging.biomedcentral.com/articles/10.1186/s12880-018-0280-6)). 
 
-All things considered, low temperature infiltration (far below 0ºC) does't seem the way to go for large specimens like a human brain. Instead, it seems that the first step should embedding in an aqueous hydrogel, and then dry this gel either directly or after adding further aqueous media.
+All things considered, deep subzero temperature infiltration (far below 0ºC) does't seem practical for large specimens like a human brain. Instead, it seems that the first step should embedding in an aqueous hydrogel, and then dry this gel either directly or after adding further aqueous media.
 
 That said, non-polar, hydrophobic resins like **Lowicryl HM20** and **DER 332** have been used for embedding and subsequent 3D optical microscopy of delipidated, tissue-cleared whole mouse brains with great results. For instance:
 
@@ -501,6 +501,7 @@ _**Note**: [Nanguneri, 2012](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC336066
 More sources:
 
 * [Daneshpouy, 2003: Histochemical and immunohistochemical protocols for routine biopsies embedded in Lowicryl resin](https://www.tandfonline.com/doi/abs/10.1080/10520290312120007)
+* [Yang, 2013: Development of a Plastic Embedding Method for Large-Volume and Fluorescent-Protein-Expressing Tissues](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0060877)
 
 
 ### Paraffin embedding
