@@ -456,14 +456,14 @@ For or purposes, we can distinguish these groups:
     * [MMA](https://www.emsdiasum.com/microscopy/products/embedding/technovit.aspx)
     * [Hydrophobic Lowicryl resins (Lowicryl HM20 and HM23)](https://www.emsdiasum.com/microscopy/technical/datasheet/14330b.aspx)
   * **Hydrophilic (or water-soluble), nonaqueous:** Typically **acrylic resins**, although there are some epoxy too.
-    * **Acrylic resins:** They tolerate some residual water in the tissue, but lipids are removed anyway, either because some 70% dehydration with organic solvent is required, or because the resin itself dissolves the lipids. The presence of water simply helps avoid protein denaturation, which is useful for IHC. In fact, the hydrophilic surface is better for IHC than the surface of hydrophobic resins, so their relatively high popularity is not about the lipids at all. Some of these resins can be cured at very low temperatures (-60 to -80ºC for the lowicryls), which may lead to low lipid extraction, but this requires UV or blue light, which doesn't scale easily to whole organs. According to some sources, many (most?) modern **acrylic resins** are based on **2-hydroxyethyl methacrylate (AKA glycol methacrilate, GMA or HEMA)** combined with other components (see [Gerrits, 2013: Glycol Methacrylate Embedding for Light Microscopy: Basic Principles and Trouble-Shooting](https://www.tandfonline.com/doi/abs/10.1179/his.1996.19.4.297)). Some examples of hydrophilic resins are:
-     * [LR White](https://www.emsdiasum.com/microscopy/technical/datasheet/14380_LR_white.aspx) , which is 90% [Polyhydroxy di-ethoxylated bisphenol-A dimethacrylate](https://www.agarscientific.com/media/import/sdAGR1280,_AGR1281,_AGR1282_-_LR_White_Resin,_Catalysed_(GB).pdf)
-     * [GMA](https://www.emsdiasum.com/microscopy/products/embedding/technovit.aspx)
-     * [Hydrophilic Lowicryl resins (Lowicryl K4M, K11M)](https://www.emsdiasum.com/microscopy/technical/datasheet/14330b.aspx).
-   * **Water-soluble, nonaqueous epoxies:**
-     * [**Durcupan**](https://github.com/ultrastructural-preservation/chemopreservation/wiki/Durcupan) (not as good as GACH for retaining lipids, but better microtome cutting properties)
-     * Quetol-651
-     * Aquon (water-soluble phase of Epon-812, not available commercially)  
+    * **Acrylic resins:** They tolerate some residual water in the tissue, but lipids are removed anyway, either because some 70% dehydration with organic solvent is required, or because the resin itself dissolves the lipids. The presence of water simply helps avoid protein denaturation, which is useful for IHC. In fact, the hydrophilic surface is better for IHC than the surface of hydrophobic resins, so their relatively high popularity is not about the lipids at all. Some of these resins can be cured at very low temperatures (-60 to -80ºC for the lowicryls), which may lead to low lipid extraction, but this requires UV or blue light, which doesn't scale easily to whole organs. According to some sources, many (most?) modern **acrylic resins** are based on **2-hydroxyethyl methacrylate (AKA glycol methacrilate, GMA or HEMA)** combined with other components (see [Gerrits, 2013: Glycol Methacrylate Embedding for Light Microscopy: Basic Principles and Trouble-Shooting](https://www.tandfonline.com/doi/abs/10.1179/his.1996.19.4.297)). Some examples of acrylic resins are:
+      * [LR White](https://www.emsdiasum.com/microscopy/technical/datasheet/14380_LR_white.aspx) , which is 90% [Polyhydroxy di-ethoxylated bisphenol-A dimethacrylate](https://www.agarscientific.com/media/import/sdAGR1280,_AGR1281,_AGR1282_-_LR_White_Resin,_Catalysed_(GB).pdf)
+      * [GMA](https://www.emsdiasum.com/microscopy/products/embedding/technovit.aspx)
+      * [Hydrophilic Lowicryl resins (Lowicryl K4M, K11M)](https://www.emsdiasum.com/microscopy/technical/datasheet/14330b.aspx).
+    * **Water-soluble, nonaqueous epoxies:**
+      * [**Durcupan**](https://github.com/ultrastructural-preservation/chemopreservation/wiki/Durcupan) (not as good as GACH for retaining lipids, but better microtome cutting properties)
+      * Quetol-651
+      * Aquon (water-soluble phase of Epon-812, not available commercially)  
 * **Aqueous resins:** these are water-soluble resins that **don't require any organic solvents and don't dissolve the lipids either**. They polymerize into an hydrogel that must subsequently be dried. The main examples are:
   * **Cross-linked with glutaraldehyde**
     * [GACH](https://github.com/ultrastructural-preservation/chemopreservation/wiki/GACH)
