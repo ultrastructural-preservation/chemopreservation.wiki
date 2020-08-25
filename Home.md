@@ -361,6 +361,11 @@ Using a **protective hydrogel** can simply make the loss of lipids acceptable be
 More information:
 * [Sakai, 2005: Addition of phosphotungstic acid to ethanol for dehydration improves both the ultrastructure and antigenicity of pituitary tissue embedded in LR White acrylic resin](https://pubmed.ncbi.nlm.nih.gov/16505580/)
 * [Chen, 2018: High-definition neural visualization of rodent brain using micro-CT scanning and non-local-means processing](https://bmcmedimaging.biomedcentral.com/articles/10.1186/s12880-018-0280-6)
+* [Kuipers, 2020: Neodymium as an alternative contrast for uranium in electron microscopy](https://doi.org/10.1007/s00418-020-01846-0)
+* [Hosogi, 2015: Evaluation of lanthanide salts as alternative stains to uranyl acetate](https://pubmed.ncbi.nlm.nih.gov/26374081/)
+* [Nakakoshi, 2011: New versatile staining reagents for biological transmission electron microscopy that substitute for uranyl acetate](https://pubmed.ncbi.nlm.nih.gov/22146677/)
+* [Novikov, 2019: A rapid method of whole cell sample preparation for scanning electron microscopy using neodymium chloride](https://www.sciencedirect.com/science/article/abs/pii/S0968432818303111)
+* [Moscardini, 2020: Uranium-free X solution: a new generation contrast agent for biological samples ultrastructure](https://www.nature.com/articles/s41598-020-68405-4)
 
 
 ## Freeze drying
