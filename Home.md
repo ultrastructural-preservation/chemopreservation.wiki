@@ -287,6 +287,7 @@ For IHC, formaldehyde is said to be better than glutharaldehyde because it leads
 
 Glyoxal is reported ([Richter, 2018: Glyoxal as an alternative fixative to formaldehyde in immunostaining and super-resolution microscopy](https://pubmed.ncbi.nlm.nih.gov/29146773/)) to combine the advantages of the two other aldehydes (fast to diffuse and to act, good for IHC and ultrastructure, not a known carcinogen, not quite as volatile as formaldehyde). The main problem is the lack of validation, that is, it's not used very frequently.
 
+It's frequent to combine two or more fixatives in a fixative solution for best results.
 
 ## Perfusion fixation
 
