@@ -214,7 +214,7 @@ A suitable preservation protocol will usually have the following steps:
 * Coating (mainly for humidity-sensitive embeddings. It's also possible to simply rely on packaging)
 * Packaging (it should be mechanically robust, airtight, opaque and thermally insulating)
 
-What follows is a brief description of each step and the best candidate techniques found so far to accomplish it. More details, and other techniques can be found in the section Relevant research topics.
+What follows is a brief description of each step and the best candidate techniques found so far to accomplish it. More details and other techniques can be found in the section [Relevant research topics](https://github.com/ultrastructural-preservation/chemopreservation/wiki#relevant-research-topics).
 
 ### Fixation
 
