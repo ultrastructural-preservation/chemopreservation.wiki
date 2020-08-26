@@ -382,6 +382,8 @@ We must, therefore, take a closer look at the damage inflicted during straight f
 
 In the second case, it's an interesting technique, in combination with sugar mixture protection. A downside is that the resulting specimen is not robust against moisture or other environmental factors, so that's something to take into account for packaging and, maybe, coating procedures.
 
+Another reason to opt for freeze-drying would be if the brain already arrives in the frozen state for whatever reasons. Then it wouldn't be advisable to thaw it. In that case, the safest route would probably be a combination of freeze-drying and vapor fixation. But it's better to avoid that situation in the first place.
+
 ## Vacuum drying
 Vacuum drying is a similar technique to freeze-drying, but it's done above the freezing point of water. The main advantages are the absence of ice crystals, and potentially shorter processing times. Since water evaporation cools the specimen, heat must be supplied to avoid freezing. If heat transfer isn't fast enough, the vacuum quality must be lowered (some pressure must be allowed) accordingly. In a vacuum there's no significant convective heat transfer, most is either conductive or radiative. Conductive heat transfer has the disadvantage of being a surface phenomenon. A "dry cake" tends to form in the contact zones, while the interior remains moist for much longer. This dry cake usually has a much lower heat conductivity, which makes matters worse. For that reason, radiative heat transfer is a frequent strategy. This is usually accomplished through microwave heating. Presumably infrarred light would be an improvement over conductive heating, but it can't transfer heat deep into thick specimens nearly as effectively as microwaves.
 
