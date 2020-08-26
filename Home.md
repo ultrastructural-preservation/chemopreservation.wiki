@@ -345,7 +345,7 @@ This treatment would be useful right after freeze-drying or a similar procedure 
 ## Formaldehyde hyperbaric fixation
 Very little corroboration is available about this technique, just one source describing a protocol and a device for fixation of fish specimens for a museum. It's worth exploring because the alleged increase in fixation speed is very drastic, processing in two days what would normally take a month or so via immersion fixation.
 
-* [Formaldehyde hyperbaric fixation](https://www.researchgate.net/publication/44735811_Formaldehyde_hyperbaric_fixation)
+* [Clique, 2007: Formaldehyde hyperbaric fixation](https://www.researchgate.net/publication/44735811_Formaldehyde_hyperbaric_fixation)
 
 
 
