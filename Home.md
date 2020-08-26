@@ -3,11 +3,11 @@
 # About
 This wiki is intended as a compendium of everything related to **chemopreservation**, that is, chemical preservation of either whole human beings or human brains at room temperature with enough quality to discern every ultrastructural detail of neurons that may play a role in encoding long-term memory and personality. In other words, techniques that can accomplish the goals of cryonics without the need for low temperatures.
 
-We propose **"room temperature ultrastructural biostasis"** or **"room temperature ultrastasis"**, for short, as alternative names for **chemopreservation**. The main focus is on solid forms, so it would be **"solid ultrastasis"**. See the next section, (**Overview and basic concepts**) for more details on classification and naming.
+The term **"room temperature ultrastasis"** , short for **"room temperature ultrastructural biostasis"**, is proposed as a synonym for **chemopreservation**. The more concrete (and concise) term **"solid ultrastasis"** is another name for **solid chemopreservation**, the main focus of this wiki. See the next section, (**Overview and basic concepts**) for more details on classification and naming.
 
 # Overview and basic concepts
 
-It seems reasonable to start by defining some concepts, in order to situate **chemopreservation** in its proper context and compare it with competing techniques like **cryonics**, **vitrifixation**. The criteria for naming and classification are:
+It seems reasonable to start by defining some concepts, in order to situate **chemopreservation** in its proper context and compare it with competing techniques like **cryonics**, **vitrifixation** and so on. The criteria for naming and classification are:
 
 * Mention any synonyms in widespread use so people can use the one they prefer without confusion.
 * By default, follow established convention regarding terms and their meanings. Keep de novo terms to a minimum. Add a qualifier to an established term instead. If a de novo term seems advisable, consider adding also the qualified established term as a synonym. 
