@@ -273,6 +273,11 @@ For long-term storage, if the embedding isn't robust enough, it may be advisable
 
 Packaging should at least protect the brain mechanically, against light and air (especially oxygen and moisture). The innermost layer should be **transparent** and **airtight**. It may include small bags of protective chemicals, like a dessicant against moisture and iron filings against oxidation. Visual chemical indicators for quick evaluation may also be advisable. It should be housed in an openable case that provides mechanical protection and insulation against light, temporary high temperatures (including several hours a day well above 40ºC) and fire. For at least the first few months, maybe years, the brain should be subject to periodic visual inspection and other mild forms of maintenance. If many brains are stored together, costly or bulky forms of protection can be provided collectively rather than individually.
 
+### Graphical summary
+
+![protocols-graphviz-v1](https://user-images.githubusercontent.com/54045250/92021608-552be100-ed5a-11ea-8c32-0de5cb8d14cd.png)
+
+
 # Relevant research topics
 
 ## Fixatives
