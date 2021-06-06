@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [GACH datasheet.](#gach-datasheet)
+- [Heckman and Barnett, 1973: GACH: A Water-Miscible, Lipid-Retaininig Embedding Polymer for Electron Microscopy](#heckman-and-barnett-1973-gach-a-water-miscible-lipid-retaininig-embedding-polymer-for-electron-microscopy)
+- [Gunning, 1984: The Usefulness of Glutaraldehyde-Carbohydrazide Copolymerization in Biological Specimen Stabilization for Scanning Electron Microscopy](#gunning-1984-the-usefulness-of-glutaraldehyde-carbohydrazide-copolymerization-in-biological-specimen-stabilization-for-scanning-electron-microscopy)
+- [Specimen Preparation for Transmission Electron Microscopy (Book by Dykstra 1992)](#specimen-preparation-for-transmission-electron-microscopy-book-by-dykstra-1992)
+- [Stratton, 1982: THE LIPID SOLUBILITY OF FIXATIVE, STAINING AND EMBEDDING MEDIA, AND THE INTRODUCTION OF LX-112 AND POLY/BED-812 AS DEHYDRANTS FOR EPOXY RESIN EMBEDMENT](#stratton-1982-the-lipid-solubility-of-fixative-staining-and-embedding-media-and-the-introduction-of-lx-112-and-polybed-812-as-dehydrants-for-epoxy-resin-embedment)
+- [Stratton, 1976: THE INVESTIGATION OF VINYLCYCLOHEXANE DIOXIDE AS A POLAR DEHYDRANT FOR THE IMPROVED RETENTION OF LIPIDS IN THE SPURR EMBEDMENT](#stratton-1976-the-investigation-of-vinylcyclohexane-dioxide-as-a-polar-dehydrant-for-the-improved-retention-of-lipids-in-the-spurr-embedment)
+- [Ward, 1976: Lipid losses during processing of cardiac muscle for electron microscopy by BARBARA J. WARD and JOSEPHINE A. GLOSTER, Cardiothoracic Institute, university of London, 2 Beaumont Street, London, W1N 2DX](#ward-1976-lipid-losses-during-processing-of-cardiac-muscle-for-electron-microscopy-by-barbara-j-ward-and-josephine-a-gloster-cardiothoracic-institute-university-of-london-2-beaumont-street-london-w1n-2dx)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 GACH is an inexpensive, water-soluble, lipid-preserving resin for electron microscopy. Why isn't it more popular? In short, technical problems regarding microtome cutting and maybe a few other problems that make it inconvenient for routine use. But for long-term preservation is well worth exploring.
 
 ### [GACH datasheet.](https://www.emsdiasum.com/microscopy/technical/datasheet/15920.aspx)

@@ -1,3 +1,55 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Overview and basic concepts](#overview-and-basic-concepts)
+  - [Advantages and drawbacks of solid chemopreservation compared to cryonics and vitrifixation](#advantages-and-drawbacks-of-solid-chemopreservation-compared-to-cryonics-and-vitrifixation)
+  - [Currently available options](#currently-available-options)
+  - [Summary: feasibility, main concerns, most promising techniques](#summary-feasibility-main-concerns-most-promising-techniques)
+    - [The membrane lipid conundrum: should we insist on preserving them?](#the-membrane-lipid-conundrum-should-we-insist-on-preserving-them)
+    - [What about nucleic acids?](#what-about-nucleic-acids)
+    - [The extracellular space and the extracellular matrix](#the-extracellular-space-and-the-extracellular-matrix)
+      - [The extracellular space](#the-extracellular-space)
+      - [The extracellular matrix](#the-extracellular-matrix)
+    - [Chosen candidate preservation techniques, so far](#chosen-candidate-preservation-techniques-so-far)
+    - [Fixation](#fixation)
+    - [Hydrogel-based protection](#hydrogel-based-protection)
+    - [Infiltration](#infiltration)
+    - [Solidification](#solidification)
+    - [Coating](#coating)
+    - [Packaging](#packaging)
+    - [Graphical summary](#graphical-summary)
+- [Relevant research topics](#relevant-research-topics)
+  - [Fixatives](#fixatives)
+  - [Perfusion fixation](#perfusion-fixation)
+  - [Immersion fixation](#immersion-fixation)
+    - [Evidence for the adequacy of immersion fixation](#evidence-for-the-adequacy-of-immersion-fixation)
+    - [Evidence against the adequacy of immersion fixation](#evidence-against-the-adequacy-of-immersion-fixation)
+  - [Vapor fixation](#vapor-fixation)
+  - [Formaldehyde hyperbaric fixation](#formaldehyde-hyperbaric-fixation)
+  - [Postfixation and heavy metal staining for electron microscopy](#postfixation-and-heavy-metal-staining-for-electron-microscopy)
+  - [Freeze drying](#freeze-drying)
+  - [Vacuum drying](#vacuum-drying)
+  - [Freeze substitution](#freeze-substitution)
+  - [High hydrostatic pressure for faster formaldehyde diffusion and lower fixation temperatures](#high-hydrostatic-pressure-for-faster-formaldehyde-diffusion-and-lower-fixation-temperatures)
+  - [Convection-enhanced delivery](#convection-enhanced-delivery)
+  - [Ultrasound-accelerated fixation](#ultrasound-accelerated-fixation)
+  - [Embedding](#embedding)
+    - [Protective hydrogel](#protective-hydrogel)
+    - [Resin embedding](#resin-embedding)
+    - [Paraffin embedding](#paraffin-embedding)
+    - [Sugar mixture embedding](#sugar-mixture-embedding)
+    - [PEG (polyethylene glycol, AKA carbowax, macrogol) embedding](#peg-polyethylene-glycol-aka-carbowax-macrogol-embedding)
+  - [Slicing](#slicing)
+  - [Microscopy](#microscopy)
+    - [In vivo staining](#in-vivo-staining)
+    - [Tissue clearing](#tissue-clearing)
+    - [Expansion microscopy](#expansion-microscopy)
+- [Resources](#resources)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 **Welcome to the chemopreservation wiki!**
 
 # About

@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Polyvinyl alcohol (PVA)](#polyvinyl-alcohol-pva)
+  - [Sources:](#sources)
+    - [Regarding physical properties of PVA](#regarding-physical-properties-of-pva)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### Polyvinyl alcohol (PVA)
 
 PVA is an inexpensive, water-soluble, pre-polymerized mounting (embedding) medium for optical microscopy which has also been used for EM. In the literature, glycerol has been recommended as a plasticizer because otherwise it can be brittle and hard to cut. It can be dried at room temperature, as has been tested for specimens the size of a cat brain. Once dried, PVA is not very soluble in water at room temperature, so presumably the resin is reasonably robust against moisture. At the same time, it's not completely insoluble, especially by raising the temperature to 60ºC (maybe less), so it might be possible to extract it. DMSO dissolves it better than water. Lipids would be lost while extracting the PVA, but I think hydrogel-protected cell structure and protein immunoreactivity might survive if temperature is kept relatively low (say, 40ºC). The biopsies would be tiny anyway, so extraction shouldn't take that long.
