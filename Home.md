@@ -327,8 +327,7 @@ Packaging should at least protect the brain mechanically, against light and air 
 
 ### Graphical summary
 
-![protocols-graphviz-v1](https://user-images.githubusercontent.com/54045250/92021608-552be100-ed5a-11ea-8c32-0de5cb8d14cd.png)
-
+![protocols-graphviz-v2](https://user-images.githubusercontent.com/54045250/171432271-7708ba8d-adf2-41a7-b71c-0eb929914d0f.png)
 
 # Relevant research topics
 
